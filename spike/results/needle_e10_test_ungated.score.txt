@@ -1,0 +1,21 @@
+== actions: needle_e10_test_ungated ==
+  metric                         k/n   prop  95% CI
+  exact_call_acc             90/160  0.562  [0.485, 0.637]
+  tool_name_acc             110/160  0.688  [0.612, 0.754]
+  arg_exact_given_name       90/110  0.818  [0.736, 0.879]
+  offtopic_rejection         20/60   0.333  [0.227, 0.459]
+  false_rejection             0/160  0.000  [0.000, 0.023]
+  parse_failure               0/220  0.000  [0.000, 0.017]
+  by_kind (rejection):
+  missing_arg                 0/10   0.000  [0.000, 0.278]
+  nearmiss                    9/20   0.450  [0.258, 0.658]
+  offtopic                   11/30   0.367  [0.219, 0.545]
+  by_tag (exact_call_acc):
+  indirect                    7/36   0.194  [0.098, 0.350]
+  label_wording              15/19   0.789  [0.567, 0.915]
+  short                      27/36   0.750  [0.589, 0.862]
+  slang                      11/37   0.297  [0.175, 0.458]
+  trap                        3/9    0.333  [0.121, 0.646]
+  typo                       21/31   0.677  [0.501, 0.814]
+  voice                      11/20   0.550  [0.342, 0.742]
+  latency_ms: n=220 median=33.6 p95=41.5 (nearest-rank)

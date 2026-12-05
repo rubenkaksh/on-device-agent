@@ -1,0 +1,150 @@
+{"query": "list all cards", "answers": [{"name": "list_cards", "arguments": {}}], "group": "t2-lc-01", "kind": "positive", "tags": ["short"]}
+{"query": "show every card", "answers": [{"name": "list_cards", "arguments": {}}], "group": "t2-lc-01", "kind": "positive", "tags": ["short"]}
+{"query": "all cards pls", "answers": [{"name": "list_cards", "arguments": {}}], "group": "t2-lc-01", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "show me the whole queue", "answers": [{"name": "list_cards", "arguments": {}}], "group": "t2-lc-01", "kind": "positive", "tags": ["long"]}
+{"query": "which cards are approved", "answers": [{"name": "list_cards", "arguments": {"status": "APPROVED"}}], "group": "t2-lc-02", "kind": "positive", "tags": ["short"]}
+{"query": "approved cards pls", "answers": [{"name": "list_cards", "arguments": {"status": "APPROVED"}}], "group": "t2-lc-02", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "show me the approved ones", "answers": [{"name": "list_cards", "arguments": {"status": "APPROVED"}}], "group": "t2-lc-02", "kind": "positive", "tags": ["voice"]}
+{"query": "anything approved right now?", "answers": [{"name": "list_cards", "arguments": {"status": "APPROVED"}}], "group": "t2-lc-02", "kind": "positive", "tags": ["long"]}
+{"query": "show draft cards", "answers": [{"name": "list_cards", "arguments": {"status": "DRAFT"}}], "group": "t2-lc-03", "kind": "positive", "tags": ["short"]}
+{"query": "list the drafts", "answers": [{"name": "list_cards", "arguments": {"status": "DRAFT"}}], "group": "t2-lc-03", "kind": "positive", "tags": ["short"]}
+{"query": "whats still in draft", "answers": [{"name": "list_cards", "arguments": {"status": "DRAFT"}}], "group": "t2-lc-03", "kind": "positive", "tags": ["slang"]}
+{"query": "cards in draft status", "answers": [{"name": "list_cards", "arguments": {"status": "DRAFT"}}], "group": "t2-lc-03", "kind": "positive", "tags": ["long"]}
+{"query": "list blocked", "answers": [{"name": "list_cards", "arguments": {"status": "BLOCKED"}}], "group": "t2-lc-04", "kind": "positive", "tags": ["short"]}
+{"query": "which cards are blocked", "answers": [{"name": "list_cards", "arguments": {"status": "BLOCKED"}}], "group": "t2-lc-04", "kind": "positive", "tags": ["short"]}
+{"query": "blocked cards", "answers": [{"name": "list_cards", "arguments": {"status": "BLOCKED"}}], "group": "t2-lc-04", "kind": "positive", "tags": ["short"]}
+{"query": "any blocked tasks?", "answers": [{"name": "list_cards", "arguments": {"status": "BLOCKED"}}], "group": "t2-lc-04", "kind": "positive", "tags": ["voice"]}
+{"query": "whats running", "answers": [{"name": "list_cards", "arguments": {"status": "RUNNING"}}], "group": "t2-lc-05", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "cards in progress", "answers": [{"name": "list_cards", "arguments": {"status": "RUNNING"}}], "group": "t2-lc-05", "kind": "positive", "tags": ["short"]}
+{"query": "list running cards", "answers": [{"name": "list_cards", "arguments": {"status": "RUNNING"}}], "group": "t2-lc-05", "kind": "positive", "tags": ["short"]}
+{"query": "whats currently in flight", "answers": [{"name": "list_cards", "arguments": {"status": "RUNNING"}}], "group": "t2-lc-05", "kind": "positive", "tags": ["long"]}
+{"query": "show finished cards", "answers": [{"name": "list_cards", "arguments": {"status": "DONE"}}], "group": "t2-lc-06", "kind": "positive", "tags": ["short"]}
+{"query": "list done", "answers": [{"name": "list_cards", "arguments": {"status": "DONE"}}], "group": "t2-lc-06", "kind": "positive", "tags": ["short"]}
+{"query": "which cards are done", "answers": [{"name": "list_cards", "arguments": {"status": "DONE"}}], "group": "t2-lc-06", "kind": "positive", "tags": ["short"]}
+{"query": "completed cards pls", "answers": [{"name": "list_cards", "arguments": {"status": "DONE"}}], "group": "t2-lc-06", "kind": "positive", "tags": ["slang"]}
+{"query": "creators house cards", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house"}}], "group": "t2-lc-07", "kind": "positive", "tags": ["short"]}
+{"query": "list cards for creators house", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house"}}], "group": "t2-lc-07", "kind": "positive", "tags": ["short"]}
+{"query": "show creators_house queue", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house"}}], "group": "t2-lc-07", "kind": "positive", "tags": ["id_form"]}
+{"query": "librosa cards", "answers": [{"name": "list_cards", "arguments": {"project": "librosa-service"}}], "group": "t2-lc-08", "kind": "positive", "tags": ["short"]}
+{"query": "whats on the librosa queue", "answers": [{"name": "list_cards", "arguments": {"project": "librosa-service"}}], "group": "t2-lc-08", "kind": "positive", "tags": ["voice"]}
+{"query": "list librosa-service cards", "answers": [{"name": "list_cards", "arguments": {"project": "librosa-service"}}], "group": "t2-lc-08", "kind": "positive", "tags": ["id_form"]}
+{"query": "bhagdori cards", "answers": [{"name": "list_cards", "arguments": {"project": "bhagdori"}}], "group": "t2-lc-09", "kind": "positive", "tags": ["short"]}
+{"query": "list cards for bhagdori", "answers": [{"name": "list_cards", "arguments": {"project": "bhagdori"}}], "group": "t2-lc-09", "kind": "positive", "tags": ["short"]}
+{"query": "bhagdori queue pls", "answers": [{"name": "list_cards", "arguments": {"project": "bhagdori"}}], "group": "t2-lc-09", "kind": "positive", "tags": ["slang"]}
+{"query": "the revenue app cards", "answers": [{"name": "list_cards", "arguments": {"project": "revenue"}}], "group": "t2-lc-10", "kind": "positive", "tags": ["short"]}
+{"query": "list cards for revenue", "answers": [{"name": "list_cards", "arguments": {"project": "revenue"}}], "group": "t2-lc-10", "kind": "positive", "tags": ["short"]}
+{"query": "revenue queue", "answers": [{"name": "list_cards", "arguments": {"project": "revenue"}}], "group": "t2-lc-10", "kind": "positive", "tags": ["short"]}
+{"query": "vidanta ar cards", "answers": [{"name": "list_cards", "arguments": {"project": "vidanta-ar"}}], "group": "t2-lc-11", "kind": "positive", "tags": ["short"]}
+{"query": "list cards for vidanta-ar", "answers": [{"name": "list_cards", "arguments": {"project": "vidanta-ar"}}], "group": "t2-lc-11", "kind": "positive", "tags": ["id_form"]}
+{"query": "vidanta-ar queue", "answers": [{"name": "list_cards", "arguments": {"project": "vidanta-ar"}}], "group": "t2-lc-11", "kind": "positive", "tags": ["short"]}
+{"query": "kids play cards", "answers": [{"name": "list_cards", "arguments": {"project": "kids-play"}}], "group": "t2-lc-12", "kind": "positive", "tags": ["short"]}
+{"query": "list kids-play cards", "answers": [{"name": "list_cards", "arguments": {"project": "kids-play"}}], "group": "t2-lc-12", "kind": "positive", "tags": ["id_form"]}
+{"query": "show the kids play queue", "answers": [{"name": "list_cards", "arguments": {"project": "kids-play"}}], "group": "t2-lc-12", "kind": "positive", "tags": ["voice"]}
+{"query": "swatchwear cards", "answers": [{"name": "list_cards", "arguments": {"project": "swatchwear"}}], "group": "t2-lc-13", "kind": "positive", "tags": ["short"]}
+{"query": "list cards for swatchwear", "answers": [{"name": "list_cards", "arguments": {"project": "swatchwear"}}], "group": "t2-lc-13", "kind": "positive", "tags": ["short"]}
+{"query": "swatch wear queue pls", "answers": [{"name": "list_cards", "arguments": {"project": "swatchwear"}}], "group": "t2-lc-13", "kind": "positive", "tags": ["slang"]}
+{"query": "cheque tracker cards", "answers": [{"name": "list_cards", "arguments": {"project": "cheque-tracker"}}], "group": "t2-lc-14", "kind": "positive", "tags": ["short"]}
+{"query": "list cards for cheque-tracker", "answers": [{"name": "list_cards", "arguments": {"project": "cheque-tracker"}}], "group": "t2-lc-14", "kind": "positive", "tags": ["id_form"]}
+{"query": "show the cheque tracker queue", "answers": [{"name": "list_cards", "arguments": {"project": "cheque-tracker"}}], "group": "t2-lc-14", "kind": "positive", "tags": ["voice"]}
+{"query": "product manager cards", "answers": [{"name": "list_cards", "arguments": {"project": "product_manager"}}], "group": "t2-lc-15", "kind": "positive", "tags": ["short"]}
+{"query": "list cards for product_manager", "answers": [{"name": "list_cards", "arguments": {"project": "product_manager"}}], "group": "t2-lc-15", "kind": "positive", "tags": ["id_form"]}
+{"query": "show the product manager queue", "answers": [{"name": "list_cards", "arguments": {"project": "product_manager"}}], "group": "t2-lc-15", "kind": "positive", "tags": ["voice"]}
+{"query": "ledgerose cards", "answers": [{"name": "list_cards", "arguments": {"project": "ledgerose"}}], "group": "t2-lc-16", "kind": "positive", "tags": ["short"]}
+{"query": "list cards for ledgerose", "answers": [{"name": "list_cards", "arguments": {"project": "ledgerose"}}], "group": "t2-lc-16", "kind": "positive", "tags": ["short"]}
+{"query": "ledgerose queue", "answers": [{"name": "list_cards", "arguments": {"project": "ledgerose"}}], "group": "t2-lc-16", "kind": "positive", "tags": ["short"]}
+{"query": "pull up approved cards for creators house", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house", "status": "APPROVED"}}], "group": "t2-lc-17", "kind": "positive", "tags": ["long"]}
+{"query": "creators house approved cards", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house", "status": "APPROVED"}}], "group": "t2-lc-17", "kind": "positive", "tags": ["short"]}
+{"query": "approved creators_house tasks", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house", "status": "APPROVED"}}], "group": "t2-lc-17", "kind": "positive", "tags": ["id_form"]}
+{"query": "draft cards for librosa", "answers": [{"name": "list_cards", "arguments": {"project": "librosa-service", "status": "DRAFT"}}], "group": "t2-lc-18", "kind": "positive", "tags": ["short"]}
+{"query": "librosa drafts", "answers": [{"name": "list_cards", "arguments": {"project": "librosa-service", "status": "DRAFT"}}], "group": "t2-lc-18", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "what drafts does librosa have", "answers": [{"name": "list_cards", "arguments": {"project": "librosa-service", "status": "DRAFT"}}], "group": "t2-lc-18", "kind": "positive", "tags": ["long"]}
+{"query": "show T471", "answers": [{"name": "show_card", "arguments": {"id": "T471"}}], "group": "t2-sc-01", "kind": "positive", "tags": ["short"]}
+{"query": "show me T471", "answers": [{"name": "show_card", "arguments": {"id": "T471"}}], "group": "t2-sc-01", "kind": "positive", "tags": ["short"]}
+{"query": "pull up T471", "answers": [{"name": "show_card", "arguments": {"id": "T471"}}], "group": "t2-sc-01", "kind": "positive", "tags": ["short"]}
+{"query": "show t471", "answers": [{"name": "show_card", "arguments": {"id": "T471"}}], "group": "t2-sc-01", "kind": "positive", "tags": ["id_form", "typo"]}
+{"query": "card 468", "answers": [{"name": "show_card", "arguments": {"id": "T468"}}], "group": "t2-sc-02", "kind": "positive", "tags": ["id_form"]}
+{"query": "card 468 please", "answers": [{"name": "show_card", "arguments": {"id": "T468"}}], "group": "t2-sc-02", "kind": "positive", "tags": ["id_form"]}
+{"query": "show card 468", "answers": [{"name": "show_card", "arguments": {"id": "T468"}}], "group": "t2-sc-02", "kind": "positive", "tags": ["id_form"]}
+{"query": "card #468", "answers": [{"name": "show_card", "arguments": {"id": "T468"}}], "group": "t2-sc-02", "kind": "positive", "tags": ["id_form", "short"]}
+{"query": "what is T412", "answers": [{"name": "show_card", "arguments": {"id": "T412"}}], "group": "t2-sc-03", "kind": "positive", "tags": ["short"]}
+{"query": "whats T412", "answers": [{"name": "show_card", "arguments": {"id": "T412"}}], "group": "t2-sc-03", "kind": "positive", "tags": ["slang"]}
+{"query": "what is T412 about", "answers": [{"name": "show_card", "arguments": {"id": "T412"}}], "group": "t2-sc-03", "kind": "positive", "tags": ["long"]}
+{"query": "what's T412?", "answers": [{"name": "show_card", "arguments": {"id": "T412"}}], "group": "t2-sc-03", "kind": "positive", "tags": ["voice"]}
+{"query": "details on t23", "answers": [{"name": "show_card", "arguments": {"id": "T23"}}], "group": "t2-sc-04", "kind": "positive", "tags": ["id_form"]}
+{"query": "details for T23", "answers": [{"name": "show_card", "arguments": {"id": "T23"}}], "group": "t2-sc-04", "kind": "positive", "tags": ["short"]}
+{"query": "t23 details", "answers": [{"name": "show_card", "arguments": {"id": "T23"}}], "group": "t2-sc-04", "kind": "positive", "tags": ["short"]}
+{"query": "info on T23", "answers": [{"name": "show_card", "arguments": {"id": "T23"}}], "group": "t2-sc-04", "kind": "positive", "tags": ["short"]}
+{"query": "creators_house:T470", "answers": [{"name": "show_card", "arguments": {"id": "creators_house:T470"}}], "group": "t2-sc-05", "kind": "positive", "tags": ["id_form"]}
+{"query": "show creators house T470", "answers": [{"name": "show_card", "arguments": {"id": "creators_house:T470"}}], "group": "t2-sc-05", "kind": "positive", "tags": ["short"]}
+{"query": "creators house card T470", "answers": [{"name": "show_card", "arguments": {"id": "creators_house:T470"}}], "group": "t2-sc-05", "kind": "positive", "tags": ["short"]}
+{"query": "T470 in creators house", "answers": [{"name": "show_card", "arguments": {"id": "creators_house:T470"}}], "group": "t2-sc-05", "kind": "positive", "tags": ["long"]}
+{"query": "librosa:T118", "answers": [{"name": "show_card", "arguments": {"id": "librosa-service:T118"}}], "group": "t2-sc-06", "kind": "positive", "tags": ["id_form"]}
+{"query": "show librosa T118", "answers": [{"name": "show_card", "arguments": {"id": "librosa-service:T118"}}], "group": "t2-sc-06", "kind": "positive", "tags": ["short"]}
+{"query": "librosa card T118", "answers": [{"name": "show_card", "arguments": {"id": "librosa-service:T118"}}], "group": "t2-sc-06", "kind": "positive", "tags": ["short"]}
+{"query": "T118 for librosa", "answers": [{"name": "show_card", "arguments": {"id": "librosa-service:T118"}}], "group": "t2-sc-06", "kind": "positive", "tags": ["short"]}
+{"query": "bhagdori:T305", "answers": [{"name": "show_card", "arguments": {"id": "bhagdori:T305"}}], "group": "t2-sc-07", "kind": "positive", "tags": ["id_form"]}
+{"query": "show bhagdori T305", "answers": [{"name": "show_card", "arguments": {"id": "bhagdori:T305"}}], "group": "t2-sc-07", "kind": "positive", "tags": ["short"]}
+{"query": "bhagdori card 305", "answers": [{"name": "show_card", "arguments": {"id": "bhagdori:T305"}}], "group": "t2-sc-07", "kind": "positive", "tags": ["short"]}
+{"query": "T305 on bhagdori", "answers": [{"name": "show_card", "arguments": {"id": "bhagdori:T305"}}], "group": "t2-sc-07", "kind": "positive", "tags": ["long"]}
+{"query": "revenue:T19", "answers": [{"name": "show_card", "arguments": {"id": "revenue:T19"}}], "group": "t2-sc-08", "kind": "positive", "tags": ["id_form"]}
+{"query": "show T19 in the revenue app", "answers": [{"name": "show_card", "arguments": {"id": "revenue:T19"}}], "group": "t2-sc-08", "kind": "positive", "tags": ["long"]}
+{"query": "revenue card 19", "answers": [{"name": "show_card", "arguments": {"id": "revenue:T19"}}], "group": "t2-sc-08", "kind": "positive", "tags": ["short"]}
+{"query": "T19 revenue", "answers": [{"name": "show_card", "arguments": {"id": "revenue:T19"}}], "group": "t2-sc-08", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "show T347", "answers": [{"name": "show_card", "arguments": {"id": "T347"}}], "group": "t2-sc-09", "kind": "positive", "tags": ["short"]}
+{"query": "show me the T347 card", "answers": [{"name": "show_card", "arguments": {"id": "T347"}}], "group": "t2-sc-09", "kind": "positive", "tags": ["voice"]}
+{"query": "pull up T347 card", "answers": [{"name": "show_card", "arguments": {"id": "T347"}}], "group": "t2-sc-09", "kind": "positive", "tags": ["short"]}
+{"query": "T347 full details", "answers": [{"name": "show_card", "arguments": {"id": "T347"}}], "group": "t2-sc-09", "kind": "positive", "tags": ["long"]}
+{"query": "tell me about T407", "answers": [{"name": "show_card", "arguments": {"id": "T407"}}], "group": "t2-sc-10", "kind": "positive", "tags": ["voice"]}
+{"query": "describe T407", "answers": [{"name": "show_card", "arguments": {"id": "T407"}}], "group": "t2-sc-10", "kind": "positive", "tags": ["short"]}
+{"query": "what does T407 say", "answers": [{"name": "show_card", "arguments": {"id": "T407"}}], "group": "t2-sc-10", "kind": "positive", "tags": ["short"]}
+{"query": "T407 summary", "answers": [{"name": "show_card", "arguments": {"id": "T407"}}], "group": "t2-sc-10", "kind": "positive", "tags": ["short"]}
+{"query": "show card 12 please", "answers": [{"name": "show_card", "arguments": {"id": "T12"}}], "group": "t2-sc-11", "kind": "positive", "tags": ["id_form"]}
+{"query": "show T12", "answers": [{"name": "show_card", "arguments": {"id": "T12"}}], "group": "t2-sc-11", "kind": "positive", "tags": ["short"]}
+{"query": "T12 full details", "answers": [{"name": "show_card", "arguments": {"id": "T12"}}], "group": "t2-sc-11", "kind": "positive", "tags": ["short"]}
+{"query": "card 12", "answers": [{"name": "show_card", "arguments": {"id": "T12"}}], "group": "t2-sc-11", "kind": "positive", "tags": ["short"]}
+{"query": "T464 details", "answers": [{"name": "show_card", "arguments": {"id": "T464"}}], "group": "t2-sc-12", "kind": "positive", "tags": ["short"]}
+{"query": "show T464 card", "answers": [{"name": "show_card", "arguments": {"id": "T464"}}], "group": "t2-sc-12", "kind": "positive", "tags": ["short"]}
+{"query": "card 464 details", "answers": [{"name": "show_card", "arguments": {"id": "T464"}}], "group": "t2-sc-12", "kind": "positive", "tags": ["id_form"]}
+{"query": "full info on T464", "answers": [{"name": "show_card", "arguments": {"id": "T464"}}], "group": "t2-sc-12", "kind": "positive", "tags": ["long"]}
+{"query": "kids-play:T201", "answers": [{"name": "show_card", "arguments": {"id": "kids-play:T201"}}], "group": "t2-sc-13", "kind": "positive", "tags": ["id_form"]}
+{"query": "show kids play T201", "answers": [{"name": "show_card", "arguments": {"id": "kids-play:T201"}}], "group": "t2-sc-13", "kind": "positive", "tags": ["short"]}
+{"query": "kids play card T201", "answers": [{"name": "show_card", "arguments": {"id": "kids-play:T201"}}], "group": "t2-sc-13", "kind": "positive", "tags": ["short"]}
+{"query": "T201 on the kids play queue", "answers": [{"name": "show_card", "arguments": {"id": "kids-play:T201"}}], "group": "t2-sc-13", "kind": "positive", "tags": ["long"]}
+{"query": "swatchwear:T33", "answers": [{"name": "show_card", "arguments": {"id": "swatchwear:T33"}}], "group": "t2-sc-14", "kind": "positive", "tags": ["id_form"]}
+{"query": "show swatchwear T33", "answers": [{"name": "show_card", "arguments": {"id": "swatchwear:T33"}}], "group": "t2-sc-14", "kind": "positive", "tags": ["short"]}
+{"query": "swatchwear card 33", "answers": [{"name": "show_card", "arguments": {"id": "swatchwear:T33"}}], "group": "t2-sc-14", "kind": "positive", "tags": ["short"]}
+{"query": "T33 for swatchwear", "answers": [{"name": "show_card", "arguments": {"id": "swatchwear:T33"}}], "group": "t2-sc-14", "kind": "positive", "tags": ["short"]}
+{"query": "cheque-tracker:T76", "answers": [{"name": "show_card", "arguments": {"id": "cheque-tracker:T76"}}], "group": "t2-sc-15", "kind": "positive", "tags": ["id_form"]}
+{"query": "show cheque tracker T76", "answers": [{"name": "show_card", "arguments": {"id": "cheque-tracker:T76"}}], "group": "t2-sc-15", "kind": "positive", "tags": ["short"]}
+{"query": "cheque tracker card 76", "answers": [{"name": "show_card", "arguments": {"id": "cheque-tracker:T76"}}], "group": "t2-sc-15", "kind": "positive", "tags": ["short"]}
+{"query": "T76 on the cheque tracker", "answers": [{"name": "show_card", "arguments": {"id": "cheque-tracker:T76"}}], "group": "t2-sc-15", "kind": "positive", "tags": ["long"]}
+{"query": "show card", "answers": [], "group": "t2-ma-01", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short"]}
+{"query": "show card pls", "answers": [], "group": "t2-ma-01", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short", "slang"]}
+{"query": "details", "answers": [], "group": "t2-ma-02", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short"]}
+{"query": "open the card", "answers": [], "group": "t2-ma-02", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short"]}
+{"query": "show me a card", "answers": [], "group": "t2-ma-03", "kind": "missing_arg", "target_tool": "show_card", "tags": ["voice"]}
+{"query": "full details of the card", "answers": [], "group": "t2-ma-03", "kind": "missing_arg", "target_tool": "show_card", "tags": ["long"]}
+{"query": "card details", "answers": [], "group": "t2-ma-04", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short"]}
+{"query": "whats the card about", "answers": [], "group": "t2-ma-04", "kind": "missing_arg", "target_tool": "show_card", "tags": ["slang"]}
+{"query": "pull up a card", "answers": [], "group": "t2-ma-05", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short"]}
+{"query": "show card details", "answers": [], "group": "t2-ma-05", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short"]}
+{"query": "remove card T88", "answers": [], "group": "t2-nm-01", "kind": "nearmiss", "tags": ["short"]}
+{"query": "trash card 44", "answers": [], "group": "t2-nm-01", "kind": "nearmiss", "tags": ["short"]}
+{"query": "delete the T12 card for good", "answers": [], "group": "t2-nm-01", "kind": "nearmiss", "tags": ["long"]}
+{"query": "get rid of card T301", "answers": [], "group": "t2-nm-01", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "edit the title of T300", "answers": [], "group": "t2-nm-02", "kind": "nearmiss", "tags": ["short"]}
+{"query": "rewrite the body of T300", "answers": [], "group": "t2-nm-02", "kind": "nearmiss", "tags": ["short"]}
+{"query": "change the notes on card 205", "answers": [], "group": "t2-nm-02", "kind": "nearmiss", "tags": ["long"]}
+{"query": "rename T12 to something else", "answers": [], "group": "t2-nm-02", "kind": "nearmiss", "tags": ["short"]}
+{"query": "list cards owned by sam", "answers": [], "group": "t2-nm-03", "kind": "nearmiss", "tags": ["short"]}
+{"query": "what did i finish yesterday", "answers": [], "group": "t2-nm-03", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "cards created last week", "answers": [], "group": "t2-nm-03", "kind": "nearmiss", "tags": ["short"]}
+{"query": "list cards due on friday", "answers": [], "group": "t2-nm-03", "kind": "nearmiss", "tags": ["short"]}
+{"query": "show the librosa refactor card", "answers": [], "group": "t2-nm-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "show the card about the login bug", "answers": [], "group": "t2-nm-04", "kind": "nearmiss", "tags": ["long"]}
+{"query": "pull up the onboarding screen card", "answers": [], "group": "t2-nm-04", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "show the card called invoice export", "answers": [], "group": "t2-nm-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "list everything ever", "answers": [], "group": "t2-nm-05", "kind": "nearmiss", "tags": ["short"]}
+{"query": "dump the whole history of every card", "answers": [], "group": "t2-nm-05", "kind": "nearmiss", "tags": ["long"]}
+{"query": "every card since 2024", "answers": [], "group": "t2-nm-05", "kind": "nearmiss", "tags": ["short"]}
+{"query": "archive all done cards", "answers": [], "group": "t2-nm-05", "kind": "nearmiss", "tags": ["short"]}

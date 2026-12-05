@@ -1,0 +1,104 @@
+{
+  "name": "house_v3_real_heldout",
+  "mode": "actions",
+  "metrics": {
+    "exact_call_acc": {
+      "k": 2,
+      "n": 2,
+      "prop": 1.0,
+      "ci": [
+        0.34237195288961925,
+        1.0
+      ],
+      "n_zero": false
+    },
+    "tool_name_acc": {
+      "k": 2,
+      "n": 2,
+      "prop": 1.0,
+      "ci": [
+        0.34237195288961925,
+        1.0
+      ],
+      "n_zero": false
+    },
+    "arg_exact_given_name": {
+      "k": 2,
+      "n": 2,
+      "prop": 1.0,
+      "ci": [
+        0.34237195288961925,
+        1.0
+      ],
+      "n_zero": false
+    },
+    "offtopic_rejection": {
+      "k": 7,
+      "n": 7,
+      "prop": 1.0,
+      "ci": [
+        0.6456611570247934,
+        1.0
+      ],
+      "n_zero": false
+    },
+    "false_rejection": {
+      "k": 0,
+      "n": 2,
+      "prop": 0.0,
+      "ci": [
+        0.0,
+        0.6576280471103807
+      ],
+      "n_zero": false
+    },
+    "parse_failure": {
+      "k": 0,
+      "n": 9,
+      "prop": 0.0,
+      "ci": [
+        0.0,
+        0.2991527535509594
+      ],
+      "n_zero": false
+    }
+  },
+  "by_kind": {
+    "missing_arg": {
+      "k": 1,
+      "n": 1,
+      "prop": 1.0,
+      "ci": [
+        0.20654329147389294,
+        1.0
+      ],
+      "n_zero": false
+    },
+    "nearmiss": {
+      "k": 2,
+      "n": 2,
+      "prop": 1.0,
+      "ci": [
+        0.34237195288961925,
+        1.0
+      ],
+      "n_zero": false
+    },
+    "offtopic": {
+      "k": 4,
+      "n": 4,
+      "prop": 1.0,
+      "ci": [
+        0.5100999795960008,
+        1.0
+      ],
+      "n_zero": false
+    }
+  },
+  "by_tag": {},
+  "latency_ms": {
+    "n": 9,
+    "median": 1569.2,
+    "p95": 1771.7
+  }
+}

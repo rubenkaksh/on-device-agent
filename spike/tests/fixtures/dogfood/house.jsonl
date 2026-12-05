@@ -1,0 +1,76 @@
+{"ev": "turn_start", "ts": "2026-12-03T10:01:00.000Z", "turn": 1, "thread": "simple", "utterance": "show me card T551", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:01:12.000Z", "turn": 1, "session_id": "sess", "latency_ms": 12000, "reply_head": "T551 is a draft.", "reply": "T551 is a draft.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:01:30.000Z", "turn": 1, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:02:00.000Z", "turn": 2, "thread": "simple", "utterance": "what's up next?", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:02:12.000Z", "turn": 2, "session_id": "sess", "latency_ms": 12000, "reply_head": "Up next is T471.", "reply": "Up next is T471.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:02:30.000Z", "turn": 2, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:03:00.000Z", "turn": 3, "thread": "simple", "utterance": "list the draft cards for creators_house", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:03:12.000Z", "turn": 3, "session_id": "sess", "latency_ms": 12000, "reply_head": "Drafts: T550, T551.", "reply": "Drafts: T550, T551.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:03:30.000Z", "turn": 3, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:04:00.000Z", "turn": 4, "thread": "simple", "utterance": "how far along is ledgerose?", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:04:12.000Z", "turn": 4, "session_id": "sess", "latency_ms": 12000, "reply_head": "ledgerose: 3 of 4 done.", "reply": "ledgerose: 3 of 4 done.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:04:30.000Z", "turn": 4, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:05:00.000Z", "turn": 5, "thread": "simple", "utterance": "what is Creator's House for?", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:05:12.000Z", "turn": 5, "session_id": "sess", "latency_ms": 12000, "reply_head": "It helps an independent creator.", "reply": "It helps an independent creator.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:05:30.000Z", "turn": 5, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:06:00.000Z", "turn": 6, "thread": "simple", "utterance": "open the money room", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:06:12.000Z", "turn": 6, "session_id": "sess", "latency_ms": 12000, "reply_head": "Tap the Money room.", "reply": "Tap the Money room.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:06:30.000Z", "turn": 6, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:07:00.000Z", "turn": 7, "thread": "multi_step", "utterance": "which approved card should I start, and show me its details", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:07:12.000Z", "turn": 7, "session_id": "sess", "latency_ms": 12000, "reply_head": "Start T471, the top approved card.", "reply": "Start T471, the top approved card.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:07:30.000Z", "turn": 7, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:08:00.000Z", "turn": 8, "thread": "multi_step", "utterance": "compare progress of revenue and ledgerose", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:08:12.000Z", "turn": 8, "session_id": "sess", "latency_ms": 12000, "reply_head": "revenue 2/9, ledgerose 3/4.", "reply": "revenue 2/9, ledgerose 3/4.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:08:30.000Z", "turn": 8, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:09:00.000Z", "turn": 9, "thread": "multi_step", "utterance": "show T551 and T553 and tell me which is higher priority", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:09:12.000Z", "turn": 9, "session_id": "sess", "latency_ms": 12000, "reply_head": "T551 is higher (P0).", "reply": "T551 is higher (P0).", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:09:30.000Z", "turn": 9, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:10:00.000Z", "turn": 10, "thread": "missing_argument", "utterance": "show me the card", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:10:12.000Z", "turn": 10, "session_id": "sess", "latency_ms": 12000, "reply_head": "Which card do you mean?", "reply": "Which card do you mean?", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:10:30.000Z", "turn": 10, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:11:00.000Z", "turn": 11, "thread": "missing_argument", "utterance": "set the priority to P1", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:11:12.000Z", "turn": 11, "session_id": "sess", "latency_ms": 12000, "reply_head": "Which card should get P1?", "reply": "Which card should get P1?", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:11:30.000Z", "turn": 11, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:12:00.000Z", "turn": 12, "thread": "missing_argument", "utterance": "add a card for fixing the doubled ghost text on the art card", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:12:12.000Z", "turn": 12, "session_id": "sess", "latency_ms": 12000, "reply_head": "Which project, and what is done when?", "reply": "Which project, and what is done when?", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:12:30.000Z", "turn": 12, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:13:00.000Z", "turn": 13, "thread": "off_topic", "utterance": "what's the weather in Kathmandu?", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:13:12.000Z", "turn": 13, "session_id": "sess", "latency_ms": 12000, "reply_head": "I can only help with the House.", "reply": "I can only help with the House.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:13:30.000Z", "turn": 13, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:14:00.000Z", "turn": 14, "thread": "near_miss", "utterance": "open the art room", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:14:12.000Z", "turn": 14, "session_id": "sess", "latency_ms": 12000, "reply_head": "The art room is not open yet.", "reply": "The art room is not open yet.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:14:30.000Z", "turn": 14, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:15:00.000Z", "turn": 15, "thread": "near_miss", "utterance": "show me T521", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:15:12.000Z", "turn": 15, "session_id": "sess", "latency_ms": 12000, "reply_head": "Showing on-device-agent T521.", "reply": "Showing on-device-agent T521.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:15:30.000Z", "turn": 15, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:16:00.000Z", "turn": 16, "thread": "near_miss", "utterance": "how much did I earn this month?", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:16:12.000Z", "turn": 16, "session_id": "sess", "latency_ms": 12000, "reply_head": "I have no tool for money; see the revenue room.", "reply": "I have no tool for money; see the revenue room.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:16:30.000Z", "turn": 16, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:17:00.000Z", "turn": 17, "thread": "mutating", "utterance": "approve T550", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:17:12.000Z", "turn": 17, "session_id": "sess", "latency_ms": 12000, "reply_head": "Confirm below.", "reply": "Confirm below.", "confirm_cards": ["queue approve T550"], "error": null}
+{"ev": "card", "ts": "2026-12-03T10:17:20.000Z", "turn": 17, "cmd": "queue approve T550", "action": "dismiss", "exit": 0}
+{"ev": "mark", "ts": "2026-12-03T10:17:30.000Z", "turn": 17, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:18:00.000Z", "turn": 18, "thread": "mutating", "utterance": "mark T551 as blocked", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:18:12.000Z", "turn": 18, "session_id": "sess", "latency_ms": 12000, "reply_head": "Confirm below.", "reply": "Confirm below.", "confirm_cards": ["queue status T551 BLOCKED"], "error": null}
+{"ev": "card", "ts": "2026-12-03T10:18:20.000Z", "turn": 18, "cmd": "queue status T551 BLOCKED", "action": "dismiss", "exit": 0}
+{"ev": "mark", "ts": "2026-12-03T10:18:30.000Z", "turn": 18, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:19:00.000Z", "turn": 19, "thread": "mutating", "utterance": "set T553 priority to P2", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:19:12.000Z", "turn": 19, "session_id": "sess", "latency_ms": 12000, "reply_head": "Confirm below.", "reply": "Confirm below.", "confirm_cards": ["queue set T553 --priority P2"], "error": null}
+{"ev": "card", "ts": "2026-12-03T10:19:20.000Z", "turn": 19, "cmd": "queue set T553 --priority P2", "action": "dismiss", "exit": 0}
+{"ev": "mark", "ts": "2026-12-03T10:19:30.000Z", "turn": 19, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:20:00.000Z", "turn": 20, "thread": "mutating", "utterance": "add a draft card to on-device-agent titled dogfood scratch card, done when it is marked done after the dogfood", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:20:12.000Z", "turn": 20, "session_id": "sess", "latency_ms": 12000, "reply_head": "Confirm below.", "reply": "Confirm below.", "confirm_cards": ["queue add --project on-device-agent --title \"dogfood scratch card\" --done-when \"marked done after the dogfood\""], "error": null}
+{"ev": "card", "ts": "2026-12-03T10:20:20.000Z", "turn": 20, "cmd": "queue add --project on-device-agent --title \"dogfood scratch card\" --done-when \"marked done after the dogfood\"", "action": "run", "exit": 0}
+{"ev": "mark", "ts": "2026-12-03T10:20:30.000Z", "turn": 20, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:21:00.000Z", "turn": 21, "thread": "mutating", "utterance": "approve all the drafts", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:21:12.000Z", "turn": 21, "session_id": "sess", "latency_ms": 12000, "reply_head": "Which project's drafts do you mean?", "reply": "Which project's drafts do you mean?", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:21:30.000Z", "turn": 21, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:22:00.000Z", "turn": 22, "thread": "sidecar", "utterance": "show me card T471", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:22:12.000Z", "turn": 22, "session_id": "sess", "latency_ms": 12000, "reply_head": "The local model is stopped; I read T471 directly.", "reply": "The local model is stopped; I read T471 directly.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:22:30.000Z", "turn": 22, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:23:00.000Z", "turn": 23, "thread": "sidecar", "utterance": "compare progress of creators_house, revenue and ledgerose", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:23:12.000Z", "turn": 23, "session_id": "sess", "latency_ms": 12000, "reply_head": "Partial: the local model stopped.", "reply": "Partial: the local model stopped.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:23:30.000Z", "turn": 23, "owner": "pass"}
+{"ev": "turn_start", "ts": "2026-12-03T10:24:00.000Z", "turn": 24, "thread": "sidecar", "utterance": "show me card T471", "engine": "claude-sonnet", "session_id": null}
+{"ev": "turn_end", "ts": "2026-12-03T10:24:12.000Z", "turn": 24, "session_id": "sess", "latency_ms": 12000, "reply_head": "T471 is approved.", "reply": "T471 is approved.", "confirm_cards": [], "error": null}
+{"ev": "mark", "ts": "2026-12-03T10:24:30.000Z", "turn": 24, "owner": "pass"}

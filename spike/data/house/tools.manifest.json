@@ -1,0 +1,243 @@
+{
+ "contractVersion": 1,
+ "hash": "6debe9dbee4ae74c273823a511b710f0b3b4fb58e5c8495cf285f0dd62ef7c7f",
+ "vocab": {
+  "card_status": [
+   "DRAFT",
+   "APPROVED",
+   "RUNNING",
+   "DONE",
+   "BLOCKED"
+  ],
+  "card_id_pattern": "([a-z0-9_-]+:)?T\\d{1,4}",
+  "rooms": [
+   "product",
+   "money"
+  ],
+  "room_labels": {
+   "product": "Products",
+   "money": "Money"
+  },
+  "repos": [
+   "umbrella",
+   "revenue",
+   "product_manager",
+   "ledgerose",
+   "house"
+  ]
+ },
+ "tools": [
+  {
+   "name": "house__open_room",
+   "module": "house",
+   "description": "Open one room of Creator's House, launching that manager app. Rooms: product = the product manager (queue board, cards, tasks, products); money = the Revenue app (revenue streams, income). The art room is not open yet; do not call this for art.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "room": {
+      "type": "string",
+      "enum": [
+       "product",
+       "money"
+      ],
+      "description": "Which room to open."
+     }
+    },
+    "required": [
+     "room"
+    ]
+   },
+   "mutating": false
+  },
+  {
+   "name": "products__list_cards",
+   "module": "products",
+   "description": "List queue cards (tasks), optionally for one project and/or one status. Use for 'what is approved', 'show draft cards for X', 'list blocked'.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "project": {
+      "type": "string",
+      "enum": [
+       "creators_house",
+       "revenue",
+       "product_manager",
+       "ledgerose",
+       "general",
+       "bhagdori",
+       "vakund",
+       "vidanta",
+       "vidanta-ar",
+       "librosa-service",
+       "on-device-agent",
+       "kids-play",
+       "funkg-piano",
+       "khel-service",
+       "swatchwear",
+       "cheque-tracker",
+       "analytics",
+       "forkable",
+       "server_base",
+       "agent-tools",
+       "animated_forms",
+       "live-demo-portfolio"
+      ],
+      "description": "Queue project name. Omit for all projects."
+     },
+     "status": {
+      "type": "string",
+      "enum": [
+       "DRAFT",
+       "APPROVED",
+       "RUNNING",
+       "DONE",
+       "BLOCKED"
+      ],
+      "description": "Card status. Omit for all statuses."
+     }
+    },
+    "required": []
+   },
+   "mutating": false
+  },
+  {
+   "name": "products__show_card",
+   "module": "products",
+   "description": "Show the full details of ONE card by its id, e.g. T471. Use 'project:T471' only when the user names the project too.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "id": {
+      "type": "string",
+      "description": "Card id such as T471, or project:T471.",
+      "pattern": "^([a-z0-9_-]+:)?T\\d{1,4}$"
+     }
+    },
+    "required": [
+     "id"
+    ]
+   },
+   "mutating": false
+  },
+  {
+   "name": "house__show_purpose",
+   "module": "house",
+   "description": "Show the PRODUCT.md (mission, users, purpose, non-goals) of one repo or of the house.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "repo": {
+      "type": "string",
+      "enum": [
+       "umbrella",
+       "revenue",
+       "product_manager",
+       "ledgerose",
+       "house"
+      ],
+      "description": "umbrella = the whole Creator's House mission; house = the House app."
+     }
+    },
+    "required": [
+     "repo"
+    ]
+   },
+   "mutating": false
+  },
+  {
+   "name": "products__up_next",
+   "module": "products",
+   "description": "Show what to work on next: the approved cards ready to start, in priority order. No arguments.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   },
+   "mutating": false
+  },
+  {
+   "name": "products__project_progress",
+   "module": "products",
+   "description": "Show progress (cards done versus total) for one project or for all projects.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "project": {
+      "type": "string",
+      "enum": [
+       "creators_house",
+       "revenue",
+       "product_manager",
+       "ledgerose",
+       "general",
+       "bhagdori",
+       "vakund",
+       "vidanta",
+       "vidanta-ar",
+       "librosa-service",
+       "on-device-agent",
+       "kids-play",
+       "funkg-piano",
+       "khel-service",
+       "swatchwear",
+       "cheque-tracker",
+       "analytics",
+       "forkable",
+       "server_base",
+       "agent-tools",
+       "animated_forms",
+       "live-demo-portfolio"
+      ],
+      "description": "Queue project name. Omit for all projects."
+     }
+    },
+    "required": []
+   },
+   "mutating": false
+  },
+  {
+   "name": "house__refresh_house",
+   "module": "house",
+   "description": "Reload the House overview: queue summaries and rooms. No arguments.",
+   "inputSchema": {
+    "type": "object",
+    "properties": {},
+    "required": []
+   },
+   "mutating": false
+  },
+  {
+   "name": "products__propose_queue_command",
+   "module": "products",
+   "description": "Prepare ONE queue change for the owner to confirm (it is never run directly). sub=approve: approve card id. sub=status: set card id to a status value. sub=set: set a field of card id (value = 'field=value', e.g. priority=P1). sub=add: add a new card (value = its title).",
+   "inputSchema": {
+    "type": "object",
+    "properties": {
+     "sub": {
+      "type": "string",
+      "enum": [
+       "approve",
+       "status",
+       "set",
+       "add"
+      ],
+      "description": "Which queue command."
+     },
+     "id": {
+      "type": "string",
+      "description": "Card id such as T471. Not used for add.",
+      "pattern": "^([a-z0-9_-]+:)?T\\d{1,4}$"
+     },
+     "value": {
+      "type": "string",
+      "description": "Status for status (DRAFT|APPROVED|RUNNING|DONE|BLOCKED), field=value for set, title for add."
+     }
+    },
+    "required": [
+     "sub"
+    ]
+   },
+   "mutating": true
+  }
+ ]
+}

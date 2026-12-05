@@ -1,0 +1,39 @@
+{
+  "counts": {
+    "train_actions.jsonl": 427,
+    "val_actions.jsonl": 50,
+    "test_actions.jsonl": 220,
+    "train_qa.jsonl": 356,
+    "val_qa.jsonl": 36,
+    "test_qa.jsonl": 40
+  },
+  "by_kind": {
+    "positive": 459,
+    "nearmiss": 63,
+    "missing_arg": 106,
+    "offtopic": 69,
+    "qa": 432
+  },
+  "by_tool": {
+    "open_stream": 208,
+    "highlight_category": 101,
+    "refresh_dashboard": 75,
+    "open_dashboard": 75
+  },
+  "by_answer_spec_type": {
+    "stream_share": 44,
+    "stream_amount": 44,
+    "category_total": 44,
+    "category_share": 42,
+    "total": 44,
+    "top_stream": 40,
+    "bottom_stream": 44,
+    "rank_of_stream": 44,
+    "compare": 44,
+    "count_streams": 42
+  },
+  "rejects": 0,
+  "near_dup_dropped": 36,
+  "exact_dup_dropped": 4,
+  "input_rows": 973
+}

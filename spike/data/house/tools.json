@@ -1,0 +1,196 @@
+[
+ {
+  "name": "open_room",
+  "description": "Open one room of Creator's House, launching that manager app. Rooms: product = the product manager (queue board, cards, tasks, products); money = the Revenue app (revenue streams, income). The art room is not open yet; do not call this for art.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "room": {
+     "type": "string",
+     "enum": [
+      "product",
+      "money"
+     ],
+     "description": "Which room to open."
+    }
+   },
+   "required": [
+    "room"
+   ]
+  }
+ },
+ {
+  "name": "list_cards",
+  "description": "List queue cards (tasks), optionally for one project and/or one status. Use for 'what is approved', 'show draft cards for X', 'list blocked'.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "project": {
+     "type": "string",
+     "enum": [
+      "creators_house",
+      "revenue",
+      "product_manager",
+      "ledgerose",
+      "general",
+      "bhagdori",
+      "vakund",
+      "vidanta",
+      "vidanta-ar",
+      "librosa-service",
+      "on-device-agent",
+      "kids-play",
+      "funkg-piano",
+      "khel-service",
+      "swatchwear",
+      "cheque-tracker",
+      "analytics",
+      "forkable",
+      "server_base",
+      "agent-tools",
+      "animated_forms",
+      "live-demo-portfolio"
+     ],
+     "description": "Queue project name. Omit for all projects."
+    },
+    "status": {
+     "type": "string",
+     "enum": [
+      "DRAFT",
+      "APPROVED",
+      "RUNNING",
+      "DONE",
+      "BLOCKED"
+     ],
+     "description": "Card status. Omit for all statuses."
+    }
+   },
+   "required": []
+  }
+ },
+ {
+  "name": "show_card",
+  "description": "Show the full details of ONE card by its id, e.g. T471. Use 'project:T471' only when the user names the project too.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "id": {
+     "type": "string",
+     "description": "Card id such as T471, or project:T471."
+    }
+   },
+   "required": [
+    "id"
+   ]
+  }
+ },
+ {
+  "name": "show_purpose",
+  "description": "Show the PRODUCT.md (mission, users, purpose, non-goals) of one repo or of the house.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "repo": {
+     "type": "string",
+     "enum": [
+      "umbrella",
+      "revenue",
+      "product_manager",
+      "ledgerose",
+      "house"
+     ],
+     "description": "umbrella = the whole Creator's House mission; house = the House app."
+    }
+   },
+   "required": [
+    "repo"
+   ]
+  }
+ },
+ {
+  "name": "up_next",
+  "description": "Show what to work on next: the approved cards ready to start, in priority order. No arguments.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  }
+ },
+ {
+  "name": "project_progress",
+  "description": "Show progress (cards done versus total) for one project or for all projects.",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "project": {
+     "type": "string",
+     "enum": [
+      "creators_house",
+      "revenue",
+      "product_manager",
+      "ledgerose",
+      "general",
+      "bhagdori",
+      "vakund",
+      "vidanta",
+      "vidanta-ar",
+      "librosa-service",
+      "on-device-agent",
+      "kids-play",
+      "funkg-piano",
+      "khel-service",
+      "swatchwear",
+      "cheque-tracker",
+      "analytics",
+      "forkable",
+      "server_base",
+      "agent-tools",
+      "animated_forms",
+      "live-demo-portfolio"
+     ],
+     "description": "Queue project name. Omit for all projects."
+    }
+   },
+   "required": []
+  }
+ },
+ {
+  "name": "refresh_house",
+  "description": "Reload the House overview: queue summaries and rooms. No arguments.",
+  "parameters": {
+   "type": "object",
+   "properties": {},
+   "required": []
+  }
+ },
+ {
+  "name": "propose_queue_command",
+  "description": "Prepare ONE queue change for the owner to confirm (it is never run directly). sub=approve: approve card id. sub=status: set card id to a status value. sub=set: set a field of card id (value = 'field=value', e.g. priority=P1). sub=add: add a new card (value = its title).",
+  "parameters": {
+   "type": "object",
+   "properties": {
+    "sub": {
+     "type": "string",
+     "enum": [
+      "approve",
+      "status",
+      "set",
+      "add"
+     ],
+     "description": "Which queue command."
+    },
+    "id": {
+     "type": "string",
+     "description": "Card id such as T471. Not used for add."
+    },
+    "value": {
+     "type": "string",
+     "description": "Status for status (DRAFT|APPROVED|RUNNING|DONE|BLOCKED), field=value for set, title for add."
+    }
+   },
+   "required": [
+    "sub"
+   ]
+  }
+ }
+]

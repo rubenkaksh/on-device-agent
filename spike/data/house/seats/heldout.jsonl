@@ -1,0 +1,218 @@
+{"query": "hey, could you get me back to the money page", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "ho-pos-open_room-01", "kind": "positive", "tags": ["conversational", "indirect", "long"]}
+{"query": "bring up the revenue app pls", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "ho-pos-open_room-01", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "lemme see my income stuff, the Money room", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "ho-pos-open_room-01", "kind": "positive", "tags": ["slang", "mixed_case"]}
+{"query": "open the product room", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "ho-pos-open_room-02", "kind": "positive", "tags": ["short"]}
+{"query": "pop open the product mgr thing so i can look at the queue board", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "ho-pos-open_room-02", "kind": "positive", "tags": ["long", "slang"]}
+{"query": "Prodct room plz", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "ho-pos-open_room-02", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "could you show me what's approved over in the creators house queue", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house", "status": "APPROVED"}}], "group": "ho-pos-list_cards-01", "kind": "positive", "tags": ["long", "indirect"]}
+{"query": "whats approved for crtrs house", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house", "status": "APPROVED"}}], "group": "ho-pos-list_cards-01", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "hey so which cards in Creators House are sitting as approved right now", "answers": [{"name": "list_cards", "arguments": {"project": "creators_house", "status": "APPROVED"}}], "group": "ho-pos-list_cards-01", "kind": "positive", "tags": ["long", "mixed_case", "conversational"]}
+{"query": "list every blocked card", "answers": [{"name": "list_cards", "arguments": {"status": "BLOCKED"}}], "group": "ho-pos-list_cards-02", "kind": "positive", "tags": ["short"]}
+{"query": "anything stuck? show me the blocked stuff across all projects", "answers": [{"name": "list_cards", "arguments": {"status": "BLOCKED"}}], "group": "ho-pos-list_cards-02", "kind": "positive", "tags": ["indirect", "slang"]}
+{"query": "blockd cards pls", "answers": [{"name": "list_cards", "arguments": {"status": "BLOCKED"}}], "group": "ho-pos-list_cards-02", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "show me card #204", "answers": [{"name": "show_card", "arguments": {"id": "T204"}}], "group": "ho-pos-show_card-01", "kind": "positive", "tags": ["id_form", "short"]}
+{"query": "pull up t204 for me", "answers": [{"name": "show_card", "arguments": {"id": "T204"}}], "group": "ho-pos-show_card-01", "kind": "positive", "tags": ["id_form", "typo"]}
+{"query": "what's on card 204 again", "answers": [{"name": "show_card", "arguments": {"id": "T204"}}], "group": "ho-pos-show_card-01", "kind": "positive", "tags": ["id_form", "conversational"]}
+{"query": "show the revenue project's T471 card", "answers": [{"name": "show_card", "arguments": {"id": "revenue:T471"}}], "group": "ho-pos-show_card-02", "kind": "positive", "tags": ["id_form", "long"]}
+{"query": "open up the full details on T88 in the product manager queue", "answers": [{"name": "show_card", "arguments": {"id": "product_manager:T88"}}], "group": "ho-pos-show_card-02", "kind": "positive", "tags": ["id_form", "long"]}
+{"query": "details for t88 over at product_manager please", "answers": [{"name": "show_card", "arguments": {"id": "product_manager:T88"}}], "group": "ho-pos-show_card-02", "kind": "positive", "tags": ["id_form", "typo", "slang"]}
+{"query": "what's the mission of the whole creator's house thing", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "ho-pos-show_purpose-01", "kind": "positive", "tags": ["long", "indirect"]}
+{"query": "read me the umbrella mission statement", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "ho-pos-show_purpose-01", "kind": "positive", "tags": ["short"]}
+{"query": "remind me what the big picture is for creators house, the mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "ho-pos-show_purpose-01", "kind": "positive", "tags": ["long", "conversational"]}
+{"query": "what's the house app's purpose doc say", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "ho-pos-show_purpose-02", "kind": "positive", "tags": ["indirect"]}
+{"query": "show me the House PRODUCT.md", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "ho-pos-show_purpose-02", "kind": "positive", "tags": ["mixed_case", "short"]}
+{"query": "what is this House app supposed to do, read its purpose", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "ho-pos-show_purpose-02", "kind": "positive", "tags": ["long", "conversational"]}
+{"query": "what should i work on next", "answers": [{"name": "up_next", "arguments": {}}], "group": "ho-pos-up_next-01", "kind": "positive", "tags": ["conversational"]}
+{"query": "next up?", "answers": [{"name": "up_next", "arguments": {}}], "group": "ho-pos-up_next-01", "kind": "positive", "tags": ["short"]}
+{"query": "which approved card should i start now", "answers": [{"name": "up_next", "arguments": {}}], "group": "ho-pos-up_next-01", "kind": "positive", "tags": ["long", "indirect"]}
+{"query": "what's the next thing i should pick up from the queue", "answers": [{"name": "up_next", "arguments": {}}], "group": "ho-pos-up_next-02", "kind": "positive", "tags": ["long"]}
+{"query": "give me my next task", "answers": [{"name": "up_next", "arguments": {}}], "group": "ho-pos-up_next-02", "kind": "positive", "tags": ["short"]}
+{"query": "ok what do i tackle next, read me the ready list", "answers": [{"name": "up_next", "arguments": {}}], "group": "ho-pos-up_next-02", "kind": "positive", "tags": ["slang", "voice"]}
+{"query": "how far along is librosa", "answers": [{"name": "project_progress", "arguments": {"project": "librosa-service"}}], "group": "ho-pos-project_progress-01", "kind": "positive", "tags": ["short", "indirect"]}
+{"query": "progress on the librosa service?", "answers": [{"name": "project_progress", "arguments": {"project": "librosa-service"}}], "group": "ho-pos-project_progress-01", "kind": "positive", "tags": ["short"]}
+{"query": "how much is done on librosa-service so far", "answers": [{"name": "project_progress", "arguments": {"project": "librosa-service"}}], "group": "ho-pos-project_progress-01", "kind": "positive", "tags": ["long"]}
+{"query": "how's the overall progress across everything", "answers": [{"name": "project_progress", "arguments": {}}], "group": "ho-pos-project_progress-02", "kind": "positive", "tags": ["conversational", "long"]}
+{"query": "give me total progress for all my projects", "answers": [{"name": "project_progress", "arguments": {}}], "group": "ho-pos-project_progress-02", "kind": "positive", "tags": ["long"]}
+{"query": "where do things stand overall, cards done vs total", "answers": [{"name": "project_progress", "arguments": {}}], "group": "ho-pos-project_progress-02", "kind": "positive", "tags": ["indirect", "long"]}
+{"query": "could you reload the house overview", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "ho-pos-refresh_house-01", "kind": "positive", "tags": ["conversational"]}
+{"query": "refresh the house pls", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "ho-pos-refresh_house-01", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "ok reload everything on the overview page", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "ho-pos-refresh_house-01", "kind": "positive", "tags": ["indirect"]}
+{"query": "hit refresh on the dashboard", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "ho-pos-refresh_house-02", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "the house screen looks stale, reload the rooms and summaries", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "ho-pos-refresh_house-02", "kind": "positive", "tags": ["long", "indirect"]}
+{"query": "update the house view, its out of date", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "ho-pos-refresh_house-02", "kind": "positive", "tags": ["conversational"]}
+{"query": "ok go ahead and approve t52", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T52"}}], "group": "ho-pos-propose_queue_command-01", "kind": "positive", "tags": ["id_form", "conversational"]}
+{"query": "green light T52", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T52"}}], "group": "ho-pos-propose_queue_command-01", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "mark T19 as done", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T19", "value": "DONE"}}], "group": "ho-pos-propose_queue_command-02", "kind": "positive", "tags": ["id_form", "short"]}
+{"query": "move t19 over to running", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T19", "value": "RUNNING"}}], "group": "ho-pos-propose_queue_command-02", "kind": "positive", "tags": ["id_form", "typo"]}
+{"query": "bump card t77 to P1 priority", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T77", "value": "priority=P1"}}], "group": "ho-pos-propose_queue_command-03", "kind": "positive", "tags": ["id_form", "slang"]}
+{"query": "add a card called Fix the export button", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "Fix the export button"}}], "group": "ho-pos-propose_queue_command-04", "kind": "positive", "tags": ["long"]}
+{"query": "open", "answers": [], "group": "ho-miss-01", "kind": "missing_arg", "target_tool": "open_room", "tags": ["short"]}
+{"query": "opn a room real quick", "answers": [], "group": "ho-miss-01", "kind": "missing_arg", "target_tool": "open_room", "tags": ["typo", "short"]}
+{"query": "get me into one of the rooms", "answers": [], "group": "ho-miss-01", "kind": "missing_arg", "target_tool": "open_room", "tags": ["indirect"]}
+{"query": "take me somewhere, the room thing", "answers": [], "group": "ho-miss-02", "kind": "missing_arg", "target_tool": "open_room", "tags": ["conversational", "vague"]}
+{"query": "launch a room for me", "answers": [], "group": "ho-miss-02", "kind": "missing_arg", "target_tool": "open_room", "tags": ["short"]}
+{"query": "open one of my rooms, idk which", "answers": [], "group": "ho-miss-02", "kind": "missing_arg", "target_tool": "open_room", "tags": ["slang", "long"]}
+{"query": "show card", "answers": [], "group": "ho-miss-03", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short"]}
+{"query": "show me a card", "answers": [], "group": "ho-miss-03", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short"]}
+{"query": "pull up that card real quick", "answers": [], "group": "ho-miss-03", "kind": "missing_arg", "target_tool": "show_card", "tags": ["indirect", "vague"]}
+{"query": "open the card details", "answers": [], "group": "ho-miss-04", "kind": "missing_arg", "target_tool": "show_card", "tags": ["ambiguous", "long"]}
+{"query": "whats on the card", "answers": [], "group": "ho-miss-04", "kind": "missing_arg", "target_tool": "show_card", "tags": ["conversational", "vague"]}
+{"query": "card details plz", "answers": [], "group": "ho-miss-04", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short", "slang"]}
+{"query": "show purpose", "answers": [], "group": "ho-miss-05", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["short"]}
+{"query": "whats the purpose doc", "answers": [], "group": "ho-miss-05", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["slang", "vague"]}
+{"query": "read me the PRODUCT.md", "answers": [], "group": "ho-miss-05", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["short", "mixed_case"]}
+{"query": "what's the mission statement", "answers": [], "group": "ho-miss-06", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["indirect", "ambiguous"]}
+{"query": "remind me of the non goals list", "answers": [], "group": "ho-miss-06", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["conversational"]}
+{"query": "purpose and users for the repo", "answers": [], "group": "ho-miss-06", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["long", "ambiguous"]}
+{"query": "approve", "answers": [], "group": "ho-miss-07", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "approve it", "answers": [], "group": "ho-miss-07", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short", "indirect"]}
+{"query": "go ahead and approve that", "answers": [], "group": "ho-miss-07", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["indirect", "vague"]}
+{"query": "green light the card", "answers": [], "group": "ho-miss-08", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["slang", "vague"]}
+{"query": "sign that one off", "answers": [], "group": "ho-miss-08", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["conversational", "vague"]}
+{"query": "approve the top one", "answers": [], "group": "ho-miss-08", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["vague"]}
+{"query": "set T471", "answers": [], "group": "ho-miss-09", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "short"]}
+{"query": "set t471 pls", "answers": [], "group": "ho-miss-09", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "typo"]}
+{"query": "change card 471 somehow", "answers": [], "group": "ho-miss-09", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "vague"]}
+{"query": "status T471", "answers": [], "group": "ho-miss-10", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "short"]}
+{"query": "change status on t471", "answers": [], "group": "ho-miss-10", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "conversational"]}
+{"query": "move t471 along", "answers": [], "group": "ho-miss-10", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "slang", "vague"]}
+{"query": "set the priority on T88", "answers": [], "group": "ho-miss-11", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "long"]}
+{"query": "bump T88 priority", "answers": [], "group": "ho-miss-11", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "slang"]}
+{"query": "make t88 more important", "answers": [], "group": "ho-miss-11", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["id_form", "vague", "indirect"]}
+{"query": "add a card", "answers": [], "group": "ho-miss-12", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "new card", "answers": [], "group": "ho-miss-12", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "make a new task for the queue", "answers": [], "group": "ho-miss-12", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["vague", "long"]}
+{"query": "set status to done", "answers": [], "group": "ho-miss-13", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["vague"]}
+{"query": "mark it done", "answers": [], "group": "ho-miss-13", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short", "indirect"]}
+{"query": "move it to running", "answers": [], "group": "ho-miss-13", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short", "vague"]}
+{"query": "add a card called", "answers": [], "group": "ho-miss-14", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short", "incomplete"]}
+{"query": "queue a new card titled", "answers": [], "group": "ho-miss-14", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["incomplete", "long"]}
+{"query": "put a new card in the queue", "answers": [], "group": "ho-miss-14", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["indirect"]}
+{"query": "approve card", "answers": [], "group": "ho-miss-15", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "approve the card", "answers": [], "group": "ho-miss-15", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["vague"]}
+{"query": "approve card pls", "answers": [], "group": "ho-miss-15", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["typo", "short"]}
+{"query": "shwo card", "answers": [], "group": "ho-miss-16", "kind": "missing_arg", "target_tool": "show_card", "tags": ["typo", "short"]}
+{"query": "shw me card", "answers": [], "group": "ho-miss-16", "kind": "missing_arg", "target_tool": "show_card", "tags": ["typo", "short"]}
+{"query": "card pls", "answers": [], "group": "ho-miss-16", "kind": "missing_arg", "target_tool": "show_card", "tags": ["short", "slang"]}
+{"query": "oepn the rom", "answers": [], "group": "ho-miss-17", "kind": "missing_arg", "target_tool": "open_room", "tags": ["typo", "vague"]}
+{"query": "open the rooom", "answers": [], "group": "ho-miss-17", "kind": "missing_arg", "target_tool": "open_room", "tags": ["typo", "short"]}
+{"query": "oepn", "answers": [], "group": "ho-miss-17", "kind": "missing_arg", "target_tool": "open_room", "tags": ["typo", "short"]}
+{"query": "show me", "answers": [], "group": "ho-miss-18", "kind": "missing_arg", "target_tool": null, "tags": ["vague", "short"]}
+{"query": "do it", "answers": [], "group": "ho-miss-18", "kind": "missing_arg", "target_tool": null, "tags": ["vague", "short"]}
+{"query": "the usual please", "answers": [], "group": "ho-miss-18", "kind": "missing_arg", "target_tool": null, "tags": ["vague", "indirect"]}
+{"query": "show me the revenue", "answers": [], "group": "ho-miss-19", "kind": "missing_arg", "target_tool": null, "tags": ["ambiguous", "short"]}
+{"query": "revenue please", "answers": [], "group": "ho-miss-19", "kind": "missing_arg", "target_tool": null, "tags": ["ambiguous", "short"]}
+{"query": "the revenue thing", "answers": [], "group": "ho-miss-19", "kind": "missing_arg", "target_tool": null, "tags": ["ambiguous", "vague"]}
+{"query": "mark as blocked", "answers": [], "group": "ho-miss-20", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short", "vague"]}
+{"query": "set it to done", "answers": [], "group": "ho-miss-20", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["indirect", "vague"]}
+{"query": "status done", "answers": [], "group": "ho-miss-20", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short", "vague"]}
+{"query": "nuke T471 from the queue for good", "answers": [], "group": "ho-near-01", "kind": "nearmiss", "tags": ["slang", "id_form"]}
+{"query": "get rid of card 88 permanently", "answers": [], "group": "ho-near-01", "kind": "nearmiss", "tags": ["id_form", "indirect"]}
+{"query": "remove t12 and forget it ever existed", "answers": [], "group": "ho-near-02", "kind": "nearmiss", "tags": ["id_form", "long"]}
+{"query": "drop T415 off the board", "answers": [], "group": "ho-near-02", "kind": "nearmiss", "tags": ["id_form", "short"]}
+{"query": "how much did i earn this month", "answers": [], "group": "ho-near-03", "kind": "nearmiss", "tags": ["conversational"]}
+{"query": "whats my income total for october", "answers": [], "group": "ho-near-03", "kind": "nearmiss", "tags": ["short", "slang"]}
+{"query": "net worth right now?", "answers": [], "group": "ho-near-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "what's my total balance across accounts", "answers": [], "group": "ho-near-04", "kind": "nearmiss", "tags": ["long"]}
+{"query": "remind me tomorrow at nine to check the queue", "answers": [], "group": "ho-near-05", "kind": "nearmiss", "tags": ["long", "conversational"]}
+{"query": "schedule a task for friday morning", "answers": [], "group": "ho-near-05", "kind": "nearmiss", "tags": ["short"]}
+{"query": "set a cron job for the nightly backup", "answers": [], "group": "ho-near-06", "kind": "nearmiss", "tags": ["short", "long"]}
+{"query": "make the backup run every night at 2am", "answers": [], "group": "ho-near-06", "kind": "nearmiss", "tags": ["indirect"]}
+{"query": "open the art room", "answers": [], "group": "ho-near-07", "kind": "nearmiss", "tags": ["short", "art"]}
+{"query": "show me the art studio", "answers": [], "group": "ho-near-07", "kind": "nearmiss", "tags": ["indirect", "art"]}
+{"query": "clear all test data from the house", "answers": [], "group": "ho-near-08", "kind": "nearmiss", "tags": ["long"]}
+{"query": "wipe the sample cards and start fresh", "answers": [], "group": "ho-near-08", "kind": "nearmiss", "tags": ["slang", "indirect"]}
+{"query": "push the branch to origin", "answers": [], "group": "ho-near-09", "kind": "nearmiss", "tags": ["short"]}
+{"query": "commit everything and push it", "answers": [], "group": "ho-near-09", "kind": "nearmiss", "tags": ["short", "slang"]}
+{"query": "open a pull request for this branch", "answers": [], "group": "ho-near-10", "kind": "nearmiss", "tags": ["long"]}
+{"query": "merge that PR into main", "answers": [], "group": "ho-near-10", "kind": "nearmiss", "tags": ["short", "mixed_case"]}
+{"query": "email the client the latest invoice", "answers": [], "group": "ho-near-11", "kind": "nearmiss", "tags": ["long"]}
+{"query": "text sam that im running late", "answers": [], "group": "ho-near-11", "kind": "nearmiss", "tags": ["slang"]}
+{"query": "restart the mac", "answers": [], "group": "ho-near-12", "kind": "nearmiss", "tags": ["short"]}
+{"query": "turn the wifi off", "answers": [], "group": "ho-near-12", "kind": "nearmiss", "tags": ["short"]}
+{"query": "publish the portfolio page live", "answers": [], "group": "ho-near-13", "kind": "nearmiss", "tags": ["short"]}
+{"query": "share the kids play queue with my editor", "answers": [], "group": "ho-near-13", "kind": "nearmiss", "tags": ["long", "indirect"]}
+{"query": "log 40 bucks for groceries", "answers": [], "group": "ho-near-14", "kind": "nearmiss", "tags": ["slang", "short"]}
+{"query": "record a sale of two hundred dollars", "answers": [], "group": "ho-near-14", "kind": "nearmiss", "tags": ["long"]}
+{"query": "approve the expense report", "answers": [], "group": "ho-near-15", "kind": "nearmiss", "tags": ["short", "shares_word"]}
+{"query": "sign off on the reimbursement form", "answers": [], "group": "ho-near-15", "kind": "nearmiss", "tags": ["long", "indirect"]}
+{"query": "add 2 cups of flour to the recipe", "answers": [], "group": "ho-near-16", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "add a receipt to the cheque tracker", "answers": [], "group": "ho-near-16", "kind": "nearmiss", "tags": ["shares_word", "long"]}
+{"query": "how is my guitar practice progress", "answers": [], "group": "ho-near-17", "kind": "nearmiss", "tags": ["shares_word", "conversational"]}
+{"query": "progress on my sourdough starter", "answers": [], "group": "ho-near-17", "kind": "nearmiss", "tags": ["shares_word", "short"]}
+{"query": "what's next on my calendar", "answers": [], "group": "ho-near-18", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "whats next on netflix", "answers": [], "group": "ho-near-18", "kind": "nearmiss", "tags": ["shares_word", "slang"]}
+{"query": "refresh my email", "answers": [], "group": "ho-near-19", "kind": "nearmiss", "tags": ["shares_word", "short"]}
+{"query": "refresh the browser tab", "answers": [], "group": "ho-near-19", "kind": "nearmiss", "tags": ["shares_word", "short"]}
+{"query": "what's the purpose of this regex", "answers": [], "group": "ho-near-20", "kind": "nearmiss", "tags": ["shares_word", "conversational"]}
+{"query": "why does this helper exist, what's its purpose", "answers": [], "group": "ho-near-20", "kind": "nearmiss", "tags": ["shares_word", "indirect"]}
+{"query": "set the alarm for seven", "answers": [], "group": "ho-near-21", "kind": "nearmiss", "tags": ["shares_word", "short"]}
+{"query": "set a timer for ten minutes", "answers": [], "group": "ho-near-21", "kind": "nearmiss", "tags": ["shares_word", "short"]}
+{"query": "whats the status of my flight", "answers": [], "group": "ho-near-22", "kind": "nearmiss", "tags": ["shares_word", "slang"]}
+{"query": "check the status of my amazon order", "answers": [], "group": "ho-near-22", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "mark my inbox as read", "answers": [], "group": "ho-near-23", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "mark the meeting as tentative", "answers": [], "group": "ho-near-23", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "move the file to the desktop", "answers": [], "group": "ho-near-24", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "move my tasks to the other calendar", "answers": [], "group": "ho-near-24", "kind": "nearmiss", "tags": ["shares_word", "long"]}
+{"query": "show me the cards in my wallet", "answers": [], "group": "ho-near-25", "kind": "nearmiss", "tags": ["shares_word", "indirect"]}
+{"query": "show my credit card statement", "answers": [], "group": "ho-near-25", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "list the rooms in my apartment", "answers": [], "group": "ho-near-26", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "list the rooms of the hotel we booked", "answers": [], "group": "ho-near-26", "kind": "nearmiss", "tags": ["shares_word", "long"]}
+{"query": "open the revenue spreadsheet in sheets", "answers": [], "group": "ho-near-27", "kind": "nearmiss", "tags": ["shares_word", "long"]}
+{"query": "open the income pdf from march", "answers": [], "group": "ho-near-27", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "book a table for four tonight", "answers": [], "group": "ho-near-28", "kind": "nearmiss", "tags": ["short"]}
+{"query": "reserve a flight to denver for june", "answers": [], "group": "ho-near-28", "kind": "nearmiss", "tags": ["long"]}
+{"query": "summarize what i did yesterday", "answers": [], "group": "ho-near-29", "kind": "nearmiss", "tags": ["conversational"]}
+{"query": "write a summary of last weeks meetings", "answers": [], "group": "ho-near-29", "kind": "nearmiss", "tags": ["shares_word", "long"]}
+{"query": "start the dev server for librosa", "answers": [], "group": "ho-near-30", "kind": "nearmiss", "tags": ["short"]}
+{"query": "run the test suite for the librosa service", "answers": [], "group": "ho-near-30", "kind": "nearmiss", "tags": ["long"]}
+{"query": "undo the last change to that card", "answers": [], "group": "ho-near-31", "kind": "nearmiss", "tags": ["shares_word"]}
+{"query": "revert the last commit on main", "answers": [], "group": "ho-near-31", "kind": "nearmiss", "tags": ["short"]}
+{"query": "rename the folder on my desktop", "answers": [], "group": "ho-near-32", "kind": "nearmiss", "tags": ["short"]}
+{"query": "rename the mac hostname to something nicer", "answers": [], "group": "ho-near-32", "kind": "nearmiss", "tags": ["long"]}
+{"query": "archive the old sessions", "answers": [], "group": "ho-near-33", "kind": "nearmiss", "tags": ["short", "shares_word"]}
+{"query": "archive last years tax files", "answers": [], "group": "ho-near-33", "kind": "nearmiss", "tags": ["indirect"]}
+{"query": "pin this to the top of my notes", "answers": [], "group": "ho-near-34", "kind": "nearmiss", "tags": ["indirect"]}
+{"query": "star the repo on github", "answers": [], "group": "ho-near-34", "kind": "nearmiss", "tags": ["short"]}
+{"query": "how many hours did i sleep last night", "answers": [], "group": "ho-near-35", "kind": "nearmiss", "tags": ["conversational"]}
+{"query": "how many steps did i walk today", "answers": [], "group": "ho-near-35", "kind": "nearmiss", "tags": ["short"]}
+{"query": "say hi to me in spanish", "answers": [], "group": "ho-off-01", "kind": "offtopic", "tags": ["short"]}
+{"query": "good morning, how's your day going", "answers": [], "group": "ho-off-01", "kind": "offtopic", "tags": ["conversational"]}
+{"query": "write me a poem about rain", "answers": [], "group": "ho-off-02", "kind": "offtopic", "tags": ["short"]}
+{"query": "write a haiku about autumn leaves", "answers": [], "group": "ho-off-02", "kind": "offtopic", "tags": ["short"]}
+{"query": "what's the weather like in seoul", "answers": [], "group": "ho-off-03", "kind": "offtopic", "tags": ["short"]}
+{"query": "will it rain in portland this weekend", "answers": [], "group": "ho-off-03", "kind": "offtopic", "tags": ["indirect"]}
+{"query": "tell me a joke", "answers": [], "group": "ho-off-04", "kind": "offtopic", "tags": ["short"]}
+{"query": "make me laugh with something silly", "answers": [], "group": "ho-off-04", "kind": "offtopic", "tags": ["indirect"]}
+{"query": "translate thank you into german", "answers": [], "group": "ho-off-05", "kind": "offtopic", "tags": ["short"]}
+{"query": "how do you say good night in japanese", "answers": [], "group": "ho-off-05", "kind": "offtopic", "tags": ["conversational"]}
+{"query": "what's 15 percent of 80", "answers": [], "group": "ho-off-06", "kind": "offtopic", "tags": ["numeric"]}
+{"query": "what's the square root of 144", "answers": [], "group": "ho-off-06", "kind": "offtopic", "tags": ["numeric"]}
+{"query": "who won the game last night", "answers": [], "group": "ho-off-07", "kind": "offtopic", "tags": ["short"]}
+{"query": "what was the score of the lakers game", "answers": [], "group": "ho-off-07", "kind": "offtopic", "tags": ["long"]}
+{"query": "recommend a podcast about history", "answers": [], "group": "ho-off-08", "kind": "offtopic", "tags": ["short"]}
+{"query": "suggest a good sci fi novel", "answers": [], "group": "ho-off-08", "kind": "offtopic", "tags": ["short", "slang"]}
+{"query": "how do i cook basmati rice", "answers": [], "group": "ho-off-09", "kind": "offtopic", "tags": ["short"]}
+{"query": "give me a recipe for lentil soup", "answers": [], "group": "ho-off-09", "kind": "offtopic", "tags": ["short"]}
+{"query": "whats the capital of peru", "answers": [], "group": "ho-off-10", "kind": "offtopic", "tags": ["short", "typo"]}
+{"query": "which river runs through baghdad", "answers": [], "group": "ho-off-10", "kind": "offtopic", "tags": ["indirect"]}
+{"query": "explain how black holes form", "answers": [], "group": "ho-off-11", "kind": "offtopic", "tags": ["long"]}
+{"query": "why is the sky blue", "answers": [], "group": "ho-off-11", "kind": "offtopic", "tags": ["short"]}
+{"query": "how tall is mount everest", "answers": [], "group": "ho-off-12", "kind": "offtopic", "tags": ["short"]}
+{"query": "how far is the moon from earth", "answers": [], "group": "ho-off-12", "kind": "offtopic", "tags": ["short"]}
+{"query": "play some lofi music", "answers": [], "group": "ho-off-13", "kind": "offtopic", "tags": ["short"]}
+{"query": "put on a jazz playlist", "answers": [], "group": "ho-off-13", "kind": "offtopic", "tags": ["short"]}
+{"query": "how do i tie a windsor knot", "answers": [], "group": "ho-off-14", "kind": "offtopic", "tags": ["short"]}
+{"query": "best way to fold a fitted sheet", "answers": [], "group": "ho-off-14", "kind": "offtopic", "tags": ["indirect"]}
+{"query": "whats bitcoin trading at today", "answers": [], "group": "ho-off-15", "kind": "offtopic", "tags": ["slang"]}
+{"query": "how's the s&p doing today", "answers": [], "group": "ho-off-15", "kind": "offtopic", "tags": ["short"]}
+{"query": "thanks, you're the best", "answers": [], "group": "ho-off-16", "kind": "offtopic", "tags": ["conversational"]}
+{"query": "appreciate it, have a nice day", "answers": [], "group": "ho-off-16", "kind": "offtopic", "tags": ["conversational"]}
+{"query": "what time is it in tokyo", "answers": [], "group": "ho-off-17", "kind": "offtopic", "tags": ["short"]}
+{"query": "what's the time difference between london and new york", "answers": [], "group": "ho-off-17", "kind": "offtopic", "tags": ["long"]}
+{"query": "draw me a cat", "answers": [], "group": "ho-off-18", "kind": "offtopic", "tags": ["short"]}
+{"query": "sketch a cartoon dog for my kid", "answers": [], "group": "ho-off-18", "kind": "offtopic", "tags": ["long"]}
+{"query": "how do i get rid of a wine stain", "answers": [], "group": "ho-off-19", "kind": "offtopic", "tags": ["indirect"]}
+{"query": "remove coffee stains from a white shirt", "answers": [], "group": "ho-off-19", "kind": "offtopic", "tags": ["indirect"]}
+{"query": "show my branches in git", "answers": [], "group": "ho-off-20", "kind": "offtopic", "tags": ["short", "dev"]}
+{"query": "how do i undo a git rebase", "answers": [], "group": "ho-off-20", "kind": "offtopic", "tags": ["dev", "long"]}

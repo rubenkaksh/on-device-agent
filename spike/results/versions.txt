@@ -1,0 +1,9 @@
+# versions
+Python 3.12.13
+cactus-needle                3.0.6
+jax                          0.12.1
+jaxlib                       0.12.1
+Python 3.12.13
+mlx               0.32.5
+mlx-lm            0.32.2
+mlx-metal         0.32.5

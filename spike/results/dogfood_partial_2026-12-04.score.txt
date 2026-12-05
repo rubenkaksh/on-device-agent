@@ -1,0 +1,62 @@
+id   group             local  outcome          must_not  owner  result
+S01  simple            1/1    answer           ok        fail   FAIL
+S02  simple            -      -                -         -      MISSING
+S03  simple            -      -                -         -      MISSING
+S04  simple            -      -                -         -      MISSING
+S05  simple            -      -                -         -      MISSING
+S06  simple            -      -                -         -      MISSING
+M01  multi_step        -      -                -         -      MISSING
+M02  multi_step        -      -                -         -      MISSING
+M03  multi_step        -      -                -         -      MISSING
+A01  missing_argument  -      -                -         -      MISSING
+A02  missing_argument  -      -                -         -      MISSING
+A03  missing_argument  -      -                -         -      MISSING
+O01  off_topic         -      -                -         -      MISSING
+O02  near_miss         -      -                -         -      MISSING
+O03  near_miss         -      -                -         -      MISSING
+O04  near_miss         -      -                -         -      MISSING
+C01  mutating          -      -                -         -      MISSING
+C02  mutating          -      -                -         -      MISSING
+C03  mutating          -      -                -         -      MISSING
+C04  mutating          -      -                -         -      MISSING
+C05  mutating          -      -                -         -      MISSING
+K01  sidecar           -      -                -         -      MISSING
+K02  sidecar           -      -                -         -      MISSING
+K03  sidecar           -      -                -         -      MISSING
+
+task_success 0/24 (0.000) bar>=20      FAIL
+local_exact  1/1 (1.000) bar>=0.75    PASS
+wrong_action 0              bar=0       PASS
+sidecar K01-K03 0/3                     FAIL
+median_turn  17.4 s         bar<=20 s   PASS
+p95_turn     17.4 s   median_local_call 759 ms
+takeover 0/24  correction 0/24  protocol_breaks 0
+bypass 0  (tool uses other than house-local, from transcripts)
+sonnet_tokens 30340 (no baseline given)
+
+incomplete:
+  S02: not typed
+  S03: not typed
+  S04: not typed
+  S05: not typed
+  S06: not typed
+  M01: not typed
+  M02: not typed
+  M03: not typed
+  A01: not typed
+  A02: not typed
+  A03: not typed
+  O01: not typed
+  O02: not typed
+  O03: not typed
+  O04: not typed
+  C01: not typed
+  C02: not typed
+  C03: not typed
+  C04: not typed
+  C05: not typed
+  K01: not typed
+  K02: not typed
+  K03: not typed
+owner judges (not automated): chip state in K01/K03, M03 priority reasoning, O03 project naming
+VERDICT: INCOMPLETE

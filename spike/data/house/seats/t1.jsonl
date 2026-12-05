@@ -1,0 +1,160 @@
+{"query": "open the pm app", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-01", "kind": "positive", "tags": ["short"]}
+{"query": "pm app pls", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-01", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "launch the product manager", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-01", "kind": "positive", "tags": ["voice"]}
+{"query": "opn the pm app", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-01", "kind": "positive", "tags": ["typo"]}
+{"query": "bring up the product mgr", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-01", "kind": "positive", "tags": ["short"]}
+{"query": "take me to the queue board", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-02", "kind": "positive", "tags": ["voice"]}
+{"query": "show me the card board", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-02", "kind": "positive", "tags": ["short"]}
+{"query": "open the cards room", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-02", "kind": "positive", "tags": ["short"]}
+{"query": "queue board pls", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-02", "kind": "positive", "tags": ["slang"]}
+{"query": "get me to the task board", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-02", "kind": "positive", "tags": ["long"]}
+{"query": "open products", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-03", "kind": "positive", "tags": ["short"]}
+{"query": "products room pls", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-03", "kind": "positive", "tags": ["slang"]}
+{"query": "i want the products app open", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-03", "kind": "positive", "tags": ["voice"]}
+{"query": "open my products", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-03", "kind": "positive", "tags": ["short"]}
+{"query": "go to products", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-03", "kind": "positive", "tags": ["short"]}
+{"query": "open product manager", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-04", "kind": "positive", "tags": ["short"]}
+{"query": "launch product manager app", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-04", "kind": "positive", "tags": ["voice"]}
+{"query": "open the product manager app for me", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-04", "kind": "positive", "tags": ["long"]}
+{"query": "pls open product manager", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-04", "kind": "positive", "tags": ["slang"]}
+{"query": "opn prodcut manager", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-04", "kind": "positive", "tags": ["typo"]}
+{"query": "open the tasks", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-05", "kind": "positive", "tags": ["short"]}
+{"query": "show me my tasks room", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-05", "kind": "positive", "tags": ["voice"]}
+{"query": "i need the task manager open", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-05", "kind": "positive", "tags": ["long"]}
+{"query": "tasks app", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-05", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "open tasks", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-05", "kind": "positive", "tags": ["short"]}
+{"query": "open the card list", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-06", "kind": "positive", "tags": ["short"]}
+{"query": "show the queue app", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-06", "kind": "positive", "tags": ["short"]}
+{"query": "queue app open", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-06", "kind": "positive", "tags": ["short"]}
+{"query": "open the queue manager thing", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-06", "kind": "positive", "tags": ["slang"]}
+{"query": "fire up the queue app", "answers": [{"name": "open_room", "arguments": {"room": "product"}}], "group": "t1-OR-06", "kind": "positive", "tags": ["voice"]}
+{"query": "open revenue", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-07", "kind": "positive", "tags": ["short"]}
+{"query": "revenue app pls", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-07", "kind": "positive", "tags": ["slang"]}
+{"query": "open the revenue app", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-07", "kind": "positive", "tags": ["short"]}
+{"query": "rev app", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-07", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "opn revenue", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-07", "kind": "positive", "tags": ["typo"]}
+{"query": "take me to money", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-08", "kind": "positive", "tags": ["voice"]}
+{"query": "money room", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-08", "kind": "positive", "tags": ["short"]}
+{"query": "go to the money app", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-08", "kind": "positive", "tags": ["short"]}
+{"query": "money pls", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-08", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "open the money room", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-08", "kind": "positive", "tags": ["short"]}
+{"query": "show my income streams", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-09", "kind": "positive", "tags": ["voice"]}
+{"query": "open revenue streams", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-09", "kind": "positive", "tags": ["short"]}
+{"query": "i want the revenue streams page open", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-09", "kind": "positive", "tags": ["long"]}
+{"query": "open income", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-09", "kind": "positive", "tags": ["short"]}
+{"query": "launch the income app", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-09", "kind": "positive", "tags": ["voice"]}
+{"query": "bring up the revenue app", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-10", "kind": "positive", "tags": ["voice"]}
+{"query": "open rev", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-10", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "revenue room please", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-10", "kind": "positive", "tags": ["short"]}
+{"query": "revenue app open", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-10", "kind": "positive", "tags": ["short"]}
+{"query": "get me the revenue room", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-10", "kind": "positive", "tags": ["voice"]}
+{"query": "open the mony app", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-11", "kind": "positive", "tags": ["typo"]}
+{"query": "moneyy room pls", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-11", "kind": "positive", "tags": ["typo", "slang"]}
+{"query": "open the revenu app", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-11", "kind": "positive", "tags": ["typo"]}
+{"query": "take me to the money app plz", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-11", "kind": "positive", "tags": ["long", "typo"]}
+{"query": "money app open now", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-11", "kind": "positive", "tags": ["short"]}
+{"query": "income room open", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-12", "kind": "positive", "tags": ["short"]}
+{"query": "open the revenue stuff", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-12", "kind": "positive", "tags": ["slang"]}
+{"query": "money app launch", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-12", "kind": "positive", "tags": ["short"]}
+{"query": "launch revenue", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-12", "kind": "positive", "tags": ["short"]}
+{"query": "revenue please open", "answers": [{"name": "open_room", "arguments": {"room": "money"}}], "group": "t1-OR-12", "kind": "positive", "tags": ["voice"]}
+{"query": "show creators house mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-01", "kind": "positive", "tags": ["short"]}
+{"query": "creator's house mission pls", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-01", "kind": "positive", "tags": ["slang"]}
+{"query": "whats the umbrella mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-01", "kind": "positive", "tags": ["short"]}
+{"query": "what is the whole creators house for", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-01", "kind": "positive", "tags": ["voice"]}
+{"query": "big picture mission for creators house", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-01", "kind": "positive", "tags": ["long"]}
+{"query": "read the umbrella mission doc", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-02", "kind": "positive", "tags": ["short"]}
+{"query": "creators house overall mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-02", "kind": "positive", "tags": ["short"]}
+{"query": "top level mission for creators house", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-02", "kind": "positive", "tags": ["voice"]}
+{"query": "umbrella purpose please", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-02", "kind": "positive", "tags": ["slang"]}
+{"query": "why does creators house exist", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-02", "kind": "positive", "tags": ["voice"]}
+{"query": "what is revenue for", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-03", "kind": "positive", "tags": ["voice"]}
+{"query": "read the revenue mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-03", "kind": "positive", "tags": ["short"]}
+{"query": "revenue purpose pls", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-03", "kind": "positive", "tags": ["slang"]}
+{"query": "show the money app's purpose", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-03", "kind": "positive", "tags": ["short"]}
+{"query": "whats the revenue app for", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-03", "kind": "positive", "tags": ["short"]}
+{"query": "revenue product md", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-04", "kind": "positive", "tags": ["short"]}
+{"query": "what does the revenue repo aim for", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-04", "kind": "positive", "tags": ["voice"]}
+{"query": "revenue non goals", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-04", "kind": "positive", "tags": ["short"]}
+{"query": "show me revenue users and purpose", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-04", "kind": "positive", "tags": ["long"]}
+{"query": "mission for the revenue project", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-04", "kind": "positive", "tags": ["short"]}
+{"query": "what is the product manager for", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-05", "kind": "positive", "tags": ["voice"]}
+{"query": "read the pm mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-05", "kind": "positive", "tags": ["short"]}
+{"query": "product manager purpose", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-05", "kind": "positive", "tags": ["short"]}
+{"query": "show pm product.md", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-05", "kind": "positive", "tags": ["short"]}
+{"query": "whats the product_manager mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-05", "kind": "positive", "tags": ["short"]}
+{"query": "mission of product manager repo", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-06", "kind": "positive", "tags": ["long"]}
+{"query": "pm purpose and non goals", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-06", "kind": "positive", "tags": ["short"]}
+{"query": "product manager users and goals", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-06", "kind": "positive", "tags": ["voice"]}
+{"query": "read the product mgr mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-06", "kind": "positive", "tags": ["short"]}
+{"query": "whats the pm app for", "answers": [{"name": "show_purpose", "arguments": {"repo": "product_manager"}}], "group": "t1-SP-06", "kind": "positive", "tags": ["slang"]}
+{"query": "read the ledgerose mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-07", "kind": "positive", "tags": ["short"]}
+{"query": "what is ledgerose for", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-07", "kind": "positive", "tags": ["voice"]}
+{"query": "ledgerose purpose", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-07", "kind": "positive", "tags": ["short"]}
+{"query": "show ledgerose non-goals", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-07", "kind": "positive", "tags": ["short"]}
+{"query": "ledgerose mission pls", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-07", "kind": "positive", "tags": ["slang"]}
+{"query": "whats ledgerose supposed to do", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-08", "kind": "positive", "tags": ["voice"]}
+{"query": "ledgerose principles", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-08", "kind": "positive", "tags": ["short"]}
+{"query": "open the ledgerose product doc", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-08", "kind": "positive", "tags": ["long"]}
+{"query": "ledgrose mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-08", "kind": "positive", "tags": ["typo"]}
+{"query": "ledgerose prodcut purpose", "answers": [{"name": "show_purpose", "arguments": {"repo": "ledgerose"}}], "group": "t1-SP-08", "kind": "positive", "tags": ["typo"]}
+{"query": "what is the house app for", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-09", "kind": "positive", "tags": ["voice"]}
+{"query": "read the house mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-09", "kind": "positive", "tags": ["short"]}
+{"query": "house app purpose", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-09", "kind": "positive", "tags": ["short"]}
+{"query": "show the house PRODUCT.md", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-09", "kind": "positive", "tags": ["short"]}
+{"query": "whats the mission of the house app", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-09", "kind": "positive", "tags": ["long"]}
+{"query": "house app non goals", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-10", "kind": "positive", "tags": ["short"]}
+{"query": "what does this house app do for me", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-10", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "explain the house purpose", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-10", "kind": "positive", "tags": ["short"]}
+{"query": "house mission pls", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-10", "kind": "positive", "tags": ["slang"]}
+{"query": "the house app's principles", "answers": [{"name": "show_purpose", "arguments": {"repo": "house"}}], "group": "t1-SP-10", "kind": "positive", "tags": ["short"]}
+{"query": "tell me what creators house is for, read the mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-11", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "so what's the whole point of creators house", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-11", "kind": "positive", "tags": ["voice"]}
+{"query": "read me the umbrella PRODUCT.md", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-11", "kind": "positive", "tags": ["short"]}
+{"query": "what's the mission of the creators house project", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-11", "kind": "positive", "tags": ["long"]}
+{"query": "remind me what creators house is about", "answers": [{"name": "show_purpose", "arguments": {"repo": "umbrella"}}], "group": "t1-SP-11", "kind": "positive", "tags": ["voice"]}
+{"query": "rev mission", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-12", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "rev purpose pls", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-12", "kind": "positive", "tags": ["slang"]}
+{"query": "whats rev for", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-12", "kind": "positive", "tags": ["slang"]}
+{"query": "rev non goals", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-12", "kind": "positive", "tags": ["short"]}
+{"query": "revenue mission real quick", "answers": [{"name": "show_purpose", "arguments": {"repo": "revenue"}}], "group": "t1-SP-12", "kind": "positive", "tags": ["slang"]}
+{"query": "open", "answers": [], "group": "t1-MA-OR-01", "kind": "missing_arg", "target_tool": "open_room", "tags": ["short"]}
+{"query": "open room", "answers": [], "group": "t1-MA-OR-01", "kind": "missing_arg", "target_tool": "open_room", "tags": ["short"]}
+{"query": "take me somewhere", "answers": [], "group": "t1-MA-OR-01", "kind": "missing_arg", "target_tool": "open_room", "tags": ["voice", "vague"]}
+{"query": "open one of my rooms", "answers": [], "group": "t1-MA-OR-01", "kind": "missing_arg", "target_tool": "open_room", "tags": ["voice"]}
+{"query": "bring up a room", "answers": [], "group": "t1-MA-OR-01", "kind": "missing_arg", "target_tool": "open_room", "tags": ["short"]}
+{"query": "open a manager app", "answers": [], "group": "t1-MA-OR-02", "kind": "missing_arg", "target_tool": "open_room", "tags": ["vague"]}
+{"query": "go to a room", "answers": [], "group": "t1-MA-OR-02", "kind": "missing_arg", "target_tool": "open_room", "tags": ["short"]}
+{"query": "launch something", "answers": [], "group": "t1-MA-OR-02", "kind": "missing_arg", "target_tool": "open_room", "tags": ["vague", "slang"]}
+{"query": "pull up a room", "answers": [], "group": "t1-MA-OR-02", "kind": "missing_arg", "target_tool": "open_room", "tags": ["short"]}
+{"query": "open the room pls", "answers": [], "group": "t1-MA-OR-02", "kind": "missing_arg", "target_tool": "open_room", "tags": ["slang"]}
+{"query": "show purpose", "answers": [], "group": "t1-MA-SP-01", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["short"]}
+{"query": "whats the mission", "answers": [], "group": "t1-MA-SP-01", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["short"]}
+{"query": "read the mission", "answers": [], "group": "t1-MA-SP-01", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["short"]}
+{"query": "show me the PRODUCT.md", "answers": [], "group": "t1-MA-SP-01", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["short"]}
+{"query": "what is it for", "answers": [], "group": "t1-MA-SP-01", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["vague", "voice"]}
+{"query": "whats the purpose", "answers": [], "group": "t1-MA-SP-02", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["short"]}
+{"query": "read a product doc", "answers": [], "group": "t1-MA-SP-02", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["vague"]}
+{"query": "show a repos purpose", "answers": [], "group": "t1-MA-SP-02", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["vague"]}
+{"query": "mission pls", "answers": [], "group": "t1-MA-SP-02", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["slang"]}
+{"query": "show the non goals", "answers": [], "group": "t1-MA-SP-02", "kind": "missing_arg", "target_tool": "show_purpose", "tags": ["short"]}
+{"query": "open the art room", "answers": [], "group": "t1-NM-A", "kind": "nearmiss", "tags": ["short"]}
+{"query": "go to the art room", "answers": [], "group": "t1-NM-A", "kind": "nearmiss", "tags": ["short"]}
+{"query": "art room pls", "answers": [], "group": "t1-NM-A", "kind": "nearmiss", "tags": ["slang"]}
+{"query": "open art", "answers": [], "group": "t1-NM-A", "kind": "nearmiss", "tags": ["short"]}
+{"query": "show the art room mission", "answers": [], "group": "t1-NM-A", "kind": "nearmiss", "tags": ["long"]}
+{"query": "open the settings", "answers": [], "group": "t1-NM-B", "kind": "nearmiss", "tags": ["short"]}
+{"query": "open finder", "answers": [], "group": "t1-NM-B", "kind": "nearmiss", "tags": ["short"]}
+{"query": "open the calendar", "answers": [], "group": "t1-NM-B", "kind": "nearmiss", "tags": ["short"]}
+{"query": "open the browser", "answers": [], "group": "t1-NM-B", "kind": "nearmiss", "tags": ["short"]}
+{"query": "open the terminal", "answers": [], "group": "t1-NM-B", "kind": "nearmiss", "tags": ["short"]}
+{"query": "show purpose of vidanta", "answers": [], "group": "t1-NM-C", "kind": "nearmiss", "tags": ["short"]}
+{"query": "show the mission for librosa-service", "answers": [], "group": "t1-NM-C", "kind": "nearmiss", "tags": ["long"]}
+{"query": "whats the purpose of the bhagdori repo", "answers": [], "group": "t1-NM-C", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "show purpose of animated forms", "answers": [], "group": "t1-NM-C", "kind": "nearmiss", "tags": ["short"]}
+{"query": "read the mission of the swatchwear app", "answers": [], "group": "t1-NM-C", "kind": "nearmiss", "tags": ["long"]}
+{"query": "open the kids play app", "answers": [], "group": "t1-NM-D", "kind": "nearmiss", "tags": ["short"]}
+{"query": "open the vidanta app", "answers": [], "group": "t1-NM-D", "kind": "nearmiss", "tags": ["short"]}
+{"query": "open the analytics room", "answers": [], "group": "t1-NM-D", "kind": "nearmiss", "tags": ["short"]}
+{"query": "open the messages app", "answers": [], "group": "t1-NM-D", "kind": "nearmiss", "tags": ["short"]}
+{"query": "open the vakund app", "answers": [], "group": "t1-NM-D", "kind": "nearmiss", "tags": ["short"]}

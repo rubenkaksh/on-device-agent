@@ -1,0 +1,7 @@
+hparams: qwen lora layers=16 batch=4 lr=1e-4 iters=540 seed=42 train_rows=     700
+hparams: epochs=4 lora_rank=16 alpha=32 seed=42 lr=3e-4 batch=8 max_len=640 train_rows=     344
+qwen best checkpoint: iter 240 val_loss 0.115
+hparams: epochs=10 lora_rank=16 alpha=32 seed=42 lr=3e-4 batch=8 max_len=640 train_rows=     344
+hparams: qwen lora layers=16 batch=4 lr=1e-4 iters=540 seed=42 train_rows=     783
+qwen best checkpoint: iter 540 val_loss 0.085
+qwen best checkpoint: iter 360 val_loss 0.039

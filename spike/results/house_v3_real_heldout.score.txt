@@ -1,0 +1,14 @@
+== actions: house_v3_real_heldout ==
+  metric                         k/n   prop  95% CI
+  exact_call_acc              2/2    1.000  [0.342, 1.000]
+  tool_name_acc               2/2    1.000  [0.342, 1.000]
+  arg_exact_given_name        2/2    1.000  [0.342, 1.000]
+  offtopic_rejection          7/7    1.000  [0.646, 1.000]
+  false_rejection             0/2    0.000  [0.000, 0.658]
+  parse_failure               0/9    0.000  [0.000, 0.299]
+  by_kind (rejection):
+  missing_arg                 1/1    1.000  [0.207, 1.000]
+  nearmiss                    2/2    1.000  [0.342, 1.000]
+  offtopic                    4/4    1.000  [0.510, 1.000]
+  by_tag (exact_call_acc):
+  latency_ms: n=9 median=1569.2 p95=1771.7 (nearest-rank)

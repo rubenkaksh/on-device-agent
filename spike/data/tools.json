@@ -1,0 +1,42 @@
+[
+  {
+    "name": "open_stream",
+    "description": "Open the detail screen of ONE revenue stream (a single wedge of the rose chart). Use when the user names a specific income source: Spotify/Apple Music/streaming royalties -> streaming; YouTube/AdSense -> youtube; Bandcamp/direct sales/selling downloads -> direct_sales; gigs/concerts/shows/live -> live; commissions/custom songs/jingles -> commissions; collabs/features -> collaborations; sync/licensing/placements -> licensing; merch/t-shirts/vinyl -> merch; Patreon/tips/donations/fan support -> fan_support; sponsorships/brand deals -> brands. Note: 'streaming' is a stream id; 'stream' is a category, use highlight_category for the whole category.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "stream_id": {
+          "type": "string",
+          "enum": ["streaming", "youtube", "direct_sales", "live", "commissions", "collaborations", "licensing", "merch", "fan_support", "brands"],
+          "description": "Id of the revenue stream to open."
+        }
+      },
+      "required": ["stream_id"]
+    }
+  },
+  {
+    "name": "highlight_category",
+    "description": "Highlight every wedge of one revenue category on the rose chart. Categories: stream (Streaming, YouTube), network (Live, Collaborations, Licensing, Fan Support), products (Bandcamp/Direct Sales, Merchandise), others (Commissions, Brand Partnerships). Use when the user asks about a group of income, e.g. 'just my network income', 'show product sales'.",
+    "parameters": {
+      "type": "object",
+      "properties": {
+        "category": {
+          "type": "string",
+          "enum": ["stream", "network", "products", "others"],
+          "description": "Category to highlight."
+        }
+      },
+      "required": ["category"]
+    }
+  },
+  {
+    "name": "refresh_dashboard",
+    "description": "Reload the revenue numbers on the dashboard. Use when the user asks to refresh, update, sync or reload their earnings.",
+    "parameters": {"type": "object", "properties": {}, "required": []}
+  },
+  {
+    "name": "open_dashboard",
+    "description": "Go to the home dashboard with the full rose chart of all revenue streams. Use when the user asks to go home, go back to the overview, or see all their income.",
+    "parameters": {"type": "object", "properties": {}, "required": []}
+  }
+]

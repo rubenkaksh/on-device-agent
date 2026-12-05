@@ -1,0 +1,104 @@
+{"query": "pop open one of the income sources", "answers": [], "group": "h4-os-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "can i see the breakdown of a source", "answers": [], "group": "h4-os-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "bring up the page for one of my earners", "answers": [], "group": "h4-os-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "gimme the detail view for a stream", "answers": [], "group": "h4-os-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open that one", "answers": [], "group": "h4-os-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "show me the detail of the thing on the chart", "answers": [], "group": "h4-os-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "i wanna dig into one of them", "answers": [], "group": "h4-os-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "take me into a wedge", "answers": [], "group": "h4-os-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open a strean", "answers": [], "group": "h4-os-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "show me a revnue stream", "answers": [], "group": "h4-os-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "pull up detials for a source", "answers": [], "group": "h4-os-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "opn one of my income sources", "answers": [], "group": "h4-os-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "zoom into one slice", "answers": [], "group": "h4-os-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "can you open the biggest one", "answers": [], "group": "h4-os-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open the one i earn the least from", "answers": [], "group": "h4-os-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open my favourite stream", "answers": [], "group": "h4-os-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "uh pull up an income stream real quick", "answers": [], "group": "h4-os-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "hey open a source for me", "answers": [], "group": "h4-os-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "um show one of the streams", "answers": [], "group": "h4-os-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "yo open a wedge", "answers": [], "group": "h4-os-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "Open a stream.", "answers": [], "group": "h4-os-vague-06", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "Show me the details of a revenue stream, please.", "answers": [], "group": "h4-os-vague-06", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "I'd like to look at one of my income sources in detail.", "answers": [], "group": "h4-os-vague-06", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "Could you open up a wedge for me?", "answers": [], "group": "h4-os-vague-06", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open the stream", "answers": [], "group": "h4-os-vague-07", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "show the stream details", "answers": [], "group": "h4-os-vague-07", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "stream details", "answers": [], "group": "h4-os-vague-07", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open income stream", "answers": [], "group": "h4-os-vague-07", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "which streams can i open? open one", "answers": [], "group": "h4-os-vague-08", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "let me see one stream", "answers": [], "group": "h4-os-vague-08", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open something from the rose", "answers": [], "group": "h4-os-vague-08", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "show me one of the sources", "answers": [], "group": "h4-os-vague-08", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight a group", "answers": [], "group": "h4-hc-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "light up one of the categories on the chart", "answers": [], "group": "h4-hc-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "spotlight a category", "answers": [], "group": "h4-hc-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "focus on a category", "answers": [], "group": "h4-hc-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlite a catagory", "answers": [], "group": "h4-hc-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "hilight one of the groups", "answers": [], "group": "h4-hc-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "light up a categry", "answers": [], "group": "h4-hc-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "higlight sumthing", "answers": [], "group": "h4-hc-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight the biggest category", "answers": [], "group": "h4-hc-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight my best group", "answers": [], "group": "h4-hc-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "mark the weakest category", "answers": [], "group": "h4-hc-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight the category i earn most from", "answers": [], "group": "h4-hc-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "uh highlight a category for me", "answers": [], "group": "h4-hc-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "hey can you light up a group", "answers": [], "group": "h4-hc-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "yo highlight one of them", "answers": [], "group": "h4-hc-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "um colour a category", "answers": [], "group": "h4-hc-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "Please highlight one category on the chart.", "answers": [], "group": "h4-hc-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "Could you highlight a group of streams for me?", "answers": [], "group": "h4-hc-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "I want to highlight a category.", "answers": [], "group": "h4-hc-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "Can you light up a category of income?", "answers": [], "group": "h4-hc-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight", "answers": [], "group": "h4-hc-vague-06", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight a section", "answers": [], "group": "h4-hc-vague-06", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "emphasise a category", "answers": [], "group": "h4-hc-vague-06", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "shade one of the groups", "answers": [], "group": "h4-hc-vague-06", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "show me a category", "answers": [], "group": "h4-hc-vague-07", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "pick a group and highlight it", "answers": [], "group": "h4-hc-vague-07", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "single out one category", "answers": [], "group": "h4-hc-vague-07", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "put the spotlight on one of the groups", "answers": [], "group": "h4-hc-vague-07", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open or highlight something", "answers": [], "group": "h4-mix-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "show me something on the chart", "answers": [], "group": "h4-mix-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "do something with the chart", "answers": [], "group": "h4-mix-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "point at one part of the rose", "answers": [], "group": "h4-mix-vague-01", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "that one please", "answers": [], "group": "h4-mix-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "the usual", "answers": [], "group": "h4-mix-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "same as last time", "answers": [], "group": "h4-mix-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open the one i looked at before", "answers": [], "group": "h4-mix-vague-02", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open my top stream", "answers": [], "group": "h4-mix-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight my top category", "answers": [], "group": "h4-mix-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open the stream with the most money", "answers": [], "group": "h4-mix-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight whichever group is growing", "answers": [], "group": "h4-mix-vague-03", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open a stream for me, any", "answers": [], "group": "h4-mix-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight any category", "answers": [], "group": "h4-mix-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open whichever stream", "answers": [], "group": "h4-mix-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight whatever group", "answers": [], "group": "h4-mix-vague-04", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open stream number two", "answers": [], "group": "h4-mix-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight the second category", "answers": [], "group": "h4-mix-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open the third wedge", "answers": [], "group": "h4-mix-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "highlight group one", "answers": [], "group": "h4-mix-vague-05", "kind": "missing_arg", "tags": ["vague"]}
+{"query": "open the youtube stream", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h4-pos-01", "kind": "positive", "tags": ["contrast"]}
+{"query": "open a stream: youtube", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h4-pos-01", "kind": "positive", "tags": ["contrast"]}
+{"query": "pull up YouTube for me", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h4-pos-01", "kind": "positive", "tags": ["contrast"]}
+{"query": "show the details of my AdSense stream", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h4-pos-01", "kind": "positive", "tags": ["contrast"]}
+{"query": "open one of my streams, the gigs one", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h4-pos-02", "kind": "positive", "tags": ["contrast"]}
+{"query": "show me the live shows wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h4-pos-02", "kind": "positive", "tags": ["contrast"]}
+{"query": "uh open that live thing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h4-pos-02", "kind": "positive", "tags": ["contrast"]}
+{"query": "take me into concerts", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h4-pos-02", "kind": "positive", "tags": ["contrast"]}
+{"query": "open the merch stream", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h4-pos-03", "kind": "positive", "tags": ["contrast"]}
+{"query": "pull up my t-shirt sales", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h4-pos-03", "kind": "positive", "tags": ["contrast"]}
+{"query": "i wanna dig into merch", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h4-pos-03", "kind": "positive", "tags": ["contrast"]}
+{"query": "show the details of merchandise", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h4-pos-03", "kind": "positive", "tags": ["contrast"]}
+{"query": "highlight the network category", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h4-pos-04", "kind": "positive", "tags": ["contrast"]}
+{"query": "light up one category: network", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h4-pos-04", "kind": "positive", "tags": ["contrast"]}
+{"query": "spotlight network", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h4-pos-04", "kind": "positive", "tags": ["contrast"]}
+{"query": "highlite the netwrok group", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h4-pos-04", "kind": "positive", "tags": ["contrast"]}
+{"query": "highlight the stream category", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h4-pos-05", "kind": "positive", "tags": ["contrast"]}
+{"query": "focus on the stream group", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h4-pos-05", "kind": "positive", "tags": ["contrast"]}
+{"query": "highlight a category, the stream one", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h4-pos-05", "kind": "positive", "tags": ["contrast"]}
+{"query": "colour in the stream category", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h4-pos-05", "kind": "positive", "tags": ["contrast"]}
+{"query": "highlight products", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h4-pos-06", "kind": "positive", "tags": ["contrast"]}
+{"query": "light up the products group", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h4-pos-06", "kind": "positive", "tags": ["contrast"]}
+{"query": "spotlight the products category", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h4-pos-06", "kind": "positive", "tags": ["contrast"]}
+{"query": "highlight a group: products", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h4-pos-06", "kind": "positive", "tags": ["contrast"]}

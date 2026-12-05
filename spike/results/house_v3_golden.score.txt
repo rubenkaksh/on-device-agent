@@ -1,0 +1,20 @@
+== actions: house_v3_golden ==
+  metric                         k/n   prop  95% CI
+  exact_call_acc            100/112  0.893  [0.822, 0.938]
+  tool_name_acc             106/112  0.946  [0.888, 0.975]
+  arg_exact_given_name      100/106  0.943  [0.882, 0.974]
+  offtopic_rejection        108/110  0.982  [0.936, 0.995]
+  false_rejection             6/112  0.054  [0.025, 0.112]
+  parse_failure               0/222  0.000  [0.000, 0.017]
+  by_kind (rejection):
+  missing_arg                38/40   0.950  [0.835, 0.986]
+  nearmiss                   45/45   1.000  [0.921, 1.000]
+  offtopic                   25/25   1.000  [0.867, 1.000]
+  by_tag (exact_call_acc):
+  id_form                    19/26   0.731  [0.539, 0.863]
+  long                       10/13   0.769  [0.497, 0.918]
+  polite                      8/9    0.889  [0.565, 0.980]
+  short                      75/80   0.938  [0.862, 0.973]
+  slang                      14/15   0.933  [0.702, 0.988]
+  typo                        5/6    0.833  [0.436, 0.970]
+  latency_ms: n=222 median=1493.4 p95=1703.3 (nearest-rank)

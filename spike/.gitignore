@@ -1,0 +1,13 @@
+.venv*/
+models/
+results/raw/
+logs/
+__pycache__/
+
+# Not in git: owner-transcript rows (public repo), files over 1 MB, derived mlx/ sets
+data/mlx/
+data/house/mlx/
+data/house/train.jsonl
+data/house/val.jsonl
+data/house/real_*.jsonl
+data/house/seats/real_examples_for_train_seats.txt

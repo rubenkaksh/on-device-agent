@@ -1,0 +1,97 @@
+{
+ "train": {
+  "rows": 778,
+  "kinds": {
+   "positive": 423,
+   "missing_arg": 142,
+   "nearmiss": 143,
+   "offtopic": 70
+  },
+  "tools": {
+   "open_room": 55,
+   "show_purpose": 51,
+   "list_cards": 47,
+   "show_card": 46,
+   "up_next": 44,
+   "refresh_house": 45,
+   "project_progress": 46,
+   "propose_queue_command": 89
+  }
+ },
+ "val": {
+  "rows": 72,
+  "kinds": {
+   "positive": 43,
+   "missing_arg": 11,
+   "nearmiss": 7,
+   "offtopic": 11
+  },
+  "tools": {
+   "show_purpose": 5,
+   "list_cards": 7,
+   "show_card": 12,
+   "up_next": 5,
+   "project_progress": 4,
+   "propose_queue_command": 10
+  }
+ },
+ "golden": {
+  "rows": 222,
+  "kinds": {
+   "positive": 112,
+   "missing_arg": 40,
+   "nearmiss": 45,
+   "offtopic": 25
+  },
+  "tools": {
+   "open_room": 14,
+   "list_cards": 14,
+   "show_card": 14,
+   "show_purpose": 14,
+   "up_next": 14,
+   "refresh_house": 14,
+   "project_progress": 14,
+   "propose_queue_command": 14
+  }
+ },
+ "heldout": {
+  "rows": 206,
+  "kinds": {
+   "positive": 44,
+   "missing_arg": 54,
+   "nearmiss": 69,
+   "offtopic": 39
+  },
+  "tools": {
+   "open_room": 6,
+   "list_cards": 6,
+   "show_card": 6,
+   "show_purpose": 6,
+   "up_next": 4,
+   "project_progress": 5,
+   "refresh_house": 5,
+   "propose_queue_command": 6
+  }
+ },
+ "real_heldout": {
+  "rows": 9,
+  "kinds": {
+   "positive": 2,
+   "missing_arg": 1,
+   "nearmiss": 2,
+   "offtopic": 4
+  },
+  "tools": {
+   "list_cards": 1,
+   "propose_queue_command": 1
+  }
+ },
+ "manifest_hash": "6debe9dbee4ae74c273823a511b710f0b3b4fb58e5c8495cf285f0dd62ef7c7f",
+ "invalid_rows": 0,
+ "invalid_sample": [],
+ "dropped_near_dup": {
+  "golden": 0,
+  "heldout": 12,
+  "train": 88
+ }
+}

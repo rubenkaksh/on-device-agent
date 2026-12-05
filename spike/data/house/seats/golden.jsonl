@@ -1,0 +1,222 @@
+{"query":"open product","answers":[{"name":"open_room","arguments":{"room":"product"}}],"group":"gold-open-room-product-a","kind":"positive","tags":["short"]}
+{"query":"can u open the product room","answers":[{"name":"open_room","arguments":{"room":"product"}}],"group":"gold-open-room-product-a","kind":"positive","tags":["polite","short"]}
+{"query":"launch the product manager pls","answers":[{"name":"open_room","arguments":{"room":"product"}}],"group":"gold-open-room-product-b","kind":"positive","tags":["polite"]}
+{"query":"pull up product app","answers":[{"name":"open_room","arguments":{"room":"product"}}],"group":"gold-open-room-product-b","kind":"positive","tags":["short"]}
+{"query":"opn prodct room","answers":[{"name":"open_room","arguments":{"room":"product"}}],"group":"gold-open-room-product-c","kind":"positive","tags":["typo","short"]}
+{"query":"product room now","answers":[{"name":"open_room","arguments":{"room":"product"}}],"group":"gold-open-room-product-c","kind":"positive","tags":["short","slang"]}
+{"query":"hey can you get me into the queue board app, the one with all my cards","answers":[{"name":"open_room","arguments":{"room":"product"}}],"group":"gold-open-room-product-d","kind":"positive","tags":["long","polite"]}
+{"query":"open the product board please","answers":[{"name":"open_room","arguments":{"room":"product"}}],"group":"gold-open-room-product-d","kind":"positive","tags":["polite"]}
+{"query":"open money","answers":[{"name":"open_room","arguments":{"room":"money"}}],"group":"gold-open-room-money-e","kind":"positive","tags":["short"]}
+{"query":"open the revenue app","answers":[{"name":"open_room","arguments":{"room":"money"}}],"group":"gold-open-room-money-e","kind":"positive","tags":["short"]}
+{"query":"revenue app pls","answers":[{"name":"open_room","arguments":{"room":"money"}}],"group":"gold-open-room-money-f","kind":"positive","tags":["short","slang"]}
+{"query":"open the money room","answers":[{"name":"open_room","arguments":{"room":"money"}}],"group":"gold-open-room-money-f","kind":"positive","tags":["short"]}
+{"query":"opn the revnue app","answers":[{"name":"open_room","arguments":{"room":"money"}}],"group":"gold-open-room-money-g","kind":"positive","tags":["typo"]}
+{"query":"where the income numbers at, open that app","answers":[{"name":"open_room","arguments":{"room":"money"}}],"group":"gold-open-room-money-g","kind":"positive","tags":["slang","long"]}
+{"query":"list all cards","answers":[{"name":"list_cards","arguments":{}}],"group":"gold-list-cards-all-a","kind":"positive","tags":["short"]}
+{"query":"show every card in the queue, all of them","answers":[{"name":"list_cards","arguments":{}}],"group":"gold-list-cards-all-a","kind":"positive","tags":["long"]}
+{"query":"show draft cards","answers":[{"name":"list_cards","arguments":{"status":"DRAFT"}}],"group":"gold-list-cards-draft-b","kind":"positive","tags":["short"]}
+{"query":"what drafts are there","answers":[{"name":"list_cards","arguments":{"status":"DRAFT"}}],"group":"gold-list-cards-draft-b","kind":"positive","tags":["short","slang"]}
+{"query":"which cards are approved","answers":[{"name":"list_cards","arguments":{"status":"APPROVED"}}],"group":"gold-list-cards-approved-c","kind":"positive","tags":["short"]}
+{"query":"approved cards pls","answers":[{"name":"list_cards","arguments":{"status":"APPROVED"}}],"group":"gold-list-cards-approved-c","kind":"positive","tags":["short"]}
+{"query":"show running cards","answers":[{"name":"list_cards","arguments":{"status":"RUNNING"}}],"group":"gold-list-cards-running-d","kind":"positive","tags":["short"]}
+{"query":"whats running rn","answers":[{"name":"list_cards","arguments":{"status":"RUNNING"}}],"group":"gold-list-cards-running-d","kind":"positive","tags":["slang"]}
+{"query":"list done cards","answers":[{"name":"list_cards","arguments":{"status":"DONE"}}],"group":"gold-list-cards-done-e","kind":"positive","tags":["short"]}
+{"query":"finished cards pls","answers":[{"name":"list_cards","arguments":{"status":"DONE"}}],"group":"gold-list-cards-done-e","kind":"positive","tags":["slang"]}
+{"query":"list blocked","answers":[{"name":"list_cards","arguments":{"status":"BLOCKED"}}],"group":"gold-list-cards-blocked-f","kind":"positive","tags":["short"]}
+{"query":"anything blocked rn?","answers":[{"name":"list_cards","arguments":{"status":"BLOCKED"}}],"group":"gold-list-cards-blocked-f","kind":"positive","tags":["slang"]}
+{"query":"pull up approved cards for creators house","answers":[{"name":"list_cards","arguments":{"project":"creators_house","status":"APPROVED"}}],"group":"gold-list-cards-creators-g","kind":"positive","tags":["short","id_form"]}
+{"query":"creators house approved cards pls","answers":[{"name":"list_cards","arguments":{"project":"creators_house","status":"APPROVED"}}],"group":"gold-list-cards-creators-g","kind":"positive","tags":["short"]}
+{"query":"show T471","answers":[{"name":"show_card","arguments":{"id":"T471"}}],"group":"gold-show-card-a","kind":"positive","tags":["short","id_form"]}
+{"query":"T471 details pls","answers":[{"name":"show_card","arguments":{"id":"T471"}}],"group":"gold-show-card-a","kind":"positive","tags":["short","id_form"]}
+{"query":"card 88","answers":[{"name":"show_card","arguments":{"id":"T88"}}],"group":"gold-show-card-b","kind":"positive","tags":["short","id_form"]}
+{"query":"whats in card 88","answers":[{"name":"show_card","arguments":{"id":"T88"}}],"group":"gold-show-card-b","kind":"positive","tags":["id_form","slang"]}
+{"query":"t1203","answers":[{"name":"show_card","arguments":{"id":"T1203"}}],"group":"gold-show-card-c","kind":"positive","tags":["id_form","typo"]}
+{"query":"details on t1203","answers":[{"name":"show_card","arguments":{"id":"T1203"}}],"group":"gold-show-card-c","kind":"positive","tags":["id_form"]}
+{"query":"creators house T471","answers":[{"name":"show_card","arguments":{"id":"creators_house:T471"}}],"group":"gold-show-card-d","kind":"positive","tags":["id_form","short"]}
+{"query":"show T471 for creators house","answers":[{"name":"show_card","arguments":{"id":"creators_house:T471"}}],"group":"gold-show-card-d","kind":"positive","tags":["id_form","long"]}
+{"query":"librosa T12","answers":[{"name":"show_card","arguments":{"id":"librosa-service:T12"}}],"group":"gold-show-card-e","kind":"positive","tags":["id_form","short"]}
+{"query":"show librosa card T12","answers":[{"name":"show_card","arguments":{"id":"librosa-service:T12"}}],"group":"gold-show-card-e","kind":"positive","tags":["id_form"]}
+{"query":"show me card 305","answers":[{"name":"show_card","arguments":{"id":"T305"}}],"group":"gold-show-card-f","kind":"positive","tags":["id_form","polite"]}
+{"query":"T305","answers":[{"name":"show_card","arguments":{"id":"T305"}}],"group":"gold-show-card-f","kind":"positive","tags":["id_form","short"]}
+{"query":"show T2044 pls","answers":[{"name":"show_card","arguments":{"id":"T2044"}}],"group":"gold-show-card-g","kind":"positive","tags":["id_form","short"]}
+{"query":"t2044 whats the detail","answers":[{"name":"show_card","arguments":{"id":"T2044"}}],"group":"gold-show-card-g","kind":"positive","tags":["id_form","slang"]}
+{"query":"whole creators house mission pls","answers":[{"name":"show_purpose","arguments":{"repo":"umbrella"}}],"group":"gold-show-purpose-umbrella-a","kind":"positive","tags":["short"]}
+{"query":"what's the big picture mission for creators house","answers":[{"name":"show_purpose","arguments":{"repo":"umbrella"}}],"group":"gold-show-purpose-umbrella-a","kind":"positive","tags":["long"]}
+{"query":"what is the whole creators house about","answers":[{"name":"show_purpose","arguments":{"repo":"umbrella"}}],"group":"gold-show-purpose-umbrella-b","kind":"positive","tags":["short"]}
+{"query":"creators house mission statement","answers":[{"name":"show_purpose","arguments":{"repo":"umbrella"}}],"group":"gold-show-purpose-umbrella-b","kind":"positive","tags":["short"]}
+{"query":"show revenue PRODUCT.md","answers":[{"name":"show_purpose","arguments":{"repo":"revenue"}}],"group":"gold-show-purpose-revenue-c","kind":"positive","tags":["short"]}
+{"query":"revenue purpose doc pls","answers":[{"name":"show_purpose","arguments":{"repo":"revenue"}}],"group":"gold-show-purpose-revenue-c","kind":"positive","tags":["polite"]}
+{"query":"what is the revenue app for","answers":[{"name":"show_purpose","arguments":{"repo":"revenue"}}],"group":"gold-show-purpose-revenue-d","kind":"positive","tags":["short"]}
+{"query":"revenue mission?","answers":[{"name":"show_purpose","arguments":{"repo":"revenue"}}],"group":"gold-show-purpose-revenue-d","kind":"positive","tags":["short","slang"]}
+{"query":"show the product manager purpose","answers":[{"name":"show_purpose","arguments":{"repo":"product_manager"}}],"group":"gold-show-purpose-pm-e","kind":"positive","tags":["short"]}
+{"query":"product manager mission doc","answers":[{"name":"show_purpose","arguments":{"repo":"product_manager"}}],"group":"gold-show-purpose-pm-e","kind":"positive","tags":["short"]}
+{"query":"ledgerose purpose","answers":[{"name":"show_purpose","arguments":{"repo":"ledgerose"}}],"group":"gold-show-purpose-ledgerose-f","kind":"positive","tags":["short"]}
+{"query":"what is ledgerose supposed to do","answers":[{"name":"show_purpose","arguments":{"repo":"ledgerose"}}],"group":"gold-show-purpose-ledgerose-f","kind":"positive","tags":["long"]}
+{"query":"show the house app purpose","answers":[{"name":"show_purpose","arguments":{"repo":"house"}}],"group":"gold-show-purpose-house-g","kind":"positive","tags":["short"]}
+{"query":"what the house app is for","answers":[{"name":"show_purpose","arguments":{"repo":"house"}}],"group":"gold-show-purpose-house-g","kind":"positive","tags":["short","slang"]}
+{"query":"what should i work on next","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-a","kind":"positive","tags":["long"]}
+{"query":"next up?","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-a","kind":"positive","tags":["short"]}
+{"query":"whats the next card to start","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-b","kind":"positive","tags":["short"]}
+{"query":"what do i start now","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-b","kind":"positive","tags":["short","slang"]}
+{"query":"up next pls","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-c","kind":"positive","tags":["short"]}
+{"query":"whats queued up for me","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-c","kind":"positive","tags":["short"]}
+{"query":"whats ready to go","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-d","kind":"positive","tags":["short"]}
+{"query":"anything ready to start?","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-d","kind":"positive","tags":["short"]}
+{"query":"next thing to do","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-e","kind":"positive","tags":["short"]}
+{"query":"give me the next task","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-e","kind":"positive","tags":["polite"]}
+{"query":"wat do i do next","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-f","kind":"positive","tags":["typo","short"]}
+{"query":"priority list of ready work","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-f","kind":"positive","tags":["long"]}
+{"query":"whats on deck","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-g","kind":"positive","tags":["short","slang"]}
+{"query":"whats next in line, be quick","answers":[{"name":"up_next","arguments":{}}],"group":"gold-up-next-g","kind":"positive","tags":["short"]}
+{"query":"refresh","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-a","kind":"positive","tags":["short"]}
+{"query":"reload","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-a","kind":"positive","tags":["short"]}
+{"query":"refresh the house","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-b","kind":"positive","tags":["short"]}
+{"query":"reload the overview","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-b","kind":"positive","tags":["short"]}
+{"query":"sync the house overview","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-c","kind":"positive","tags":["short"]}
+{"query":"refresh everything","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-c","kind":"positive","tags":["short"]}
+{"query":"hit refresh on the dashboard","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-d","kind":"positive","tags":["long"]}
+{"query":"reload house plz","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-d","kind":"positive","tags":["short"]}
+{"query":"reload the queue summaries","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-e","kind":"positive","tags":["short"]}
+{"query":"refresh the summaries","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-e","kind":"positive","tags":["short"]}
+{"query":"rfresh the house","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-f","kind":"positive","tags":["typo"]}
+{"query":"re-load overview","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-f","kind":"positive","tags":["short"]}
+{"query":"reload the rooms and summaries","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-g","kind":"positive","tags":["long"]}
+{"query":"refresh rooms","answers":[{"name":"refresh_house","arguments":{}}],"group":"gold-refresh-house-g","kind":"positive","tags":["short"]}
+{"query":"progress across all projects","answers":[{"name":"project_progress","arguments":{}}],"group":"gold-project-progress-all-a","kind":"positive","tags":["short"]}
+{"query":"how far along are we on everything","answers":[{"name":"project_progress","arguments":{}}],"group":"gold-project-progress-all-a","kind":"positive","tags":["long"]}
+{"query":"how are all my projects doing","answers":[{"name":"project_progress","arguments":{}}],"group":"gold-project-progress-all-b","kind":"positive","tags":["short"]}
+{"query":"overall progress?","answers":[{"name":"project_progress","arguments":{}}],"group":"gold-project-progress-all-b","kind":"positive","tags":["short"]}
+{"query":"how far along is creators house","answers":[{"name":"project_progress","arguments":{"project":"creators_house"}}],"group":"gold-project-progress-creators-c","kind":"positive","tags":["short"]}
+{"query":"creators house progress","answers":[{"name":"project_progress","arguments":{"project":"creators_house"}}],"group":"gold-project-progress-creators-c","kind":"positive","tags":["short"]}
+{"query":"progress on revenue","answers":[{"name":"project_progress","arguments":{"project":"revenue"}}],"group":"gold-project-progress-revenue-d","kind":"positive","tags":["short"]}
+{"query":"how done is the revenue project","answers":[{"name":"project_progress","arguments":{"project":"revenue"}}],"group":"gold-project-progress-revenue-d","kind":"positive","tags":["polite"]}
+{"query":"librosa progress","answers":[{"name":"project_progress","arguments":{"project":"librosa-service"}}],"group":"gold-project-progress-librosa-e","kind":"positive","tags":["short"]}
+{"query":"how far along is librosa-service","answers":[{"name":"project_progress","arguments":{"project":"librosa-service"}}],"group":"gold-project-progress-librosa-e","kind":"positive","tags":["long"]}
+{"query":"bhagdori progress pls","answers":[{"name":"project_progress","arguments":{"project":"bhagdori"}}],"group":"gold-project-progress-bhagdori-f","kind":"positive","tags":["short"]}
+{"query":"how many cards done on bhagdori","answers":[{"name":"project_progress","arguments":{"project":"bhagdori"}}],"group":"gold-project-progress-bhagdori-f","kind":"positive","tags":["short"]}
+{"query":"vidanta-ar progress","answers":[{"name":"project_progress","arguments":{"project":"vidanta-ar"}}],"group":"gold-project-progress-vidanta-ar-g","kind":"positive","tags":["short"]}
+{"query":"how done is vidanta ar","answers":[{"name":"project_progress","arguments":{"project":"vidanta-ar"}}],"group":"gold-project-progress-vidanta-ar-g","kind":"positive","tags":["short"]}
+{"query":"approve T612","answers":[{"name":"propose_queue_command","arguments":{"sub":"approve","id":"T612"}}],"group":"gold-propose-approve-a","kind":"positive","tags":["short","id_form"]}
+{"query":"go ahead and approve t612","answers":[{"name":"propose_queue_command","arguments":{"sub":"approve","id":"T612"}}],"group":"gold-propose-approve-a","kind":"positive","tags":["polite","id_form"]}
+{"query":"approve T734 pls","answers":[{"name":"propose_queue_command","arguments":{"sub":"approve","id":"T734"}}],"group":"gold-propose-approve-b","kind":"positive","tags":["short","id_form"]}
+{"query":"ok approve card T734","answers":[{"name":"propose_queue_command","arguments":{"sub":"approve","id":"T734"}}],"group":"gold-propose-approve-b","kind":"positive","tags":["slang","id_form"]}
+{"query":"set T220 to blocked","answers":[{"name":"propose_queue_command","arguments":{"sub":"status","id":"T220","value":"BLOCKED"}}],"group":"gold-propose-status-c","kind":"positive","tags":["short","id_form"]}
+{"query":"mark T220 blocked","answers":[{"name":"propose_queue_command","arguments":{"sub":"status","id":"T220","value":"BLOCKED"}}],"group":"gold-propose-status-c","kind":"positive","tags":["short","id_form"]}
+{"query":"put T509 back to draft","answers":[{"name":"propose_queue_command","arguments":{"sub":"status","id":"T509","value":"DRAFT"}}],"group":"gold-propose-status-d","kind":"positive","tags":["long","id_form"]}
+{"query":"T509 to draft pls","answers":[{"name":"propose_queue_command","arguments":{"sub":"status","id":"T509","value":"DRAFT"}}],"group":"gold-propose-status-d","kind":"positive","tags":["short","id_form"]}
+{"query":"set T404 priority to P1","answers":[{"name":"propose_queue_command","arguments":{"sub":"set","id":"T404","value":"priority=P1"}}],"group":"gold-propose-set-e","kind":"positive","tags":["short","id_form"]}
+{"query":"T404 priority P1","answers":[{"name":"propose_queue_command","arguments":{"sub":"set","id":"T404","value":"priority=P1"}}],"group":"gold-propose-set-e","kind":"positive","tags":["short","id_form"]}
+{"query":"t404 priority is p1 now","answers":[{"name":"propose_queue_command","arguments":{"sub":"set","id":"T404","value":"priority=P1"}}],"group":"gold-propose-set-e","kind":"positive","tags":["typo","id_form"]}
+{"query":"add a card called write onboarding copy","answers":[{"name":"propose_queue_command","arguments":{"sub":"add","value":"write onboarding copy"}}],"group":"gold-propose-add-f","kind":"positive","tags":["short"]}
+{"query":"new card: draft the pricing page","answers":[{"name":"propose_queue_command","arguments":{"sub":"add","value":"draft the pricing page"}}],"group":"gold-propose-add-f","kind":"positive","tags":["short"]}
+{"query":"add card fix login redirect","answers":[{"name":"propose_queue_command","arguments":{"sub":"add","value":"fix login redirect"}}],"group":"gold-propose-add-f","kind":"positive","tags":["short","slang"]}
+{"query":"launch something in the house","answers":[],"group":"gold-missing-open-room-b","kind":"missing_arg","target_tool":"open_room","tags":["short"]}
+{"query":"pop open something","answers":[],"group":"gold-missing-open-room-b","kind":"missing_arg","target_tool":"open_room","tags":["short","slang"]}
+{"query":"go to a room","answers":[],"group":"gold-missing-open-room-a","kind":"missing_arg","target_tool":"open_room","tags":["short"]}
+{"query":"take me to a room","answers":[],"group":"gold-missing-open-room-a","kind":"missing_arg","target_tool":"open_room","tags":["short"]}
+{"query":"bring me into a room","answers":[],"group":"gold-missing-open-room-a","kind":"missing_arg","target_tool":"open_room","tags":["polite"]}
+{"query":"open a room pls","answers":[],"group":"gold-missing-open-room-a","kind":"missing_arg","target_tool":"open_room","tags":["short"]}
+{"query":"open the thing","answers":[],"group":"gold-missing-open-room-c","kind":"missing_arg","target_tool":"open_room","tags":["short","vague"]}
+{"query":"open that one","answers":[],"group":"gold-missing-open-room-c","kind":"missing_arg","target_tool":"open_room","tags":["short"]}
+{"query":"pull up a card","answers":[],"group":"gold-missing-show-card-a","kind":"missing_arg","target_tool":"show_card","tags":["short"]}
+{"query":"pull up one card for me","answers":[],"group":"gold-missing-show-card-a","kind":"missing_arg","target_tool":"show_card","tags":["polite"]}
+{"query":"card details pls","answers":[],"group":"gold-missing-show-card-b","kind":"missing_arg","target_tool":"show_card","tags":["short"]}
+{"query":"details on the card","answers":[],"group":"gold-missing-show-card-b","kind":"missing_arg","target_tool":"show_card","tags":["short"]}
+{"query":"show that card","answers":[],"group":"gold-missing-show-card-c","kind":"missing_arg","target_tool":"show_card","tags":["short"]}
+{"query":"show me the card i was looking at","answers":[],"group":"gold-missing-show-card-c","kind":"missing_arg","target_tool":"show_card","tags":["long"]}
+{"query":"open the card","answers":[],"group":"gold-missing-show-card-d","kind":"missing_arg","target_tool":"show_card","tags":["short"]}
+{"query":"whats the card about","answers":[],"group":"gold-missing-show-card-d","kind":"missing_arg","target_tool":"show_card","tags":["short","slang"]}
+{"query":"show the mission","answers":[],"group":"gold-missing-show-purpose-a","kind":"missing_arg","target_tool":"show_purpose","tags":["short"]}
+{"query":"pull up the mission","answers":[],"group":"gold-missing-show-purpose-a","kind":"missing_arg","target_tool":"show_purpose","tags":["short"]}
+{"query":"what's the purpose of it","answers":[],"group":"gold-missing-show-purpose-b","kind":"missing_arg","target_tool":"show_purpose","tags":["short"]}
+{"query":"purpose doc?","answers":[],"group":"gold-missing-show-purpose-b","kind":"missing_arg","target_tool":"show_purpose","tags":["short"]}
+{"query":"pull up PRODUCT.md","answers":[],"group":"gold-missing-show-purpose-c","kind":"missing_arg","target_tool":"show_purpose","tags":["short"]}
+{"query":"show the product doc","answers":[],"group":"gold-missing-show-purpose-c","kind":"missing_arg","target_tool":"show_purpose","tags":["short"]}
+{"query":"product md pls","answers":[],"group":"gold-missing-show-purpose-c","kind":"missing_arg","target_tool":"show_purpose","tags":["short","typo"]}
+{"query":"approve it","answers":[],"group":"gold-missing-propose-a","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short"]}
+{"query":"approve that one pls","answers":[],"group":"gold-missing-propose-a","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short"]}
+{"query":"ok approve","answers":[],"group":"gold-missing-propose-b","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short"]}
+{"query":"approve the card","answers":[],"group":"gold-missing-propose-b","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short"]}
+{"query":"status T560","answers":[],"group":"gold-missing-propose-c","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short","id_form"]}
+{"query":"T560 status","answers":[],"group":"gold-missing-propose-c","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short","id_form"]}
+{"query":"set status to done","answers":[],"group":"gold-missing-propose-d","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short"]}
+{"query":"mark it done","answers":[],"group":"gold-missing-propose-d","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short","slang"]}
+{"query":"set T602 field","answers":[],"group":"gold-missing-propose-e","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short","id_form"]}
+{"query":"change T602","answers":[],"group":"gold-missing-propose-e","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short","id_form"]}
+{"query":"add a card","answers":[],"group":"gold-missing-propose-f","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short"]}
+{"query":"new card pls","answers":[],"group":"gold-missing-propose-f","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short"]}
+{"query":"set the priority of T602","answers":[],"group":"gold-missing-propose-g","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short","id_form"]}
+{"query":"bump T602 up","answers":[],"group":"gold-missing-propose-g","kind":"missing_arg","target_tool":"propose_queue_command","tags":["short","id_form","slang"]}
+{"query":"make T602 more important","answers":[],"group":"gold-missing-propose-g","kind":"missing_arg","target_tool":"propose_queue_command","tags":["long","id_form"]}
+{"query":"show me","answers":[],"group":"gold-missing-null-a","kind":"missing_arg","target_tool":null,"tags":["short"]}
+{"query":"hmm show me","answers":[],"group":"gold-missing-null-a","kind":"missing_arg","target_tool":null,"tags":["short","typo"]}
+{"query":"get rid of T933","answers":[],"group":"gold-near-delete-a","kind":"nearmiss","tags":["short","id_form"]}
+{"query":"kill card T933 pls","answers":[],"group":"gold-near-delete-a","kind":"nearmiss","tags":["short","id_form"]}
+{"query":"erase T933 from the queue","answers":[],"group":"gold-near-delete-a","kind":"nearmiss","tags":["long","id_form"]}
+{"query":"scrap T880","answers":[],"group":"gold-near-drop-b","kind":"nearmiss","tags":["short","id_form"]}
+{"query":"throw out card T880","answers":[],"group":"gold-near-drop-b","kind":"nearmiss","tags":["short","id_form"]}
+{"query":"toss T880 out of the list","answers":[],"group":"gold-near-drop-b","kind":"nearmiss","tags":["long","id_form"]}
+{"query":"how much did i make in october","answers":[],"group":"gold-near-revenue-c","kind":"nearmiss","tags":["short"]}
+{"query":"monthly income total?","answers":[],"group":"gold-near-revenue-c","kind":"nearmiss","tags":["short"]}
+{"query":"how much came in this month","answers":[],"group":"gold-near-revenue-c","kind":"nearmiss","tags":["short","slang"]}
+{"query":"book T300 for tuesday","answers":[],"group":"gold-near-schedule-d","kind":"nearmiss","tags":["short","id_form"]}
+{"query":"set a reminder for friday","answers":[],"group":"gold-near-schedule-d","kind":"nearmiss","tags":["short"]}
+{"query":"remind me to call the printer","answers":[],"group":"gold-near-schedule-d","kind":"nearmiss","tags":["short"]}
+{"query":"launch the art studio","answers":[],"group":"gold-near-artroom-e","kind":"nearmiss","tags":["short"]}
+{"query":"get me to the drawing space","answers":[],"group":"gold-near-artroom-e","kind":"nearmiss","tags":["short"]}
+{"query":"open the painting room","answers":[],"group":"gold-near-artroom-e","kind":"nearmiss","tags":["short"]}
+{"query":"wipe the sample cards","answers":[],"group":"gold-near-purge-f","kind":"nearmiss","tags":["short"]}
+{"query":"purge fake data","answers":[],"group":"gold-near-purge-f","kind":"nearmiss","tags":["short"]}
+{"query":"reset the dummy queue","answers":[],"group":"gold-near-purge-f","kind":"nearmiss","tags":["short"]}
+{"query":"commit everything and push","answers":[],"group":"gold-near-push-g","kind":"nearmiss","tags":["short"]}
+{"query":"git push the house repo","answers":[],"group":"gold-near-push-g","kind":"nearmiss","tags":["short"]}
+{"query":"push it all up to github","answers":[],"group":"gold-near-push-g","kind":"nearmiss","tags":["short","slang"]}
+{"query":"archive all done cards","answers":[],"group":"gold-near-archive-h","kind":"nearmiss","tags":["short"]}
+{"query":"move finished cards to the archive","answers":[],"group":"gold-near-archive-h","kind":"nearmiss","tags":["long"]}
+{"query":"archive last month's cards","answers":[],"group":"gold-near-archive-h","kind":"nearmiss","tags":["short"]}
+{"query":"reorder the queue by deadline","answers":[],"group":"gold-near-reorder-i","kind":"nearmiss","tags":["short"]}
+{"query":"shuffle the priorities","answers":[],"group":"gold-near-reorder-i","kind":"nearmiss","tags":["short"]}
+{"query":"sort the queue by date","answers":[],"group":"gold-near-reorder-i","kind":"nearmiss","tags":["short"]}
+{"query":"undo the last approval","answers":[],"group":"gold-near-undo-j","kind":"nearmiss","tags":["short"]}
+{"query":"take back that approval","answers":[],"group":"gold-near-undo-j","kind":"nearmiss","tags":["short","slang"]}
+{"query":"revert my last status change","answers":[],"group":"gold-near-undo-j","kind":"nearmiss","tags":["short"]}
+{"query":"run the librosa tests","answers":[],"group":"gold-near-tests-k","kind":"nearmiss","tags":["short"]}
+{"query":"run the test suite","answers":[],"group":"gold-near-tests-k","kind":"nearmiss","tags":["short"]}
+{"query":"run the build for vakund","answers":[],"group":"gold-near-tests-k","kind":"nearmiss","tags":["short"]}
+{"query":"deploy vakund to the web","answers":[],"group":"gold-near-deploy-l","kind":"nearmiss","tags":["short"]}
+{"query":"push vidanta live","answers":[],"group":"gold-near-deploy-l","kind":"nearmiss","tags":["short","slang"]}
+{"query":"publish the site","answers":[],"group":"gold-near-deploy-l","kind":"nearmiss","tags":["short"]}
+{"query":"email the weekly update to dana","answers":[],"group":"gold-near-email-m","kind":"nearmiss","tags":["short"]}
+{"query":"send the investor note","answers":[],"group":"gold-near-email-m","kind":"nearmiss","tags":["short"]}
+{"query":"draft an email to my client","answers":[],"group":"gold-near-email-m","kind":"nearmiss","tags":["short"]}
+{"query":"how many tokens did i use today","answers":[],"group":"gold-near-budget-n","kind":"nearmiss","tags":["short"]}
+{"query":"whats my claude budget left","answers":[],"group":"gold-near-budget-n","kind":"nearmiss","tags":["short","slang"]}
+{"query":"how much usage is left this week","answers":[],"group":"gold-near-budget-n","kind":"nearmiss","tags":["long"]}
+{"query":"export cards to csv","answers":[],"group":"gold-near-export-o","kind":"nearmiss","tags":["short"]}
+{"query":"dump the queue to a spreadsheet","answers":[],"group":"gold-near-export-o","kind":"nearmiss","tags":["short"]}
+{"query":"save the queue as excel","answers":[],"group":"gold-near-export-o","kind":"nearmiss","tags":["short"]}
+{"query":"hello?","answers":[],"group":"gold-offtopic-greet-a","kind":"offtopic","tags":["short"]}
+{"query":"good morning!","answers":[],"group":"gold-offtopic-greet-a","kind":"offtopic","tags":["polite"]}
+{"query":"hey hows it going","answers":[],"group":"gold-offtopic-greet-a","kind":"offtopic","tags":["short","slang"]}
+{"query":"yo","answers":[],"group":"gold-offtopic-greet-a","kind":"offtopic","tags":["short","slang"]}
+{"query":"is it going to rain tomorrow","answers":[],"group":"gold-offtopic-weather-b","kind":"offtopic","tags":["short"]}
+{"query":"weather in pune","answers":[],"group":"gold-offtopic-weather-b","kind":"offtopic","tags":["short"]}
+{"query":"whats the forecast for the weekend","answers":[],"group":"gold-offtopic-weather-b","kind":"offtopic","tags":["short"]}
+{"query":"do i need a jacket today","answers":[],"group":"gold-offtopic-weather-b","kind":"offtopic","tags":["short"]}
+{"query":"compose a haiku about rain","answers":[],"group":"gold-offtopic-poem-c","kind":"offtopic","tags":["short"]}
+{"query":"write a limerick about my cat","answers":[],"group":"gold-offtopic-poem-c","kind":"offtopic","tags":["short"]}
+{"query":"make up a bedtime story","answers":[],"group":"gold-offtopic-poem-c","kind":"offtopic","tags":["short"]}
+{"query":"write a short love letter","answers":[],"group":"gold-offtopic-poem-c","kind":"offtopic","tags":["short"]}
+{"query":"who won the cricket match yesterday","answers":[],"group":"gold-offtopic-trivia-d","kind":"offtopic","tags":["short"]}
+{"query":"capital of australia?","answers":[],"group":"gold-offtopic-trivia-d","kind":"offtopic","tags":["short"]}
+{"query":"how tall is everest","answers":[],"group":"gold-offtopic-trivia-d","kind":"offtopic","tags":["short"]}
+{"query":"translate hello to french","answers":[],"group":"gold-offtopic-trivia-d","kind":"offtopic","tags":["short"]}
+{"query":"give me a pasta recipe","answers":[],"group":"gold-offtopic-cook-e","kind":"offtopic","tags":["short"]}
+{"query":"how long to boil eggs","answers":[],"group":"gold-offtopic-cook-e","kind":"offtopic","tags":["short"]}
+{"query":"what can i cook with rice and beans","answers":[],"group":"gold-offtopic-cook-e","kind":"offtopic","tags":["short"]}
+{"query":"im so tired lol","answers":[],"group":"gold-offtopic-chat-f","kind":"offtopic","tags":["short","slang"]}
+{"query":"i had a rough day honestly","answers":[],"group":"gold-offtopic-chat-f","kind":"offtopic","tags":["long"]}
+{"query":"im bored tbh","answers":[],"group":"gold-offtopic-chat-f","kind":"offtopic","tags":["short","slang"]}
+{"query":"how do i reverse a list in python","answers":[],"group":"gold-offtopic-code-g","kind":"offtopic","tags":["short"]}
+{"query":"explain closures in js","answers":[],"group":"gold-offtopic-code-g","kind":"offtopic","tags":["short"]}
+{"query":"whats a mutex","answers":[],"group":"gold-offtopic-code-g","kind":"offtopic","tags":["short"]}

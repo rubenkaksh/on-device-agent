@@ -1,0 +1,279 @@
+{"query": "highlight the stream category please", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "uh can you light up the stream category", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-01", "kind": "positive", "tags": ["voice"]}
+{"query": "hilight everything in stream category", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-01", "kind": "positive", "tags": ["typo"]}
+{"query": "okay so just show the stream category on the chart, the whole thing", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-01", "kind": "positive", "tags": ["long", "voice"]}
+{"query": "show streaming and youtube together on the chart", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-02", "kind": "positive", "tags": ["label_wording"]}
+{"query": "highlight both my streaming and youtube wedges", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-02", "kind": "positive", "tags": []}
+{"query": "light up streaming plus youtube", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-02", "kind": "positive", "tags": ["short"]}
+{"query": "ok highlight my streaming and YouTube income as one group", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-02", "kind": "positive", "tags": ["voice"]}
+{"query": "highlight my streams group", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-03", "kind": "positive", "tags": []}
+{"query": "make the streams group pop on the chart", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-03", "kind": "positive", "tags": ["slang"]}
+{"query": "pls highlight streams", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-03", "kind": "positive", "tags": ["short"]}
+{"query": "streams only, highlight them", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-03", "kind": "positive", "tags": ["short"]}
+{"query": "stream category", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-04", "kind": "positive", "tags": ["short"]}
+{"query": "highlight stream", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-04", "kind": "positive", "tags": ["short"]}
+{"query": "only the stream category, highlight it", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-04", "kind": "positive", "tags": []}
+{"query": "just highlight the streaming and youtube bucket, the stream category", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2-hc-stream-04", "kind": "positive", "tags": ["long", "label_wording"]}
+{"query": "highlight the network category", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "um can you highlight the network stuff", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-01", "kind": "positive", "tags": ["voice"]}
+{"query": "hilite the netwrok category", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-01", "kind": "positive", "tags": ["typo"]}
+{"query": "okay just show my network income on the rose chart", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-01", "kind": "positive", "tags": ["voice"]}
+{"query": "highlight Live Performances, Collaborations, Licensing / Sync and Fan Support together", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-02", "kind": "positive", "tags": ["label_wording", "long"]}
+{"query": "show the gigs, collabs, sync and tips income at once", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-02", "kind": "positive", "tags": ["slang"]}
+{"query": "light up live, collabs, licensing and fan support", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-02", "kind": "positive", "tags": []}
+{"query": "highlight just my live and fan support money plus collabs and sync", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-02", "kind": "positive", "tags": ["long"]}
+{"query": "so like, can you just show the network part of my income", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-03", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "highlight the network side of things pls", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-03", "kind": "positive", "tags": ["slang"]}
+{"query": "uh show me the network section", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-03", "kind": "positive", "tags": ["voice"]}
+{"query": "network category, highlight it", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-03", "kind": "positive", "tags": ["short"]}
+{"query": "network", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-04", "kind": "positive", "tags": ["short"]}
+{"query": "highlight network", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-04", "kind": "positive", "tags": ["short"]}
+{"query": "network income only", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-04", "kind": "positive", "tags": ["short"]}
+{"query": "just the network stuff lit up, thanks", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2-hc-network-04", "kind": "positive", "tags": ["short", "voice"]}
+{"query": "highlight the products category", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "light up products", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-01", "kind": "positive", "tags": ["short"]}
+{"query": "hilight the prodcuts category", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-01", "kind": "positive", "tags": ["typo"]}
+{"query": "can you highlight the products bucket on the chart", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-01", "kind": "positive", "tags": []}
+{"query": "highlight Bandcamp / Direct Sales and Merchandise together", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-02", "kind": "positive", "tags": ["label_wording"]}
+{"query": "show my bandcamp and merch money lit up", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-02", "kind": "positive", "tags": []}
+{"query": "highlight direct sales and merch", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-02", "kind": "positive", "tags": ["short"]}
+{"query": "light up the bandcamp and merch wedges", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-02", "kind": "positive", "tags": []}
+{"query": "uh I want to see just my product sales on the chart, like the merch and downloads", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-03", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "okay so highlight my products, the bandcamp sales and the t-shirt and vinyl stuff", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-03", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "highlight my product sales", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-03", "kind": "positive", "tags": []}
+{"query": "show product sales, highlight them", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-03", "kind": "positive", "tags": ["short"]}
+{"query": "products only", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-04", "kind": "positive", "tags": ["short"]}
+{"query": "highlight products", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-04", "kind": "positive", "tags": ["short"]}
+{"query": "merch and bandcamp highlight", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-04", "kind": "positive", "tags": ["short", "label_wording"]}
+{"query": "product sales", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2-hc-products-04", "kind": "positive", "tags": ["short"]}
+{"query": "highlight the others category", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "light up others", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-01", "kind": "positive", "tags": ["short"]}
+{"query": "hilight others category pls", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-01", "kind": "positive", "tags": ["typo"]}
+{"query": "can you highlight the others section of the chart", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-01", "kind": "positive", "tags": []}
+{"query": "highlight Commissioned Music and Brand Partnerships together", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-02", "kind": "positive", "tags": ["label_wording"]}
+{"query": "show my commission work and brand partnerships lit up", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-02", "kind": "positive", "tags": []}
+{"query": "light up commissions and brands", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-02", "kind": "positive", "tags": ["short"]}
+{"query": "highlight the custom song and brand deal money", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-02", "kind": "positive", "tags": []}
+{"query": "um, just the commissions and brand deal stuff, could you highlight that group", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-03", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "highlight the others group, which I think is commissions plus brand partnerships", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-03", "kind": "positive", "tags": ["long"]}
+{"query": "okay so highlight the others, the commissioned music and the sponsorship money", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-03", "kind": "positive", "tags": ["voice"]}
+{"query": "highlight my others category, it's the custom work and brand stuff", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-03", "kind": "positive", "tags": ["long"]}
+{"query": "others", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-04", "kind": "positive", "tags": ["short"]}
+{"query": "highlight others", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-04", "kind": "positive", "tags": ["short"]}
+{"query": "others only", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-04", "kind": "positive", "tags": ["short"]}
+{"query": "brand partnerships and commissions highlighted", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2-hc-others-04", "kind": "positive", "tags": ["short", "label_wording"]}
+{"query": "refresh my numbers", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-01", "kind": "positive", "tags": []}
+{"query": "refresh the dashboard", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-01", "kind": "positive", "tags": []}
+{"query": "hit refresh on my earnings", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-01", "kind": "positive", "tags": ["slang"]}
+{"query": "reload my revenue numbers pls", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-01", "kind": "positive", "tags": ["short"]}
+{"query": "sync my earnings", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-02", "kind": "positive", "tags": []}
+{"query": "can u sync my revenue", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-02", "kind": "positive", "tags": ["slang"]}
+{"query": "sync the dashboard with the latest money", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-02", "kind": "positive", "tags": []}
+{"query": "uh sync up my numbers", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-02", "kind": "positive", "tags": ["voice"]}
+{"query": "update my earnings", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-03", "kind": "positive", "tags": []}
+{"query": "update the numbers on the dashboard", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-03", "kind": "positive", "tags": []}
+{"query": "pull the latest revenue", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-03", "kind": "positive", "tags": ["short"]}
+{"query": "get the newest numbers in here", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-03", "kind": "positive", "tags": ["voice"]}
+{"query": "reload the dashboard", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-04", "kind": "positive", "tags": []}
+{"query": "reload my earnings real quick", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-04", "kind": "positive", "tags": ["short"]}
+{"query": "reload revnue", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-04", "kind": "positive", "tags": ["typo"]}
+{"query": "reload everything on the dashboard", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-04", "kind": "positive", "tags": []}
+{"query": "my last payouts came through, can you reload the dashboard so the new money shows up", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-05", "kind": "positive", "tags": ["long"]}
+{"query": "I think the numbers are stale, refresh them please", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-05", "kind": "positive", "tags": ["long"]}
+{"query": "the numbers look old to me, can you update the dashboard", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-05", "kind": "positive", "tags": ["long"]}
+{"query": "just reload the revenue numbers, Spotify probably paid out", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-05", "kind": "positive", "tags": ["long"]}
+{"query": "hey um refresh the dashboard for me", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-06", "kind": "positive", "tags": ["voice"]}
+{"query": "okay refresh my stuff", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-06", "kind": "positive", "tags": ["voice", "short"]}
+{"query": "yeah go ahead and refresh", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-06", "kind": "positive", "tags": ["voice"]}
+{"query": "refresh it, thanks", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-06", "kind": "positive", "tags": ["short"]}
+{"query": "refresh the earnings", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-07", "kind": "positive", "tags": []}
+{"query": "refresh earnings", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-07", "kind": "positive", "tags": ["short"]}
+{"query": "update earnings now", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-07", "kind": "positive", "tags": ["short"]}
+{"query": "sync the earnings", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-07", "kind": "positive", "tags": []}
+{"query": "can you update my revenue data", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-08", "kind": "positive", "tags": []}
+{"query": "refresh the revenue data", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-08", "kind": "positive", "tags": []}
+{"query": "pull fresh revenue numbers", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-08", "kind": "positive", "tags": []}
+{"query": "refresh revenue", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-08", "kind": "positive", "tags": ["short"]}
+{"query": "reload", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-09", "kind": "positive", "tags": ["short"]}
+{"query": "refresh", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-09", "kind": "positive", "tags": ["short"]}
+{"query": "sync now", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-09", "kind": "positive", "tags": ["short"]}
+{"query": "refresh pls", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-10", "kind": "positive", "tags": ["short", "typo"]}
+{"query": "update the dash", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-10", "kind": "positive", "tags": ["short"]}
+{"query": "reload the chart numbers", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-10", "kind": "positive", "tags": []}
+{"query": "did the new payouts land? refresh the dashboard", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-11", "kind": "positive", "tags": ["long"]}
+{"query": "refresh so I see the newest payments", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-11", "kind": "positive", "tags": []}
+{"query": "grab the latest payments and refresh", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-11", "kind": "positive", "tags": []}
+{"query": "is the dashboard up to date? refresh it", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-12", "kind": "positive", "tags": ["long"]}
+{"query": "make sure the numbers are current, refresh", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-12", "kind": "positive", "tags": []}
+{"query": "the numbers might be behind, refresh them", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-12", "kind": "positive", "tags": []}
+{"query": "refresh so it's current", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-12", "kind": "positive", "tags": ["short"]}
+{"query": "reload my income figures", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-13", "kind": "positive", "tags": []}
+{"query": "reload the income numbers", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-13", "kind": "positive", "tags": []}
+{"query": "refresh the income figures", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-13", "kind": "positive", "tags": []}
+{"query": "update the income figures please", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-13", "kind": "positive", "tags": []}
+{"query": "refresh the rose chart", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-14", "kind": "positive", "tags": []}
+{"query": "reload the rose chart", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-14", "kind": "positive", "tags": []}
+{"query": "update the chart", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-14", "kind": "positive", "tags": ["short"]}
+{"query": "sync the chart", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-15", "kind": "positive", "tags": ["short"]}
+{"query": "re-sync my earnings", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-15", "kind": "positive", "tags": []}
+{"query": "resync the revenue", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2-rf-15", "kind": "positive", "tags": []}
+{"query": "take me home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-01", "kind": "positive", "tags": []}
+{"query": "go home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-01", "kind": "positive", "tags": ["short"]}
+{"query": "home please", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-01", "kind": "positive", "tags": ["short"]}
+{"query": "back to the home screen", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-01", "kind": "positive", "tags": []}
+{"query": "go back to the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-02", "kind": "positive", "tags": []}
+{"query": "show me the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-02", "kind": "positive", "tags": []}
+{"query": "take me back to the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-02", "kind": "positive", "tags": []}
+{"query": "overview pls", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-02", "kind": "positive", "tags": ["short"]}
+{"query": "show me all my income", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-03", "kind": "positive", "tags": []}
+{"query": "show all my income on the chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-03", "kind": "positive", "tags": []}
+{"query": "i wanna see all my income", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-03", "kind": "positive", "tags": ["slang"]}
+{"query": "see all my revenue streams", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-03", "kind": "positive", "tags": []}
+{"query": "go back to the dashboard", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-04", "kind": "positive", "tags": []}
+{"query": "open the dashboard", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-04", "kind": "positive", "tags": []}
+{"query": "dashboard please", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-04", "kind": "positive", "tags": ["short"]}
+{"query": "take me to the main dashboard", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-04", "kind": "positive", "tags": []}
+{"query": "okay I've been poking around in one of the streams and I want to get back to the main screen with everything on it", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-05", "kind": "positive", "tags": ["long"]}
+{"query": "can you bring me back to the full rose chart with all my streams", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-05", "kind": "positive", "tags": ["long"]}
+{"query": "I'm done looking at this one, take me back to the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-05", "kind": "positive", "tags": ["long"]}
+{"query": "after this go back to the home dashboard", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-05", "kind": "positive", "tags": ["long"]}
+{"query": "uh yeah take me home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-06", "kind": "positive", "tags": ["voice"]}
+{"query": "hey um can you go back to the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-06", "kind": "positive", "tags": ["voice"]}
+{"query": "so yeah back to the main screen", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-06", "kind": "positive", "tags": ["voice"]}
+{"query": "okay show me everything, the full chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-06", "kind": "positive", "tags": ["voice"]}
+{"query": "home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-07", "kind": "positive", "tags": ["short"]}
+{"query": "overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-07", "kind": "positive", "tags": ["short"]}
+{"query": "back home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-07", "kind": "positive", "tags": ["short"]}
+{"query": "go home now", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-07", "kind": "positive", "tags": ["short"]}
+{"query": "tak me home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-08", "kind": "positive", "tags": ["typo"]}
+{"query": "go bak to the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-08", "kind": "positive", "tags": ["typo"]}
+{"query": "shwo me all my income", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-08", "kind": "positive", "tags": ["typo"]}
+{"query": "dashbord pls", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-08", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "back to home screen", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-09", "kind": "positive", "tags": ["short"]}
+{"query": "return to the overview page", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-09", "kind": "positive", "tags": []}
+{"query": "main screen please", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-09", "kind": "positive", "tags": ["short"]}
+{"query": "see everything I earn on one chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-10", "kind": "positive", "tags": []}
+{"query": "show the full rose chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-10", "kind": "positive", "tags": []}
+{"query": "show me the whole chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-10", "kind": "positive", "tags": []}
+{"query": "get me back to the start", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-11", "kind": "positive", "tags": []}
+{"query": "go back to where I started", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-11", "kind": "positive", "tags": []}
+{"query": "return to the start screen", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-11", "kind": "positive", "tags": []}
+{"query": "show all streams on the chart please", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-12", "kind": "positive", "tags": []}
+{"query": "show me every stream at once", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-12", "kind": "positive", "tags": []}
+{"query": "all my streams, full view", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-12", "kind": "positive", "tags": ["short"]}
+{"query": "everything, all streams, back on the chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-12", "kind": "positive", "tags": ["voice"]}
+{"query": "go to the main page", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-13", "kind": "positive", "tags": []}
+{"query": "navigate home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-13", "kind": "positive", "tags": []}
+{"query": "send me home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-13", "kind": "positive", "tags": ["slang"]}
+{"query": "main page", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-13", "kind": "positive", "tags": ["short"]}
+{"query": "leave this stream and go back to the chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-14", "kind": "positive", "tags": []}
+{"query": "close this and return to the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-14", "kind": "positive", "tags": []}
+{"query": "done with this stream, back to the chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-14", "kind": "positive", "tags": ["short"]}
+{"query": "show me the whole picture of my income", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-15", "kind": "positive", "tags": []}
+{"query": "the big picture view please", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-15", "kind": "positive", "tags": []}
+{"query": "give me the overview of all my earnings", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2-od-15", "kind": "positive", "tags": []}
+{"query": "delete my YouTube stream", "answers": [], "group": "h2-nm-01", "kind": "nearmiss", "tags": []}
+{"query": "remove the Bandcamp wedge from the chart", "answers": [], "group": "h2-nm-01", "kind": "nearmiss", "tags": []}
+{"query": "get rid of my merch stream", "answers": [], "group": "h2-nm-01", "kind": "nearmiss", "tags": ["slang"]}
+{"query": "can you delete the brands income source", "answers": [], "group": "h2-nm-01", "kind": "nearmiss", "tags": []}
+{"query": "add a new income source", "answers": [], "group": "h2-nm-02", "kind": "nearmiss", "tags": []}
+{"query": "add a new revenue stream for my podcast", "answers": [], "group": "h2-nm-02", "kind": "nearmiss", "tags": []}
+{"query": "create a new stream called podcasts", "answers": [], "group": "h2-nm-02", "kind": "nearmiss", "tags": []}
+{"query": "uh add a new wedge for my podcast money", "answers": [], "group": "h2-nm-02", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "rename the Live Performances stream to Gigs", "answers": [], "group": "h2-nm-03", "kind": "nearmiss", "tags": []}
+{"query": "change the name of YouTube Revenue", "answers": [], "group": "h2-nm-03", "kind": "nearmiss", "tags": []}
+{"query": "rename merch to Merch Store", "answers": [], "group": "h2-nm-03", "kind": "nearmiss", "tags": ["short"]}
+{"query": "call the streaming stream something else", "answers": [], "group": "h2-nm-03", "kind": "nearmiss", "tags": []}
+{"query": "export a PDF of my earnings", "answers": [], "group": "h2-nm-04", "kind": "nearmiss", "tags": []}
+{"query": "download my revenue as a CSV", "answers": [], "group": "h2-nm-04", "kind": "nearmiss", "tags": []}
+{"query": "can I get a spreadsheet of my income", "answers": [], "group": "h2-nm-04", "kind": "nearmiss", "tags": []}
+{"query": "export the chart as an image", "answers": [], "group": "h2-nm-04", "kind": "nearmiss", "tags": []}
+{"query": "change my currency to euros", "answers": [], "group": "h2-nm-05", "kind": "nearmiss", "tags": []}
+{"query": "switch the money display to GBP", "answers": [], "group": "h2-nm-05", "kind": "nearmiss", "tags": []}
+{"query": "can I show amounts in rupees", "answers": [], "group": "h2-nm-05", "kind": "nearmiss", "tags": []}
+{"query": "change currency to CAD", "answers": [], "group": "h2-nm-05", "kind": "nearmiss", "tags": ["short"]}
+{"query": "edit the streaming amount, it should be 9000", "answers": [], "group": "h2-nm-06", "kind": "nearmiss", "tags": []}
+{"query": "fix the YouTube number, it's wrong", "answers": [], "group": "h2-nm-06", "kind": "nearmiss", "tags": []}
+{"query": "change the merch total to 500 dollars", "answers": [], "group": "h2-nm-06", "kind": "nearmiss", "tags": []}
+{"query": "correct the brand partnerships amount", "answers": [], "group": "h2-nm-06", "kind": "nearmiss", "tags": []}
+{"query": "what is a rose chart", "answers": [], "group": "h2-nm-07", "kind": "nearmiss", "tags": []}
+{"query": "explain how the wedges are sized", "answers": [], "group": "h2-nm-07", "kind": "nearmiss", "tags": []}
+{"query": "how is the chart calculated", "answers": [], "group": "h2-nm-07", "kind": "nearmiss", "tags": []}
+{"query": "what does the chart show exactly", "answers": [], "group": "h2-nm-07", "kind": "nearmiss", "tags": []}
+{"query": "set a monthly goal of 2000", "answers": [], "group": "h2-nm-08", "kind": "nearmiss", "tags": []}
+{"query": "set a yearly income target", "answers": [], "group": "h2-nm-08", "kind": "nearmiss", "tags": []}
+{"query": "remind me when I hit 10k", "answers": [], "group": "h2-nm-08", "kind": "nearmiss", "tags": []}
+{"query": "let me set a goal for merch sales", "answers": [], "group": "h2-nm-08", "kind": "nearmiss", "tags": []}
+{"query": "turn on notifications for new payouts", "answers": [], "group": "h2-nm-09", "kind": "nearmiss", "tags": []}
+{"query": "notify me when Spotify pays out", "answers": [], "group": "h2-nm-09", "kind": "nearmiss", "tags": []}
+{"query": "turn off alerts", "answers": [], "group": "h2-nm-09", "kind": "nearmiss", "tags": ["short"]}
+{"query": "send me an email when earnings change", "answers": [], "group": "h2-nm-09", "kind": "nearmiss", "tags": []}
+{"query": "log me out", "answers": [], "group": "h2-nm-10", "kind": "nearmiss", "tags": ["short"]}
+{"query": "sign out of my account", "answers": [], "group": "h2-nm-10", "kind": "nearmiss", "tags": []}
+{"query": "log out of the app", "answers": [], "group": "h2-nm-10", "kind": "nearmiss", "tags": []}
+{"query": "connect my Bandcamp account", "answers": [], "group": "h2-nm-11", "kind": "nearmiss", "tags": []}
+{"query": "link my YouTube account to the app", "answers": [], "group": "h2-nm-11", "kind": "nearmiss", "tags": []}
+{"query": "add a new Spotify for Artists integration", "answers": [], "group": "h2-nm-11", "kind": "nearmiss", "tags": []}
+{"query": "when is my next payout date?", "answers": [], "group": "h2-nm-12", "kind": "nearmiss", "tags": []}
+{"query": "change the payout schedule to the 1st", "answers": [], "group": "h2-nm-12", "kind": "nearmiss", "tags": []}
+{"query": "can you tell me when the next payment hits", "answers": [], "group": "h2-nm-12", "kind": "nearmiss", "tags": []}
+{"query": "open one of my streams", "answers": [], "group": "h2-ma-os-01", "kind": "missing_arg", "tags": []}
+{"query": "open a stream", "answers": [], "group": "h2-ma-os-01", "kind": "missing_arg", "tags": ["short"]}
+{"query": "open my stream please", "answers": [], "group": "h2-ma-os-01", "kind": "missing_arg", "tags": ["short"]}
+{"query": "show me the detail of one of my income streams", "answers": [], "group": "h2-ma-os-02", "kind": "missing_arg", "tags": []}
+{"query": "pull up a stream", "answers": [], "group": "h2-ma-os-02", "kind": "missing_arg", "tags": ["short"]}
+{"query": "uh open a revenue stream", "answers": [], "group": "h2-ma-os-02", "kind": "missing_arg", "tags": ["voice"]}
+{"query": "open a wedge on the chart", "answers": [], "group": "h2-ma-os-03", "kind": "missing_arg", "tags": []}
+{"query": "can you open one of my revenue sources", "answers": [], "group": "h2-ma-os-03", "kind": "missing_arg", "tags": []}
+{"query": "show a stream's details", "answers": [], "group": "h2-ma-os-03", "kind": "missing_arg", "tags": []}
+{"query": "open the detail for a stream", "answers": [], "group": "h2-ma-os-03", "kind": "missing_arg", "tags": []}
+{"query": "highlight a category", "answers": [], "group": "h2-ma-hc-01", "kind": "missing_arg", "tags": ["short"]}
+{"query": "highlight one of the categories", "answers": [], "group": "h2-ma-hc-01", "kind": "missing_arg", "tags": []}
+{"query": "light up a category please", "answers": [], "group": "h2-ma-hc-01", "kind": "missing_arg", "tags": []}
+{"query": "highlight the category", "answers": [], "group": "h2-ma-hc-02", "kind": "missing_arg", "tags": ["short"]}
+{"query": "show me a category on the chart", "answers": [], "group": "h2-ma-hc-02", "kind": "missing_arg", "tags": []}
+{"query": "highlight a group of streams", "answers": [], "group": "h2-ma-hc-02", "kind": "missing_arg", "tags": []}
+{"query": "highlight something on the chart", "answers": [], "group": "h2-ma-hc-03", "kind": "missing_arg", "tags": []}
+{"query": "highlight one of the groups", "answers": [], "group": "h2-ma-hc-03", "kind": "missing_arg", "tags": []}
+{"query": "light up a bunch of my income", "answers": [], "group": "h2-ma-hc-03", "kind": "missing_arg", "tags": ["slang"]}
+{"query": "highlight a category of income", "answers": [], "group": "h2-ma-hc-03", "kind": "missing_arg", "tags": []}
+{"query": "write me a chorus about a broken guitar string", "answers": [], "group": "h2-ot-01", "kind": "offtopic", "tags": ["songwriting"]}
+{"query": "help me rhyme heart and apart for a song", "answers": [], "group": "h2-ot-01", "kind": "offtopic", "tags": ["songwriting"]}
+{"query": "give me a bridge idea in a minor key", "answers": [], "group": "h2-ot-01", "kind": "offtopic", "tags": ["songwriting"]}
+{"query": "what's a good hook for a song about summer nights", "answers": [], "group": "h2-ot-01", "kind": "offtopic", "tags": ["songwriting"]}
+{"query": "what's the weather in Austin tomorrow", "answers": [], "group": "h2-ot-02", "kind": "offtopic", "tags": ["weather"]}
+{"query": "will it rain in London this weekend", "answers": [], "group": "h2-ot-02", "kind": "offtopic", "tags": ["weather"]}
+{"query": "how cold is it in Kathmandu right now", "answers": [], "group": "h2-ot-02", "kind": "offtopic", "tags": ["weather"]}
+{"query": "is there a storm coming to Chicago tonight", "answers": [], "group": "h2-ot-02", "kind": "offtopic", "tags": ["weather"]}
+{"query": "how was your day", "answers": [], "group": "h2-ot-03", "kind": "offtopic", "tags": ["chat"]}
+{"query": "tell me a joke", "answers": [], "group": "h2-ot-03", "kind": "offtopic", "tags": ["chat", "short"]}
+{"query": "what's your favorite movie", "answers": [], "group": "h2-ot-03", "kind": "offtopic", "tags": ["chat"]}
+{"query": "good morning! how are you", "answers": [], "group": "h2-ot-03", "kind": "offtopic", "tags": ["chat"]}
+{"query": "write a python function that reverses a string", "answers": [], "group": "h2-ot-04", "kind": "offtopic", "tags": ["coding"]}
+{"query": "why is my react useEffect looping forever", "answers": [], "group": "h2-ot-04", "kind": "offtopic", "tags": ["coding"]}
+{"query": "how do I center a div in css", "answers": [], "group": "h2-ot-04", "kind": "offtopic", "tags": ["coding", "short"]}
+{"query": "explain big O notation for sorting", "answers": [], "group": "h2-ot-04", "kind": "offtopic", "tags": ["coding"]}
+{"query": "set an alarm for 6am", "answers": [], "group": "h2-ot-05", "kind": "offtopic", "tags": ["other_app"]}
+{"query": "send a text to mom saying I'm late", "answers": [], "group": "h2-ot-05", "kind": "offtopic", "tags": ["other_app"]}
+{"query": "play some lofi on spotify", "answers": [], "group": "h2-ot-05", "kind": "offtopic", "tags": ["other_app"]}
+{"query": "add milk to my shopping list in notes", "answers": [], "group": "h2-ot-05", "kind": "offtopic", "tags": ["other_app"]}
+{"query": "best pizza dough recipe", "answers": [], "group": "h2-ot-06", "kind": "offtopic", "tags": ["general"]}
+{"query": "how do I fix a flat bike tire", "answers": [], "group": "h2-ot-06", "kind": "offtopic", "tags": ["general"]}
+{"query": "recommend a book about stoicism", "answers": [], "group": "h2-ot-06", "kind": "offtopic", "tags": ["general"]}
+{"query": "what's the capital of Peru", "answers": [], "group": "h2-ot-06", "kind": "offtopic", "tags": ["general", "short"]}
+{"query": "uh can you help me finish this verse, it's about my grandma's kitchen", "answers": [], "group": "h2-ot-07", "kind": "offtopic", "tags": ["songwriting", "voice"]}
+{"query": "write a hook about driving at night, like a 90s rock thing", "answers": [], "group": "h2-ot-07", "kind": "offtopic", "tags": ["songwriting"]}
+{"query": "give me some chord progressions for a sad ballad", "answers": [], "group": "h2-ot-07", "kind": "offtopic", "tags": ["songwriting"]}
+{"query": "what key should I write a happy pop song in", "answers": [], "group": "h2-ot-07", "kind": "offtopic", "tags": ["songwriting"]}
+{"query": "I'm getting a segfault in my C program when I free a pointer twice, what's going on", "answers": [], "group": "h2-ot-08", "kind": "offtopic", "tags": ["coding", "long"]}
+{"query": "can you write a SQL query that finds duplicate emails in a users table", "answers": [], "group": "h2-ot-08", "kind": "offtopic", "tags": ["coding"]}
+{"query": "what's the difference between a mutex and a semaphore", "answers": [], "group": "h2-ot-08", "kind": "offtopic", "tags": ["coding"]}
+{"query": "is it better to use a for loop or map in JS", "answers": [], "group": "h2-ot-08", "kind": "offtopic", "tags": ["coding"]}
+{"query": "I've been feeling kind of tired lately and I don't know why, any thoughts", "answers": [], "group": "h2-ot-09", "kind": "offtopic", "tags": ["chat", "long"]}
+{"query": "what do you think about the new season of that show everyone's talking about", "answers": [], "group": "h2-ot-09", "kind": "offtopic", "tags": ["chat", "long"]}
+{"query": "do you ever get bored of answering questions", "answers": [], "group": "h2-ot-09", "kind": "offtopic", "tags": ["chat"]}
+{"query": "what should I cook for a dinner party of six", "answers": [], "group": "h2-ot-09", "kind": "offtopic", "tags": ["chat"]}
+{"query": "pls set a timer for 10 min", "answers": [], "group": "h2-ot-10", "kind": "offtopic", "tags": ["other_app", "typo"]}
+{"query": "wat's the weathr like in tokyo", "answers": [], "group": "h2-ot-10", "kind": "offtopic", "tags": ["weather", "typo"]}
+{"query": "ok write an email to my landlord about the leaky sink", "answers": [], "group": "h2-ot-10", "kind": "offtopic", "tags": ["other_app"]}
+{"query": "open my camera app and take a photo", "answers": [], "group": "h2-ot-10", "kind": "offtopic", "tags": ["other_app"]}

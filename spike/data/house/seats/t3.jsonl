@@ -1,0 +1,179 @@
+{"query": "what should i start on now", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-01", "kind": "positive", "tags": ["short"]}
+{"query": "pick my next card for me", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-01", "kind": "positive", "tags": ["short"]}
+{"query": "which card do i work on next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-01", "kind": "positive", "tags": ["long"]}
+{"query": "what do i start with today", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-01", "kind": "positive", "tags": ["voice"]}
+{"query": "next up", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-02", "kind": "positive", "tags": ["short"]}
+{"query": "whats up next in the queue", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-02", "kind": "positive", "tags": ["typo"]}
+{"query": "what comes next in the queue", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-02", "kind": "positive", "tags": []}
+{"query": "next in line pls", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-02", "kind": "positive", "tags": ["slang"]}
+{"query": "what's ready to start", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-03", "kind": "positive", "tags": []}
+{"query": "anything approved i can start", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-03", "kind": "positive", "tags": ["short"]}
+{"query": "ready cards?", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-03", "kind": "positive", "tags": ["short"]}
+{"query": "which approved cards are ready to go", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-03", "kind": "positive", "tags": ["long"]}
+{"query": "what can i start right now", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-03", "kind": "positive", "tags": ["voice"]}
+{"query": "wat should i do next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-04", "kind": "positive", "tags": ["typo"]}
+{"query": "next thing?", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-04", "kind": "positive", "tags": ["short"]}
+{"query": "next task pls", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-04", "kind": "positive", "tags": ["short"]}
+{"query": "what's the next task on the list", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-04", "kind": "positive", "tags": []}
+{"query": "top of the approved list", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-05", "kind": "positive", "tags": ["short"]}
+{"query": "highest priority approved card", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-05", "kind": "positive", "tags": []}
+{"query": "whats first in the approved queue", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-05", "kind": "positive", "tags": ["typo"]}
+{"query": "give me the top approved item", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-05", "kind": "positive", "tags": []}
+{"query": "what do i work on after this", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-06", "kind": "positive", "tags": []}
+{"query": "after this what's next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-06", "kind": "positive", "tags": ["short"]}
+{"query": "what's the next job", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-06", "kind": "positive", "tags": ["short"]}
+{"query": "what do i do after the current card", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-06", "kind": "positive", "tags": ["long"]}
+{"query": "what's my work order from here", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-07", "kind": "positive", "tags": []}
+{"query": "work order for the approved cards", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-07", "kind": "positive", "tags": ["short"]}
+{"query": "in what order should i tackle things", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-07", "kind": "positive", "tags": ["voice"]}
+{"query": "what's the order of things to start", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-07", "kind": "positive", "tags": []}
+{"query": "so what's up next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-08", "kind": "positive", "tags": ["slang"]}
+{"query": "next one?", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-08", "kind": "positive", "tags": ["short"]}
+{"query": "next one up in the queue?", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-08", "kind": "positive", "tags": []}
+{"query": "lol what's next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-08", "kind": "positive", "tags": ["slang"]}
+{"query": "what can i begin next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-09", "kind": "positive", "tags": []}
+{"query": "list what's ready to begin", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-09", "kind": "positive", "tags": []}
+{"query": "what's next to kick off", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-09", "kind": "positive", "tags": ["short"]}
+{"query": "what should i begin next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-09", "kind": "positive", "tags": ["voice"]}
+{"query": "what should i kick off next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-10", "kind": "positive", "tags": []}
+{"query": "tell me what to kick off next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-10", "kind": "positive", "tags": ["long"]}
+{"query": "what's next to tackle", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-10", "kind": "positive", "tags": ["short"]}
+{"query": "kick off what next?", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-10", "kind": "positive", "tags": ["short"]}
+{"query": "what's on deck", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-11", "kind": "positive", "tags": ["short"]}
+{"query": "what's on deck next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-11", "kind": "positive", "tags": []}
+{"query": "whats queued up next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-11", "kind": "positive", "tags": ["typo"]}
+{"query": "on deck next?", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-11", "kind": "positive", "tags": ["short"]}
+{"query": "next items in priority order", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-12", "kind": "positive", "tags": []}
+{"query": "what's the priority next", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-12", "kind": "positive", "tags": ["short"]}
+{"query": "highest priority thing to start", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-12", "kind": "positive", "tags": []}
+{"query": "priority next up", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-12", "kind": "positive", "tags": ["short"]}
+{"query": "what's the most urgent thing to start", "answers": [{"name": "up_next", "arguments": {}}], "group": "t3-up-12", "kind": "positive", "tags": ["long"]}
+{"query": "refresh the house", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-01", "kind": "positive", "tags": ["short"]}
+{"query": "refresh house", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-01", "kind": "positive", "tags": ["short"]}
+{"query": "refresh the overview", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-01", "kind": "positive", "tags": []}
+{"query": "reload the house overview", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-01", "kind": "positive", "tags": []}
+{"query": "refresh everything", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-01", "kind": "positive", "tags": ["short"]}
+{"query": "reload the dashboard", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-02", "kind": "positive", "tags": []}
+{"query": "reload house", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-02", "kind": "positive", "tags": ["short"]}
+{"query": "reload the overview pls", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-02", "kind": "positive", "tags": ["slang"]}
+{"query": "update the house view", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-02", "kind": "positive", "tags": []}
+{"query": "reload the house screen", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-02", "kind": "positive", "tags": []}
+{"query": "sync the house", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-03", "kind": "positive", "tags": ["short"]}
+{"query": "resync the overview", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-03", "kind": "positive", "tags": []}
+{"query": "sync up the house data", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-03", "kind": "positive", "tags": []}
+{"query": "sync the house data now", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-03", "kind": "positive", "tags": ["voice"]}
+{"query": "refresh", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-04", "kind": "positive", "tags": ["short"]}
+{"query": "refresh pls", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-04", "kind": "positive", "tags": ["short"]}
+{"query": "reload", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-04", "kind": "positive", "tags": ["short"]}
+{"query": "refresh the screen", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-04", "kind": "positive", "tags": []}
+{"query": "get the latest house numbers", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-05", "kind": "positive", "tags": []}
+{"query": "pull fresh numbers for the house", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-05", "kind": "positive", "tags": []}
+{"query": "bring the house summary up to date", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-05", "kind": "positive", "tags": ["long"]}
+{"query": "fresh numbers on the home screen", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-05", "kind": "positive", "tags": ["voice"]}
+{"query": "reload the rooms", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-06", "kind": "positive", "tags": ["short"]}
+{"query": "refresh the rooms list", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-06", "kind": "positive", "tags": []}
+{"query": "update the room tiles", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-06", "kind": "positive", "tags": []}
+{"query": "reload the room list", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-06", "kind": "positive", "tags": []}
+{"query": "refresh the summaries", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-07", "kind": "positive", "tags": ["short"]}
+{"query": "update the queue summaries", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-07", "kind": "positive", "tags": []}
+{"query": "reload queue summaries", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-07", "kind": "positive", "tags": []}
+{"query": "refresh the queue totals", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-07", "kind": "positive", "tags": []}
+{"query": "hit refresh on the house", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-08", "kind": "positive", "tags": ["slang"]}
+{"query": "refresh house app pls", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-08", "kind": "positive", "tags": ["short"]}
+{"query": "reload the house app", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-08", "kind": "positive", "tags": []}
+{"query": "house refresh", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-08", "kind": "positive", "tags": ["short"]}
+{"query": "reload everything", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-09", "kind": "positive", "tags": ["short"]}
+{"query": "refresh all the house data", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-09", "kind": "positive", "tags": []}
+{"query": "reload all the overview data", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-09", "kind": "positive", "tags": []}
+{"query": "refresh all of it", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-09", "kind": "positive", "tags": ["slang"]}
+{"query": "refresh the home view", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-10", "kind": "positive", "tags": []}
+{"query": "reload the home screen", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-10", "kind": "positive", "tags": []}
+{"query": "refresh the main overview", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-10", "kind": "positive", "tags": []}
+{"query": "update the home page", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-10", "kind": "positive", "tags": ["short"]}
+{"query": "rfresh house", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-11", "kind": "positive", "tags": ["typo"]}
+{"query": "refersh the house", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-11", "kind": "positive", "tags": ["typo"]}
+{"query": "reload hosue", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-11", "kind": "positive", "tags": ["typo"]}
+{"query": "refresh teh overview", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-11", "kind": "positive", "tags": ["typo"]}
+{"query": "get the house up to date", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-12", "kind": "positive", "tags": []}
+{"query": "make the overview current", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-12", "kind": "positive", "tags": []}
+{"query": "bring everything current", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-12", "kind": "positive", "tags": ["short"]}
+{"query": "refresh the status panel", "answers": [{"name": "refresh_house", "arguments": {}}], "group": "t3-rh-12", "kind": "positive", "tags": []}
+{"query": "how far along is everything", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-01", "kind": "positive", "tags": []}
+{"query": "overall progress on all projects", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-01", "kind": "positive", "tags": []}
+{"query": "how much of the queue is done", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-01", "kind": "positive", "tags": []}
+{"query": "progress across all my projects?", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-01", "kind": "positive", "tags": ["short"]}
+{"query": "how done are all the projects", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-01", "kind": "positive", "tags": []}
+{"query": "where are we overall", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-02", "kind": "positive", "tags": ["short"]}
+{"query": "how are all the projects going", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-02", "kind": "positive", "tags": []}
+{"query": "total progress on the whole house", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-02", "kind": "positive", "tags": []}
+{"query": "summary of progress for everything", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-02", "kind": "positive", "tags": []}
+{"query": "how far are all the projects", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-02", "kind": "positive", "tags": ["voice"]}
+{"query": "project progress", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-03", "kind": "positive", "tags": ["short"]}
+{"query": "progress report", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-03", "kind": "positive", "tags": ["short"]}
+{"query": "progress pls", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-03", "kind": "positive", "tags": ["short"]}
+{"query": "how many cards are done in total", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-03", "kind": "positive", "tags": []}
+{"query": "done vs total for every project", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-03", "kind": "positive", "tags": []}
+{"query": "progres on everything", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-04", "kind": "positive", "tags": ["typo"]}
+{"query": "whats the overall progres", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-04", "kind": "positive", "tags": ["typo"]}
+{"query": "how much is finished overall", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-04", "kind": "positive", "tags": []}
+{"query": "cards done across all projects", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-04", "kind": "positive", "tags": []}
+{"query": "percent done for all projects", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-04", "kind": "positive", "tags": []}
+{"query": "are we getting there on the whole queue", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-05", "kind": "positive", "tags": ["long"]}
+{"query": "how close are we to finishing everything", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-05", "kind": "positive", "tags": []}
+{"query": "how far through all the work", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-05", "kind": "positive", "tags": ["voice"]}
+{"query": "done count for all projects", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-05", "kind": "positive", "tags": ["short"]}
+{"query": "progress numbers across the board", "answers": [{"name": "project_progress", "arguments": {}}], "group": "t3-pp-05", "kind": "positive", "tags": []}
+{"query": "progress on creators house", "answers": [{"name": "project_progress", "arguments": {"project": "creators_house"}}], "group": "t3-pp-06", "kind": "positive", "tags": ["short"]}
+{"query": "how far along is creators house", "answers": [{"name": "project_progress", "arguments": {"project": "creators_house"}}], "group": "t3-pp-06", "kind": "positive", "tags": []}
+{"query": "creators house progress pls", "answers": [{"name": "project_progress", "arguments": {"project": "creators_house"}}], "group": "t3-pp-06", "kind": "positive", "tags": ["short"]}
+{"query": "how done is creators house", "answers": [{"name": "project_progress", "arguments": {"project": "creators_house"}}], "group": "t3-pp-06", "kind": "positive", "tags": []}
+{"query": "how many cards are finished for creators house", "answers": [{"name": "project_progress", "arguments": {"project": "creators_house"}}], "group": "t3-pp-06", "kind": "positive", "tags": ["long"]}
+{"query": "revenue progress", "answers": [{"name": "project_progress", "arguments": {"project": "revenue"}}], "group": "t3-pp-07", "kind": "positive", "tags": ["short"]}
+{"query": "how far along is the revenue project", "answers": [{"name": "project_progress", "arguments": {"project": "revenue"}}], "group": "t3-pp-07", "kind": "positive", "tags": []}
+{"query": "progress on revenue", "answers": [{"name": "project_progress", "arguments": {"project": "revenue"}}], "group": "t3-pp-07", "kind": "positive", "tags": []}
+{"query": "how done is revenue", "answers": [{"name": "project_progress", "arguments": {"project": "revenue"}}], "group": "t3-pp-07", "kind": "positive", "tags": ["short"]}
+{"query": "revenue project progress", "answers": [{"name": "project_progress", "arguments": {"project": "revenue"}}], "group": "t3-pp-07", "kind": "positive", "tags": []}
+{"query": "progress on librosa", "answers": [{"name": "project_progress", "arguments": {"project": "librosa-service"}}], "group": "t3-pp-08", "kind": "positive", "tags": ["short"]}
+{"query": "how far is librosa service", "answers": [{"name": "project_progress", "arguments": {"project": "librosa-service"}}], "group": "t3-pp-08", "kind": "positive", "tags": []}
+{"query": "librosa progress?", "answers": [{"name": "project_progress", "arguments": {"project": "librosa-service"}}], "group": "t3-pp-08", "kind": "positive", "tags": ["short"]}
+{"query": "how done is the librosa service project", "answers": [{"name": "project_progress", "arguments": {"project": "librosa-service"}}], "group": "t3-pp-08", "kind": "positive", "tags": ["long"]}
+{"query": "librosa service progress pls", "answers": [{"name": "project_progress", "arguments": {"project": "librosa-service"}}], "group": "t3-pp-08", "kind": "positive", "tags": []}
+{"query": "progress of vidanta ar", "answers": [{"name": "project_progress", "arguments": {"project": "vidanta-ar"}}], "group": "t3-pp-09", "kind": "positive", "tags": []}
+{"query": "how far along is vidanta AR", "answers": [{"name": "project_progress", "arguments": {"project": "vidanta-ar"}}], "group": "t3-pp-09", "kind": "positive", "tags": []}
+{"query": "vidanta ar progress", "answers": [{"name": "project_progress", "arguments": {"project": "vidanta-ar"}}], "group": "t3-pp-09", "kind": "positive", "tags": ["short"]}
+{"query": "how done is the vidanta-ar project", "answers": [{"name": "project_progress", "arguments": {"project": "vidanta-ar"}}], "group": "t3-pp-09", "kind": "positive", "tags": ["id_form"]}
+{"query": "progress on the vidanta AR app", "answers": [{"name": "project_progress", "arguments": {"project": "vidanta-ar"}}], "group": "t3-pp-09", "kind": "positive", "tags": []}
+{"query": "progress on the on device agent", "answers": [{"name": "project_progress", "arguments": {"project": "on-device-agent"}}], "group": "t3-pp-10", "kind": "positive", "tags": []}
+{"query": "on-device agent progress", "answers": [{"name": "project_progress", "arguments": {"project": "on-device-agent"}}], "group": "t3-pp-10", "kind": "positive", "tags": ["short"]}
+{"query": "how far along is on device agent", "answers": [{"name": "project_progress", "arguments": {"project": "on-device-agent"}}], "group": "t3-pp-10", "kind": "positive", "tags": []}
+{"query": "how done is the on-device agent project", "answers": [{"name": "project_progress", "arguments": {"project": "on-device-agent"}}], "group": "t3-pp-10", "kind": "positive", "tags": ["id_form"]}
+{"query": "where is the on device agent at", "answers": [{"name": "project_progress", "arguments": {"project": "on-device-agent"}}], "group": "t3-pp-10", "kind": "positive", "tags": ["slang"]}
+{"query": "product manager progress", "answers": [{"name": "project_progress", "arguments": {"project": "product_manager"}}], "group": "t3-pp-11", "kind": "positive", "tags": ["short"]}
+{"query": "how far along is the product manager", "answers": [{"name": "project_progress", "arguments": {"project": "product_manager"}}], "group": "t3-pp-11", "kind": "positive", "tags": []}
+{"query": "progress on product manager", "answers": [{"name": "project_progress", "arguments": {"project": "product_manager"}}], "group": "t3-pp-11", "kind": "positive", "tags": []}
+{"query": "how done is product manager project", "answers": [{"name": "project_progress", "arguments": {"project": "product_manager"}}], "group": "t3-pp-11", "kind": "positive", "tags": []}
+{"query": "product manager progress pls", "answers": [{"name": "project_progress", "arguments": {"project": "product_manager"}}], "group": "t3-pp-11", "kind": "positive", "tags": ["short"]}
+{"query": "what should i eat next", "answers": [], "group": "t3-nm-up-01", "kind": "nearmiss", "tags": []}
+{"query": "when is my next dentist appointment", "answers": [], "group": "t3-nm-up-02", "kind": "nearmiss", "tags": []}
+{"query": "whats next on my netflix queue", "answers": [], "group": "t3-nm-up-03", "kind": "nearmiss", "tags": []}
+{"query": "next flight out of denver", "answers": [], "group": "t3-nm-up-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "book a task on my calendar for tomorrow", "answers": [], "group": "t3-nm-up-05", "kind": "nearmiss", "tags": []}
+{"query": "push the next commit to main", "answers": [], "group": "t3-nm-up-06", "kind": "nearmiss", "tags": []}
+{"query": "what's the next season of the show out", "answers": [], "group": "t3-nm-up-07", "kind": "nearmiss", "tags": []}
+{"query": "what should i cook for dinner tonight", "answers": [], "group": "t3-nm-up-08", "kind": "nearmiss", "tags": []}
+{"query": "restart the mac", "answers": [], "group": "t3-nm-rh-01", "kind": "nearmiss", "tags": ["short"]}
+{"query": "reboot the laptop", "answers": [], "group": "t3-nm-rh-02", "kind": "nearmiss", "tags": ["short"]}
+{"query": "refresh my instagram feed", "answers": [], "group": "t3-nm-rh-03", "kind": "nearmiss", "tags": []}
+{"query": "reload the spotify playlist", "answers": [], "group": "t3-nm-rh-04", "kind": "nearmiss", "tags": []}
+{"query": "clear the cache on my phone", "answers": [], "group": "t3-nm-rh-05", "kind": "nearmiss", "tags": []}
+{"query": "update macos to the newest version", "answers": [], "group": "t3-nm-rh-06", "kind": "nearmiss", "tags": []}
+{"query": "refresh the weather widget on my phone", "answers": [], "group": "t3-nm-rh-07", "kind": "nearmiss", "tags": []}
+{"query": "reset my router", "answers": [], "group": "t3-nm-rh-08", "kind": "nearmiss", "tags": ["short"]}
+{"query": "progress of my fitness", "answers": [], "group": "t3-nm-pp-01", "kind": "nearmiss", "tags": []}
+{"query": "what did we ship last week", "answers": [], "group": "t3-nm-pp-02", "kind": "nearmiss", "tags": []}
+{"query": "how many hours did I work", "answers": [], "group": "t3-nm-pp-03", "kind": "nearmiss", "tags": []}
+{"query": "how is my sleep trending", "answers": [], "group": "t3-nm-pp-04", "kind": "nearmiss", "tags": []}
+{"query": "how much did I spend on groceries this week", "answers": [], "group": "t3-nm-pp-05", "kind": "nearmiss", "tags": []}
+{"query": "whats my progress on learning guitar", "answers": [], "group": "t3-nm-pp-06", "kind": "nearmiss", "tags": []}
+{"query": "how many push ups did i do today", "answers": [], "group": "t3-nm-pp-07", "kind": "nearmiss", "tags": []}
+{"query": "how far did i run this week", "answers": [], "group": "t3-nm-pp-08", "kind": "nearmiss", "tags": []}

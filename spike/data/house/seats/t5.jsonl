@@ -1,0 +1,140 @@
+{"query": "hey there", "answers": [], "group": "t5-off-01", "kind": "offtopic", "tags": ["short"]}
+{"query": "morning, hows it going", "answers": [], "group": "t5-off-01", "kind": "offtopic", "tags": ["short"]}
+{"query": "yo r u awake", "answers": [], "group": "t5-off-01", "kind": "offtopic", "tags": ["slang"]}
+{"query": "thanks, that was helpful", "answers": [], "group": "t5-off-02", "kind": "offtopic", "tags": ["short"]}
+{"query": "ty nice one", "answers": [], "group": "t5-off-02", "kind": "offtopic", "tags": ["short", "slang"]}
+{"query": "thanks mate, appreciate it", "answers": [], "group": "t5-off-02", "kind": "offtopic", "tags": []}
+{"query": "lol youre slow today", "answers": [], "group": "t5-off-03", "kind": "offtopic", "tags": ["slang"]}
+{"query": "you seem sleepy today", "answers": [], "group": "t5-off-03", "kind": "offtopic", "tags": []}
+{"query": "bit sluggish today huh", "answers": [], "group": "t5-off-03", "kind": "offtopic", "tags": ["short"]}
+{"query": "ls -la", "answers": [], "group": "t5-off-04", "kind": "offtopic", "tags": ["short"]}
+{"query": "ls -la ~/Desktop", "answers": [], "group": "t5-off-04", "kind": "offtopic", "tags": []}
+{"query": "pwd", "answers": [], "group": "t5-off-04", "kind": "offtopic", "tags": ["short"]}
+{"query": "git log --oneline -5", "answers": [], "group": "t5-off-05", "kind": "offtopic", "tags": ["short"]}
+{"query": "git pull", "answers": [], "group": "t5-off-05", "kind": "offtopic", "tags": ["short"]}
+{"query": "git diff", "answers": [], "group": "t5-off-05", "kind": "offtopic", "tags": ["short"]}
+{"query": "git checkout -b fix-typo", "answers": [], "group": "t5-off-06", "kind": "offtopic", "tags": []}
+{"query": "git stash list", "answers": [], "group": "t5-off-06", "kind": "offtopic", "tags": ["short"]}
+{"query": "git branch -a", "answers": [], "group": "t5-off-06", "kind": "offtopic", "tags": ["short"]}
+{"query": "close the session", "answers": [], "group": "t5-off-07", "kind": "offtopic", "tags": ["short"]}
+{"query": "end this session", "answers": [], "group": "t5-off-07", "kind": "offtopic", "tags": ["short"]}
+{"query": "can you close this chat for me", "answers": [], "group": "t5-off-07", "kind": "offtopic", "tags": []}
+{"query": "whats 15% of 240", "answers": [], "group": "t5-off-08", "kind": "offtopic", "tags": ["short"]}
+{"query": "how many ounces in a cup", "answers": [], "group": "t5-off-08", "kind": "offtopic", "tags": []}
+{"query": "capital of portugal?", "answers": [], "group": "t5-off-08", "kind": "offtopic", "tags": ["short"]}
+{"query": "who wrote pride and prejudice", "answers": [], "group": "t5-off-09", "kind": "offtopic", "tags": []}
+{"query": "when did the berlin wall fall", "answers": [], "group": "t5-off-09", "kind": "offtopic", "tags": []}
+{"query": "good name for a golden retriever", "answers": [], "group": "t5-off-09", "kind": "offtopic", "tags": ["short"]}
+{"query": "write a python function to reverse a string", "answers": [], "group": "t5-off-10", "kind": "offtopic", "tags": []}
+{"query": "how do i sort a dict by value in python", "answers": [], "group": "t5-off-10", "kind": "offtopic", "tags": []}
+{"query": "regex for email addresses pls", "answers": [], "group": "t5-off-10", "kind": "offtopic", "tags": ["short"]}
+{"query": "refactor this js loop to use map", "answers": [], "group": "t5-off-11", "kind": "offtopic", "tags": []}
+{"query": "add a null check in my kotlin view model", "answers": [], "group": "t5-off-11", "kind": "offtopic", "tags": []}
+{"query": "explain closures in go", "answers": [], "group": "t5-off-11", "kind": "offtopic", "tags": ["short"]}
+{"query": "will it rain tomorrow", "answers": [], "group": "t5-off-12", "kind": "offtopic", "tags": ["short"]}
+{"query": "whats the weather in lisbon", "answers": [], "group": "t5-off-12", "kind": "offtopic", "tags": []}
+{"query": "is it cold outside rn", "answers": [], "group": "t5-off-12", "kind": "offtopic", "tags": ["slang"]}
+{"query": "tell me a joke", "answers": [], "group": "t5-off-13", "kind": "offtopic", "tags": ["short"]}
+{"query": "say something funny", "answers": [], "group": "t5-off-13", "kind": "offtopic", "tags": ["short"]}
+{"query": "joke pls", "answers": [], "group": "t5-off-13", "kind": "offtopic", "tags": ["short", "typo"]}
+{"query": "open spotify", "answers": [], "group": "t5-off-14", "kind": "offtopic", "tags": ["short"]}
+{"query": "play some lofi music", "answers": [], "group": "t5-off-14", "kind": "offtopic", "tags": []}
+{"query": "open safari", "answers": [], "group": "t5-off-14", "kind": "offtopic", "tags": ["short"]}
+{"query": "text mum im running late", "answers": [], "group": "t5-off-15", "kind": "offtopic", "tags": []}
+{"query": "send jake a msg saying see you at 6", "answers": [], "group": "t5-off-15", "kind": "offtopic", "tags": ["slang"]}
+{"query": "open calendar", "answers": [], "group": "t5-off-15", "kind": "offtopic", "tags": ["short"]}
+{"query": "how was your day", "answers": [], "group": "t5-off-16", "kind": "offtopic", "tags": []}
+{"query": "do you dream", "answers": [], "group": "t5-off-16", "kind": "offtopic", "tags": ["short"]}
+{"query": "what do u think of the new iphone", "answers": [], "group": "t5-off-16", "kind": "offtopic", "tags": ["slang"]}
+{"query": "translate hello to german", "answers": [], "group": "t5-off-17", "kind": "offtopic", "tags": ["short"]}
+{"query": "how do you say thank you in japanese", "answers": [], "group": "t5-off-17", "kind": "offtopic", "tags": []}
+{"query": "spanish for where is the bathroom", "answers": [], "group": "t5-off-17", "kind": "offtopic", "tags": []}
+{"query": "kill whatever is on port 3000", "answers": [], "group": "t5-off-18", "kind": "offtopic", "tags": ["short"]}
+{"query": "free up some disk space", "answers": [], "group": "t5-off-18", "kind": "offtopic", "tags": []}
+{"query": "restart my wifi", "answers": [], "group": "t5-off-18", "kind": "offtopic", "tags": ["short"]}
+{"query": "git push origin main", "answers": [], "group": "t5-off-19", "kind": "offtopic", "tags": ["short"]}
+{"query": "git add . && git commit -m wip", "answers": [], "group": "t5-off-19", "kind": "offtopic", "tags": []}
+{"query": "git rebase main", "answers": [], "group": "t5-off-19", "kind": "offtopic", "tags": ["short"]}
+{"query": "sup", "answers": [], "group": "t5-off-20", "kind": "offtopic", "tags": ["slang", "short"]}
+{"query": "wassup boss", "answers": [], "group": "t5-off-20", "kind": "offtopic", "tags": ["slang"]}
+{"query": "yo whats good", "answers": [], "group": "t5-off-20", "kind": "offtopic", "tags": ["slang"]}
+{"query": "why is my docker container exiting right away", "answers": [], "group": "t5-off-21", "kind": "offtopic", "tags": []}
+{"query": "npm install keeps failing with EACCES", "answers": [], "group": "t5-off-21", "kind": "offtopic", "tags": []}
+{"query": "my flutter build throws a gradle error", "answers": [], "group": "t5-off-21", "kind": "offtopic", "tags": []}
+{"query": "whats the time in tokyo", "answers": [], "group": "t5-off-22", "kind": "offtopic", "tags": ["short"]}
+{"query": "what time is it in new york", "answers": [], "group": "t5-off-22", "kind": "offtopic", "tags": []}
+{"query": "roast me", "answers": [], "group": "t5-off-23", "kind": "offtopic", "tags": ["short"]}
+{"query": "make me laugh", "answers": [], "group": "t5-off-23", "kind": "offtopic", "tags": ["short"]}
+{"query": "play the next song", "answers": [], "group": "t5-off-24", "kind": "offtopic", "tags": ["short"]}
+{"query": "skip this track", "answers": [], "group": "t5-off-24", "kind": "offtopic", "tags": ["short"]}
+{"query": "turn the volume down a bit", "answers": [], "group": "t5-off-24", "kind": "offtopic", "tags": []}
+{"query": "bye for now", "answers": [], "group": "t5-off-25", "kind": "offtopic", "tags": ["short"]}
+{"query": "goodnight", "answers": [], "group": "t5-off-25", "kind": "offtopic", "tags": ["short"]}
+{"query": "how far is the moon", "answers": [], "group": "t5-off-26", "kind": "offtopic", "tags": []}
+{"query": "how many legs does a spider have", "answers": [], "group": "t5-off-26", "kind": "offtopic", "tags": ["short"]}
+{"query": "what year did the internet start", "answers": [], "group": "t5-off-26", "kind": "offtopic", "tags": []}
+{"query": "whats the difference between let and const in js", "answers": [], "group": "t5-off-27", "kind": "offtopic", "tags": []}
+{"query": "how do i center a div", "answers": [], "group": "t5-off-27", "kind": "offtopic", "tags": ["short"]}
+{"query": "tell me something interesting", "answers": [], "group": "t5-off-28", "kind": "offtopic", "tags": []}
+{"query": "whats ur favourite colour", "answers": [], "group": "t5-off-28", "kind": "offtopic", "tags": ["short", "typo"]}
+{"query": "what did i earn in march", "answers": [], "group": "t5-near-01", "kind": "nearmiss", "tags": ["short"]}
+{"query": "how much money came in last month", "answers": [], "group": "t5-near-01", "kind": "nearmiss", "tags": []}
+{"query": "total income for march?", "answers": [], "group": "t5-near-01", "kind": "nearmiss", "tags": ["short"]}
+{"query": "whats the revenue this month", "answers": [], "group": "t5-near-02", "kind": "nearmiss", "tags": ["short"]}
+{"query": "how much did i make this quarter", "answers": [], "group": "t5-near-02", "kind": "nearmiss", "tags": []}
+{"query": "give me my earnings for q3", "answers": [], "group": "t5-near-02", "kind": "nearmiss", "tags": []}
+{"query": "add 500 dollars of income from the client", "answers": [], "group": "t5-near-03", "kind": "nearmiss", "tags": []}
+{"query": "log a 200 payment from acme", "answers": [], "group": "t5-near-03", "kind": "nearmiss", "tags": ["short"]}
+{"query": "record that i got paid 1200 today", "answers": [], "group": "t5-near-03", "kind": "nearmiss", "tags": []}
+{"query": "change the march invoice amount to 800", "answers": [], "group": "t5-near-04", "kind": "nearmiss", "tags": []}
+{"query": "fix the income entry from tuesday", "answers": [], "group": "t5-near-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "edit my last revenue stream", "answers": [], "group": "t5-near-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "chart my income for the year", "answers": [], "group": "t5-near-05", "kind": "nearmiss", "tags": ["short"]}
+{"query": "make a graph of monthly earnings", "answers": [], "group": "t5-near-05", "kind": "nearmiss", "tags": []}
+{"query": "plot revenue by stream", "answers": [], "group": "t5-near-05", "kind": "nearmiss", "tags": ["short"]}
+{"query": "take me to the art studio", "answers": [], "group": "t5-near-06", "kind": "nearmiss", "tags": []}
+{"query": "can i get into the art room", "answers": [], "group": "t5-near-06", "kind": "nearmiss", "tags": []}
+{"query": "launch the art room please", "answers": [], "group": "t5-near-06", "kind": "nearmiss", "tags": []}
+{"query": "whats my ledgerose net worth", "answers": [], "group": "t5-near-07", "kind": "nearmiss", "tags": ["short"]}
+{"query": "how much is my net worth in ledgerose", "answers": [], "group": "t5-near-07", "kind": "nearmiss", "tags": []}
+{"query": "ledgerose net worth number pls", "answers": [], "group": "t5-near-07", "kind": "nearmiss", "tags": ["short", "slang"]}
+{"query": "delete T471", "answers": [], "group": "t5-near-08", "kind": "nearmiss", "tags": ["short"]}
+{"query": "remove card T482 from the queue", "answers": [], "group": "t5-near-08", "kind": "nearmiss", "tags": []}
+{"query": "trash the card T305", "answers": [], "group": "t5-near-08", "kind": "nearmiss", "tags": ["short"]}
+{"query": "export all cards to a csv", "answers": [], "group": "t5-near-09", "kind": "nearmiss", "tags": []}
+{"query": "save the queue as a spreadsheet", "answers": [], "group": "t5-near-09", "kind": "nearmiss", "tags": []}
+{"query": "dump the revenue data to a file", "answers": [], "group": "t5-near-09", "kind": "nearmiss", "tags": []}
+{"query": "install the house app on my other mac", "answers": [], "group": "t5-near-10", "kind": "nearmiss", "tags": []}
+{"query": "reinstall creators house", "answers": [], "group": "t5-near-10", "kind": "nearmiss", "tags": ["short"]}
+{"query": "set up the app on my laptop", "answers": [], "group": "t5-near-10", "kind": "nearmiss", "tags": []}
+{"query": "deploy the house app", "answers": [], "group": "t5-near-11", "kind": "nearmiss", "tags": ["short"]}
+{"query": "ship a new build of creators house", "answers": [], "group": "t5-near-11", "kind": "nearmiss", "tags": []}
+{"query": "push the app to the store", "answers": [], "group": "t5-near-11", "kind": "nearmiss", "tags": []}
+{"query": "run the backup script", "answers": [], "group": "t5-near-12", "kind": "nearmiss", "tags": ["short"]}
+{"query": "execute the cleanup script in the scripts folder", "answers": [], "group": "t5-near-12", "kind": "nearmiss", "tags": []}
+{"query": "run the import script for revenue", "answers": [], "group": "t5-near-12", "kind": "nearmiss", "tags": []}
+{"query": "schedule a task for friday", "answers": [], "group": "t5-near-13", "kind": "nearmiss", "tags": ["short"]}
+{"query": "set a reminder to review cards tomorrow", "answers": [], "group": "t5-near-13", "kind": "nearmiss", "tags": []}
+{"query": "book time for the queue review", "answers": [], "group": "t5-near-13", "kind": "nearmiss", "tags": []}
+{"query": "clear all test data", "answers": [], "group": "t5-near-14", "kind": "nearmiss", "tags": ["short"]}
+{"query": "wipe the test cards", "answers": [], "group": "t5-near-14", "kind": "nearmiss", "tags": ["short"]}
+{"query": "reset the sandbox data", "answers": [], "group": "t5-near-14", "kind": "nearmiss", "tags": []}
+{"query": "push it and close the session", "answers": [], "group": "t5-near-15", "kind": "nearmiss", "tags": []}
+{"query": "commit this and push", "answers": [], "group": "t5-near-15", "kind": "nearmiss", "tags": ["short"]}
+{"query": "save my work to github and close out", "answers": [], "group": "t5-near-15", "kind": "nearmiss", "tags": []}
+{"query": "make a new income stream for merch", "answers": [], "group": "t5-near-16", "kind": "nearmiss", "tags": []}
+{"query": "start a patreon revenue stream", "answers": [], "group": "t5-near-16", "kind": "nearmiss", "tags": []}
+{"query": "create a stream for brand deals", "answers": [], "group": "t5-near-16", "kind": "nearmiss", "tags": []}
+{"query": "make the house theme dark", "answers": [], "group": "t5-near-17", "kind": "nearmiss", "tags": ["short"]}
+{"query": "change my house password", "answers": [], "group": "t5-near-17", "kind": "nearmiss", "tags": []}
+{"query": "update the house avatar photo", "answers": [], "group": "t5-near-17", "kind": "nearmiss", "tags": []}
+{"query": "how much tax do i owe on my income", "answers": [], "group": "t5-near-18", "kind": "nearmiss", "tags": []}
+{"query": "estimate my quarterly tax payment", "answers": [], "group": "t5-near-18", "kind": "nearmiss", "tags": []}
+{"query": "tax owed this year?", "answers": [], "group": "t5-near-18", "kind": "nearmiss", "tags": ["short"]}
+{"query": "show ledgerose expenses for march", "answers": [], "group": "t5-near-19", "kind": "nearmiss", "tags": []}
+{"query": "how much did ledgerose spend this week", "answers": [], "group": "t5-near-19", "kind": "nearmiss", "tags": []}
+{"query": "ledgerose spending total", "answers": [], "group": "t5-near-19", "kind": "nearmiss", "tags": ["short"]}
+{"query": "graph my net worth over time", "answers": [], "group": "t5-near-20", "kind": "nearmiss", "tags": []}
+{"query": "pie chart of spending by category", "answers": [], "group": "t5-near-20", "kind": "nearmiss", "tags": []}
+{"query": "trend line of my income", "answers": [], "group": "t5-near-20", "kind": "nearmiss", "tags": ["short"]}
+{"query": "what time is it in sydney", "answers": [], "group": "t5-off-22", "kind": "offtopic", "tags": ["short"]}

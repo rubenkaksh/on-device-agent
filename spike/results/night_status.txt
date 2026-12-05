@@ -1,0 +1,19 @@
+2026-12-01 12:45:40 scheduled night_run.sh for 23:00 (pid 38710)
+2026-12-01 12:59:07 rescheduled night_run.sh for 22:00 (pid 59687); old 23:00 job killed
+2026-12-01 20:47:07 22:00 nohup job found dead after session restart; rescheduled for 23:00 via launchd (local.spike.nightrun)
+2026-12-01 22:01:02 qwen train start
+no val loss lines
+2026-12-01 23:25:29 qwen train/pick FAILED
+2026-12-01 23:25:29 qwen stage done
+2026-12-01 23:25:29 needle train start (EPOCHS=4)
+2026-12-01 23:52:38 NIGHT_RUN_DONE_WITH_FAILURES (see FAILED lines)
+Wed Dec  2 02:14:50 IST 2026 QWEN_PREDICT_DONE (best iter 240)
+Wed Dec  2 02:19:07 IST 2026 needle e10 start
+Wed Dec  2 03:27:36 IST 2026 NEEDLE_E10_DONE
+Wed Dec  2 06:12:14 IST 2026 qwen v2 start
+Wed Dec  2 07:45:19 IST 2026 QWEN_V2_DONE
+Wed Dec  2 10:00:04 IST 2026 house v3 start
+Wed Dec  2 10:02:02 IST 2026 house v3 train/pick FAILED
+Wed Dec  2 10:02:18 IST 2026 house v3 start
+Wed Dec  2 13:06:29 IST 2026 house v3 resume (train killed at ~520/583)
+Wed Dec  2 13:17:47 IST 2026 HOUSE_V3_DONE

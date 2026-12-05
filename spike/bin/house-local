@@ -1,0 +1,4 @@
+#!/bin/sh
+# The one command HOUSE AI may run in dogfood mode.
+SPIKE="$(cd "$(dirname "$0")/.." && pwd)"
+exec "$SPIKE/.venv-mlx/bin/python" "$SPIKE/house_local.py" "$@"

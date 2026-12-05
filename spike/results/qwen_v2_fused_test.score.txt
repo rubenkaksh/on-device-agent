@@ -1,0 +1,21 @@
+== actions: qwen_v2_fused_test ==
+  metric                         k/n   prop  95% CI
+  exact_call_acc            143/160  0.894  [0.836, 0.933]
+  tool_name_acc             147/160  0.919  [0.866, 0.952]
+  arg_exact_given_name      143/147  0.973  [0.932, 0.989]
+  offtopic_rejection         52/60   0.867  [0.758, 0.931]
+  false_rejection             2/160  0.013  [0.003, 0.044]
+  parse_failure               0/220  0.000  [0.000, 0.017]
+  by_kind (rejection):
+  missing_arg                 9/10   0.900  [0.596, 0.982]
+  nearmiss                   14/20   0.700  [0.481, 0.855]
+  offtopic                   29/30   0.967  [0.833, 0.994]
+  by_tag (exact_call_acc):
+  indirect                   26/36   0.722  [0.560, 0.842]
+  label_wording              17/19   0.895  [0.686, 0.971]
+  short                      35/36   0.972  [0.858, 0.995]
+  slang                      33/37   0.892  [0.753, 0.957]
+  trap                        6/9    0.667  [0.354, 0.879]
+  typo                       31/31   1.000  [0.890, 1.000]
+  voice                      19/20   0.950  [0.764, 0.991]
+  latency_ms: n=220 median=1876.9 p95=2763.8 (nearest-rank)

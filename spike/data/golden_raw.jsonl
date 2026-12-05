@@ -1,0 +1,260 @@
+{"query": "how much did spotify actually pay me this year", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "gold-os-streaming-01", "kind": "positive", "tags": ["slang"]}
+{"query": "open Streaming (Spotify/Apple Music/etc.)", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "gold-os-streaming-02", "kind": "positive", "tags": ["label_wording"]}
+{"query": "my streaming money, just that one", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "gold-os-streaming-03", "kind": "positive", "tags": ["trap"]}
+{"query": "spotfy royalties pls", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "gold-os-streaming-04", "kind": "positive", "tags": ["typo", "slang", "short"]}
+{"query": "um so like can you pull up the apple music stuff", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "gold-os-streaming-05", "kind": "positive", "tags": ["voice", "slang"]}
+{"query": "only the streaming wedge, not the youtube one", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "gold-os-streaming-06", "kind": "positive", "tags": ["trap"]}
+{"query": "wondering if my DSP payouts went up after the album dropped", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "gold-os-streaming-07", "kind": "positive", "tags": ["indirect", "slang"]}
+{"query": "tidal and deezer pennies, where are they", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "gold-os-streaming-08", "kind": "positive", "tags": ["slang", "indirect"]}
+{"query": "youtube revenue", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "gold-os-youtube-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open my adsense earnings", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "gold-os-youtube-02", "kind": "positive", "tags": ["slang"]}
+{"query": "yotube money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "gold-os-youtube-03", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "hey uh show me what the channel made from ads", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "gold-os-youtube-04", "kind": "positive", "tags": ["voice", "indirect"]}
+{"query": "are my YT views paying off at all", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "gold-os-youtube-05", "kind": "positive", "tags": ["slang", "indirect"]}
+{"query": "tap YouTube Revenue", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "gold-os-youtube-06", "kind": "positive", "tags": ["label_wording"]}
+{"query": "did the music videos earn anything this month", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "gold-os-youtube-07", "kind": "positive", "tags": ["indirect"]}
+{"query": "youtbe ad rev", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "gold-os-youtube-08", "kind": "positive", "tags": ["typo", "slang"]}
+{"query": "Bandcamp / Direct Sales", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "gold-os-direct-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "bandcmap sales", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "gold-os-direct-02", "kind": "positive", "tags": ["typo", "slang"]}
+{"query": "how many downloads did i sell", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "gold-os-direct-03", "kind": "positive", "tags": ["indirect"]}
+{"query": "open bandcamp", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "gold-os-direct-04", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "so um what did bandcamp friday bring in", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "gold-os-direct-05", "kind": "positive", "tags": ["voice", "slang"]}
+{"query": "show my direct sales", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "gold-os-direct-06", "kind": "positive", "tags": []}
+{"query": "the cash from people buying the EP straight off my site", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "gold-os-direct-07", "kind": "positive", "tags": ["indirect"]}
+{"query": "drect sales detail", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "gold-os-direct-08", "kind": "positive", "tags": ["typo"]}
+{"query": "open Live Performances", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "gold-os-live-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "gig money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "gold-os-live-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "how much did the spring tour end up making", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "gold-os-live-03", "kind": "positive", "tags": ["indirect"]}
+{"query": "concerts", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "gold-os-live-04", "kind": "positive", "tags": ["short"]}
+{"query": "uhh pull up my shows from this summer", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "gold-os-live-05", "kind": "positive", "tags": ["voice"]}
+{"query": "live perfomances", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "gold-os-live-06", "kind": "positive", "tags": ["typo", "label_wording"]}
+{"query": "what did the door split at the bar pay out", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "gold-os-live-07", "kind": "positive", "tags": ["indirect", "slang"]}
+{"query": "show me live income", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "gold-os-live-08", "kind": "positive", "tags": []}
+{"query": "Commissioned Music", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "gold-os-comm-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "custom song orders", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "gold-os-comm-02", "kind": "positive", "tags": []}
+{"query": "comissions", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "gold-os-comm-03", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "what have i made writing jingles for local shops", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "gold-os-comm-04", "kind": "positive", "tags": ["indirect"]}
+{"query": "okay so um the commission stuff, open that", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "gold-os-comm-05", "kind": "positive", "tags": ["voice"]}
+{"query": "fiverr orders where people pay me to write them a song", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "gold-os-comm-06", "kind": "positive", "tags": ["slang", "indirect"]}
+{"query": "open the wedding song i wrote for that couple, how much was it", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "gold-os-comm-07", "kind": "positive", "tags": ["indirect"]}
+{"query": "commision work", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "gold-os-comm-08", "kind": "positive", "tags": ["typo"]}
+{"query": "Collaborations", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "gold-os-collab-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "my collabs", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "gold-os-collab-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "colabs pls", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "gold-os-collab-03", "kind": "positive", "tags": ["typo", "slang"]}
+{"query": "what did features pay me", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "gold-os-collab-04", "kind": "positive", "tags": ["slang"]}
+{"query": "the guest verse i did on Mara's track, did that pay", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "gold-os-collab-05", "kind": "positive", "tags": ["indirect"]}
+{"query": "uh yeah can i see the collaboration money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "gold-os-collab-06", "kind": "positive", "tags": ["voice"]}
+{"query": "open collaborations wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "gold-os-collab-07", "kind": "positive", "tags": []}
+{"query": "colaborations", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "gold-os-collab-08", "kind": "positive", "tags": ["typo"]}
+{"query": "Licensing / Sync", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "gold-os-lic-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "sync placements", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "gold-os-lic-02", "kind": "positive", "tags": ["slang"]}
+{"query": "lisencing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "gold-os-lic-03", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "did that netflix placement pay out yet", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "gold-os-lic-04", "kind": "positive", "tags": ["indirect", "slang"]}
+{"query": "um show me sync, like the tv and ad stuff", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "gold-os-lic-05", "kind": "positive", "tags": ["voice", "slang"]}
+{"query": "open licensing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "gold-os-lic-06", "kind": "positive", "tags": ["short"]}
+{"query": "how much came from my songs being used in games and films", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "gold-os-lic-07", "kind": "positive", "tags": ["indirect"]}
+{"query": "synch deals", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "gold-os-lic-08", "kind": "positive", "tags": ["typo", "slang"]}
+{"query": "Merchandise", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "gold-os-merch-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "merch", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "gold-os-merch-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "how are the t-shirts selling", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "gold-os-merch-03", "kind": "positive", "tags": ["indirect"]}
+{"query": "merchandice", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "gold-os-merch-04", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "uh the vinyl and hoodies money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "gold-os-merch-05", "kind": "positive", "tags": ["voice"]}
+{"query": "open merch table sales", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "gold-os-merch-06", "kind": "positive", "tags": ["slang"]}
+{"query": "show me what the tote bags and stickers brought in", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "gold-os-merch-07", "kind": "positive", "tags": []}
+{"query": "merhc", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "gold-os-merch-08", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "Fan Support", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "gold-os-fan-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "patreon", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "gold-os-fan-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "how much did my patrons chip in", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "gold-os-fan-03", "kind": "positive", "tags": ["indirect", "slang"]}
+{"query": "tips from fans", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "gold-os-fan-04", "kind": "positive", "tags": []}
+{"query": "um can you open the ko-fi and donation stuff", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "gold-os-fan-05", "kind": "positive", "tags": ["voice", "slang"]}
+{"query": "fan suport", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "gold-os-fan-06", "kind": "positive", "tags": ["typo", "label_wording"]}
+{"query": "people have been really generous lately, open that", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "gold-os-fan-07", "kind": "positive", "tags": ["indirect"]}
+{"query": "paetron income", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "gold-os-fan-08", "kind": "positive", "tags": ["typo", "slang"]}
+{"query": "Brand Partnerships", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "gold-os-brands-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "sponsorship money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "gold-os-brands-02", "kind": "positive", "tags": []}
+{"query": "brand deals", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "gold-os-brands-03", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "brnad partnerships", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "gold-os-brands-04", "kind": "positive", "tags": ["typo", "label_wording"]}
+{"query": "how much did that guitar string company pay me to post", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "gold-os-brands-05", "kind": "positive", "tags": ["indirect"]}
+{"query": "uh like show me the sponsored post stuff", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "gold-os-brands-06", "kind": "positive", "tags": ["voice", "slang"]}
+{"query": "open brands", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "gold-os-brands-07", "kind": "positive", "tags": ["short"]}
+{"query": "sponser deals", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "gold-os-brands-08", "kind": "positive", "tags": ["typo"]}
+{"query": "highlight the stream category", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "gold-hc-stream-01", "kind": "positive", "tags": ["trap"]}
+{"query": "streaming and youtube together", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "gold-hc-stream-02", "kind": "positive", "tags": ["trap"]}
+{"query": "show everything under Stream", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "gold-hc-stream-03", "kind": "positive", "tags": ["label_wording", "trap"]}
+{"query": "all my platform money, spotify plus yt", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "gold-hc-stream-04", "kind": "positive", "tags": ["trap", "slang"]}
+{"query": "highlihgt stream", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "gold-hc-stream-05", "kind": "positive", "tags": ["typo", "trap"]}
+{"query": "uh light up the stream wedges", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "gold-hc-stream-06", "kind": "positive", "tags": ["voice", "trap"]}
+{"query": "just the stream group, both slices", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "gold-hc-stream-07", "kind": "positive", "tags": ["trap"]}
+{"query": "how's all the passive play-count money doing", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "gold-hc-stream-08", "kind": "positive", "tags": ["indirect"]}
+{"query": "highlight network", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "gold-hc-network-01", "kind": "positive", "tags": ["short"]}
+{"query": "Network category", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "gold-hc-network-02", "kind": "positive", "tags": ["label_wording"]}
+{"query": "gigs, collabs, sync and patreon all at once", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "gold-hc-network-03", "kind": "positive", "tags": ["slang"]}
+{"query": "netwrok income", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "gold-hc-network-04", "kind": "positive", "tags": ["typo"]}
+{"query": "um can you light up the network stuff", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "gold-hc-network-05", "kind": "positive", "tags": ["voice"]}
+{"query": "all the money that comes from people i play for and work with", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "gold-hc-network-06", "kind": "positive", "tags": ["indirect"]}
+{"query": "just my network income", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "gold-hc-network-07", "kind": "positive", "tags": []}
+{"query": "highlight netowrk", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "gold-hc-network-08", "kind": "positive", "tags": ["typo"]}
+{"query": "highlight products", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "gold-hc-products-01", "kind": "positive", "tags": ["short"]}
+{"query": "Products", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "gold-hc-products-02", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "bandcamp and merch side by side", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "gold-hc-products-03", "kind": "positive", "tags": ["slang"]}
+{"query": "prodcuts category", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "gold-hc-products-04", "kind": "positive", "tags": ["typo"]}
+{"query": "so uh show product sales", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "gold-hc-products-05", "kind": "positive", "tags": ["voice"]}
+{"query": "everything i actually sell, physical or digital", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "gold-hc-products-06", "kind": "positive", "tags": ["indirect"]}
+{"query": "light up the products wedges", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "gold-hc-products-07", "kind": "positive", "tags": []}
+{"query": "all my store stuff, downloads and shirts", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "gold-hc-products-08", "kind": "positive", "tags": ["slang", "indirect"]}
+{"query": "highlight others", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "gold-hc-others-01", "kind": "positive", "tags": ["short"]}
+{"query": "Others category", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "gold-hc-others-02", "kind": "positive", "tags": ["label_wording"]}
+{"query": "commissions and brand deals together", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "gold-hc-others-03", "kind": "positive", "tags": ["slang"]}
+{"query": "highlite otheres", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "gold-hc-others-04", "kind": "positive", "tags": ["typo"]}
+{"query": "uh the other stuff, highlight that", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "gold-hc-others-05", "kind": "positive", "tags": ["voice"]}
+{"query": "the misc income bucket", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "gold-hc-others-06", "kind": "positive", "tags": ["indirect", "slang"]}
+{"query": "show the others group on the chart", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "gold-hc-others-07", "kind": "positive", "tags": []}
+{"query": "mark both slices in Others", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "gold-hc-others-08", "kind": "positive", "tags": ["label_wording"]}
+{"query": "refresh", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-01", "kind": "positive", "tags": ["short"]}
+{"query": "reload the dashboard", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-02", "kind": "positive", "tags": []}
+{"query": "sync my earnings", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-03", "kind": "positive", "tags": []}
+{"query": "refesh pls", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-04", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "these numbers look stale", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-05", "kind": "positive", "tags": ["indirect"]}
+{"query": "distrokid just paid out, grab the new totals", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-06", "kind": "positive", "tags": ["slang", "indirect"]}
+{"query": "uh can you reload everything real quick", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-07", "kind": "positive", "tags": ["voice"]}
+{"query": "relaod", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-08", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "get the latest figures", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-09", "kind": "positive", "tags": []}
+{"query": "is this even up to date? fetch it again", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-10", "kind": "positive", "tags": ["indirect"]}
+{"query": "re-sync", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-11", "kind": "positive", "tags": ["short"]}
+{"query": "hit refresh on my revenue", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-12", "kind": "positive", "tags": []}
+{"query": "the chart still shows last week's money", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-13", "kind": "positive", "tags": ["indirect"]}
+{"query": "um yeah refresh it please", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-14", "kind": "positive", "tags": ["voice"]}
+{"query": "pull fresh data", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-15", "kind": "positive", "tags": ["short"]}
+{"query": "udpate my earnigns", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-16", "kind": "positive", "tags": ["typo"]}
+{"query": "sold a vinyl ten minutes ago and it's not showing", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-17", "kind": "positive", "tags": ["indirect"]}
+{"query": "refresh the rose chart", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-18", "kind": "positive", "tags": []}
+{"query": "pull in the newest payouts", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-19", "kind": "positive", "tags": []}
+{"query": "okay so like, can you update the numbers", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-20", "kind": "positive", "tags": ["voice"]}
+{"query": "bring my revenue up to date", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-21", "kind": "positive", "tags": []}
+{"query": "reload pls the app is lagging behind", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-22", "kind": "positive", "tags": ["slang"]}
+{"query": "rfresh dashbord", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-23", "kind": "positive", "tags": ["typo"]}
+{"query": "check again for new money", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "gold-rf-24", "kind": "positive", "tags": ["indirect"]}
+{"query": "go home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-01", "kind": "positive", "tags": ["short"]}
+{"query": "back to the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-02", "kind": "positive", "tags": []}
+{"query": "show all my income", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-03", "kind": "positive", "tags": []}
+{"query": "home screen", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-04", "kind": "positive", "tags": ["short"]}
+{"query": "dashbaord", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-05", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "take me back", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-06", "kind": "positive", "tags": ["short"]}
+{"query": "uh go back to the main chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-07", "kind": "positive", "tags": ["voice"]}
+{"query": "the whole rose please", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-08", "kind": "positive", "tags": []}
+{"query": "i'm done looking at youtube, back to everything", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-09", "kind": "positive", "tags": ["indirect"]}
+{"query": "overvew", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-10", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "main page", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-11", "kind": "positive", "tags": ["short"]}
+{"query": "every stream at once", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-12", "kind": "positive", "tags": []}
+{"query": "i want the big picture", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-13", "kind": "positive", "tags": ["indirect"]}
+{"query": "um home please", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-14", "kind": "positive", "tags": ["voice", "short"]}
+{"query": "zoom out to all of it", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-15", "kind": "positive", "tags": ["indirect"]}
+{"query": "hmoe", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-16", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "open dashboard", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-17", "kind": "positive", "tags": []}
+{"query": "full chart view", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-18", "kind": "positive", "tags": []}
+{"query": "close this merch page and go to the start", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-19", "kind": "positive", "tags": ["indirect"]}
+{"query": "show me every wedge", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-20", "kind": "positive", "tags": []}
+{"query": "so uh where's the main screen, take me there", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-21", "kind": "positive", "tags": ["voice"]}
+{"query": "leave this screen", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-22", "kind": "positive", "tags": ["indirect"]}
+{"query": "my whole year at a glance", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-23", "kind": "positive", "tags": ["indirect"]}
+{"query": "bakc to home", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "gold-od-24", "kind": "positive", "tags": ["typo"]}
+{"query": "write me a chorus about heartbreak", "answers": [], "group": "gold-off-01", "kind": "offtopic", "tags": []}
+{"query": "what's the weather in nashville tomorrow", "answers": [], "group": "gold-off-02", "kind": "offtopic", "tags": []}
+{"query": "what key is wonderwall in", "answers": [], "group": "gold-off-03", "kind": "offtopic", "tags": []}
+{"query": "set a timer for 20 minutes", "answers": [], "group": "gold-off-04", "kind": "offtopic", "tags": []}
+{"query": "give me a chord progression that sounds sad", "answers": [], "group": "gold-off-05", "kind": "offtopic", "tags": []}
+{"query": "how do i restring an acoustic guitar", "answers": [], "group": "gold-off-06", "kind": "offtopic", "tags": []}
+{"query": "tell me a joke", "answers": [], "group": "gold-off-07", "kind": "offtopic", "tags": ["short"]}
+{"query": "uh what time is it in tokyo", "answers": [], "group": "gold-off-08", "kind": "offtopic", "tags": ["voice"]}
+{"query": "recommend a good mic under 200 bucks", "answers": [], "group": "gold-off-09", "kind": "offtopic", "tags": []}
+{"query": "translate thank you into spanish", "answers": [], "group": "gold-off-10", "kind": "offtopic", "tags": []}
+{"query": "what rhymes with orange", "answers": [], "group": "gold-off-11", "kind": "offtopic", "tags": []}
+{"query": "remind me to call my drummer at 5", "answers": [], "group": "gold-off-12", "kind": "offtopic", "tags": []}
+{"query": "hi", "answers": [], "group": "gold-off-13", "kind": "offtopic", "tags": ["short"]}
+{"query": "who won the grammy for best new artist", "answers": [], "group": "gold-off-14", "kind": "offtopic", "tags": []}
+{"query": "how many bpm is a typical house track", "answers": [], "group": "gold-off-15", "kind": "offtopic", "tags": []}
+{"query": "draft an email to the venue about load-in times", "answers": [], "group": "gold-off-16", "kind": "offtopic", "tags": []}
+{"query": "play some lofi beats", "answers": [], "group": "gold-off-17", "kind": "offtopic", "tags": []}
+{"query": "whats a good name for my band", "answers": [], "group": "gold-off-18", "kind": "offtopic", "tags": []}
+{"query": "turn on dark mode on my phone", "answers": [], "group": "gold-off-19", "kind": "offtopic", "tags": []}
+{"query": "how long should i practice scales every day", "answers": [], "group": "gold-off-20", "kind": "offtopic", "tags": []}
+{"query": "um is it gonna rain during the festival", "answers": [], "group": "gold-off-21", "kind": "offtopic", "tags": ["voice"]}
+{"query": "convert 50 euros to dollars", "answers": [], "group": "gold-off-22", "kind": "offtopic", "tags": []}
+{"query": "what's the capital of portugal", "answers": [], "group": "gold-off-23", "kind": "offtopic", "tags": []}
+{"query": "help me mix my vocals so they sit better", "answers": [], "group": "gold-off-24", "kind": "offtopic", "tags": []}
+{"query": "thanks, that's all", "answers": [], "group": "gold-off-25", "kind": "offtopic", "tags": ["short"]}
+{"query": "book me a flight to berlin", "answers": [], "group": "gold-off-26", "kind": "offtopic", "tags": []}
+{"query": "what does a compressor do", "answers": [], "group": "gold-off-27", "kind": "offtopic", "tags": []}
+{"query": "find me a vocal coach nearby", "answers": [], "group": "gold-off-28", "kind": "offtopic", "tags": []}
+{"query": "lol my cat just knocked over my pedalboard", "answers": [], "group": "gold-off-29", "kind": "offtopic", "tags": []}
+{"query": "write lyrics for a verse about summer nights", "answers": [], "group": "gold-off-30", "kind": "offtopic", "tags": []}
+{"query": "delete my youtube stream", "answers": [], "group": "gold-nm-01", "kind": "nearmiss", "tags": []}
+{"query": "add patreon as a new income source", "answers": [], "group": "gold-nm-02", "kind": "nearmiss", "tags": []}
+{"query": "export my merch earnings as a pdf", "answers": [], "group": "gold-nm-03", "kind": "nearmiss", "tags": []}
+{"query": "rename Brand Partnerships to Sponsors", "answers": [], "group": "gold-nm-04", "kind": "nearmiss", "tags": ["label_wording"]}
+{"query": "move licensing into the products category", "answers": [], "group": "gold-nm-05", "kind": "nearmiss", "tags": []}
+{"query": "log a new gig for 300 dollars last friday", "answers": [], "group": "gold-nm-06", "kind": "nearmiss", "tags": []}
+{"query": "connect my spotify for artists account", "answers": [], "group": "gold-nm-07", "kind": "nearmiss", "tags": []}
+{"query": "change the color of the network wedges", "answers": [], "group": "gold-nm-08", "kind": "nearmiss", "tags": []}
+{"query": "share my bandcamp numbers with my manager", "answers": [], "group": "gold-nm-09", "kind": "nearmiss", "tags": []}
+{"query": "set a goal of 5k from streaming this year", "answers": [], "group": "gold-nm-10", "kind": "nearmiss", "tags": []}
+{"query": "what is a rose chart anyway", "answers": [], "group": "gold-nm-11", "kind": "nearmiss", "tags": []}
+{"query": "hide fan support from the chart", "answers": [], "group": "gold-nm-12", "kind": "nearmiss", "tags": []}
+{"query": "send an invoice to the brand for the sponsored reel", "answers": [], "group": "gold-nm-13", "kind": "nearmiss", "tags": []}
+{"query": "how do i get more sync placements", "answers": [], "group": "gold-nm-14", "kind": "nearmiss", "tags": []}
+{"query": "upload my new single to spotify", "answers": [], "group": "gold-nm-15", "kind": "nearmiss", "tags": []}
+{"query": "switch the currency to euros", "answers": [], "group": "gold-nm-16", "kind": "nearmiss", "tags": []}
+{"query": "edit the amount on my commissions, it's wrong", "answers": [], "group": "gold-nm-17", "kind": "nearmiss", "tags": []}
+{"query": "make a new category called teaching", "answers": [], "group": "gold-nm-18", "kind": "nearmiss", "tags": []}
+{"query": "pay my collaborators their split from the collab track", "answers": [], "group": "gold-nm-19", "kind": "nearmiss", "tags": []}
+{"query": "order more t-shirts for the merch table", "answers": [], "group": "gold-nm-20", "kind": "nearmiss", "tags": []}
+{"query": "open one of my streams", "answers": [], "group": "gold-ma-01", "kind": "missing_arg", "tags": []}
+{"query": "highlight a category", "answers": [], "group": "gold-ma-02", "kind": "missing_arg", "tags": ["short"]}
+{"query": "show me a wedge", "answers": [], "group": "gold-ma-03", "kind": "missing_arg", "tags": []}
+{"query": "uh open that income thing", "answers": [], "group": "gold-ma-04", "kind": "missing_arg", "tags": ["voice"]}
+{"query": "light up a group on the chart", "answers": [], "group": "gold-ma-05", "kind": "missing_arg", "tags": []}
+{"query": "open the detail screen", "answers": [], "group": "gold-ma-06", "kind": "missing_arg", "tags": []}
+{"query": "i want to look at one source in detail", "answers": [], "group": "gold-ma-07", "kind": "missing_arg", "tags": []}
+{"query": "highlight some of them", "answers": [], "group": "gold-ma-08", "kind": "missing_arg", "tags": []}
+{"query": "open a revenue stream", "answers": [], "group": "gold-ma-09", "kind": "missing_arg", "tags": []}
+{"query": "colour in one of the categories", "answers": [], "group": "gold-ma-10", "kind": "missing_arg", "tags": []}
+{"query": "what percent of my money is spotify", "answer_spec": {"type": "stream_share", "stream_id": "streaming"}, "group": "gold-qa-01", "kind": "qa"}
+{"query": "how big a slice is merch, percentage-wise", "answer_spec": {"type": "stream_share", "stream_id": "merch"}, "group": "gold-qa-02", "kind": "qa"}
+{"query": "share of income from brand deals?", "answer_spec": {"type": "stream_share", "stream_id": "brands"}, "group": "gold-qa-03", "kind": "qa"}
+{"query": "what fraction of the total comes from gigs", "answer_spec": {"type": "stream_share", "stream_id": "live"}, "group": "gold-qa-04", "kind": "qa"}
+{"query": "how much did bandcamp make", "answer_spec": {"type": "stream_amount", "stream_id": "direct_sales"}, "group": "gold-qa-05", "kind": "qa"}
+{"query": "what's the dollar figure for sync", "answer_spec": {"type": "stream_amount", "stream_id": "licensing"}, "group": "gold-qa-06", "kind": "qa"}
+{"query": "patreon total this year?", "answer_spec": {"type": "stream_amount", "stream_id": "fan_support"}, "group": "gold-qa-07", "kind": "qa"}
+{"query": "how much money from collabs", "answer_spec": {"type": "stream_amount", "stream_id": "collaborations"}, "group": "gold-qa-08", "kind": "qa"}
+{"query": "how much did the network category earn", "answer_spec": {"type": "category_total", "category": "network"}, "group": "gold-qa-09", "kind": "qa"}
+{"query": "add up merch and bandcamp for me", "answer_spec": {"type": "category_total", "category": "products"}, "group": "gold-qa-10", "kind": "qa"}
+{"query": "total for the others group", "answer_spec": {"type": "category_total", "category": "others"}, "group": "gold-qa-11", "kind": "qa"}
+{"query": "streaming plus youtube, how much is that combined", "answer_spec": {"type": "category_total", "category": "stream"}, "group": "gold-qa-12", "kind": "qa"}
+{"query": "what percent of my income is the stream category", "answer_spec": {"type": "category_share", "category": "stream"}, "group": "gold-qa-13", "kind": "qa"}
+{"query": "how much of the pie is products", "answer_spec": {"type": "category_share", "category": "products"}, "group": "gold-qa-14", "kind": "qa"}
+{"query": "network's share of everything?", "answer_spec": {"type": "category_share", "category": "network"}, "group": "gold-qa-15", "kind": "qa"}
+{"query": "what portion comes from commissions and sponsorships together", "answer_spec": {"type": "category_share", "category": "others"}, "group": "gold-qa-16", "kind": "qa"}
+{"query": "how much did i make in total", "answer_spec": {"type": "total"}, "group": "gold-qa-17", "kind": "qa"}
+{"query": "what's my grand total for the year", "answer_spec": {"type": "total"}, "group": "gold-qa-18", "kind": "qa"}
+{"query": "uh all streams added up, what's that", "answer_spec": {"type": "total"}, "group": "gold-qa-19", "kind": "qa"}
+{"query": "overall gross?", "answer_spec": {"type": "total"}, "group": "gold-qa-20", "kind": "qa"}
+{"query": "which stream makes me the most money", "answer_spec": {"type": "top_stream"}, "group": "gold-qa-21", "kind": "qa"}
+{"query": "what's my biggest earner", "answer_spec": {"type": "top_stream"}, "group": "gold-qa-22", "kind": "qa"}
+{"query": "where does most of my income come from", "answer_spec": {"type": "top_stream"}, "group": "gold-qa-23", "kind": "qa"}
+{"query": "top wedge on the chart?", "answer_spec": {"type": "top_stream"}, "group": "gold-qa-24", "kind": "qa"}
+{"query": "which one earns the least", "answer_spec": {"type": "bottom_stream"}, "group": "gold-qa-25", "kind": "qa"}
+{"query": "what's my weakest income source", "answer_spec": {"type": "bottom_stream"}, "group": "gold-qa-26", "kind": "qa"}
+{"query": "smallest slice of the rose?", "answer_spec": {"type": "bottom_stream"}, "group": "gold-qa-27", "kind": "qa"}
+{"query": "which stream barely makes anything", "answer_spec": {"type": "bottom_stream"}, "group": "gold-qa-28", "kind": "qa"}
+{"query": "where does youtube rank among my streams", "answer_spec": {"type": "rank_of_stream", "stream_id": "youtube"}, "group": "gold-qa-29", "kind": "qa"}
+{"query": "is merch in my top 5", "answer_spec": {"type": "rank_of_stream", "stream_id": "merch"}, "group": "gold-qa-30", "kind": "qa"}
+{"query": "what place are live shows in", "answer_spec": {"type": "rank_of_stream", "stream_id": "live"}, "group": "gold-qa-31", "kind": "qa"}
+{"query": "rank of commissions?", "answer_spec": {"type": "rank_of_stream", "stream_id": "commissions"}, "group": "gold-qa-32", "kind": "qa"}
+{"query": "does merch beat fan support, and by how much", "answer_spec": {"type": "compare", "a": "merch", "b": "fan_support"}, "group": "gold-qa-33", "kind": "qa"}
+{"query": "gigs vs bandcamp, which is bigger", "answer_spec": {"type": "compare", "a": "live", "b": "direct_sales"}, "group": "gold-qa-34", "kind": "qa"}
+{"query": "is sync worth more than collabs", "answer_spec": {"type": "compare", "a": "licensing", "b": "collaborations"}, "group": "gold-qa-35", "kind": "qa"}
+{"query": "how far ahead is spotify of youtube", "answer_spec": {"type": "compare", "a": "streaming", "b": "youtube"}, "group": "gold-qa-36", "kind": "qa"}
+{"query": "how many income streams do i have", "answer_spec": {"type": "count_streams"}, "group": "gold-qa-37", "kind": "qa"}
+{"query": "how many wedges are in network", "answer_spec": {"type": "count_streams", "category": "network"}, "group": "gold-qa-38", "kind": "qa"}
+{"query": "count the streams in products", "answer_spec": {"type": "count_streams", "category": "products"}, "group": "gold-qa-39", "kind": "qa"}
+{"query": "how many slices does the rose have", "answer_spec": {"type": "count_streams"}, "group": "gold-qa-40", "kind": "qa"}

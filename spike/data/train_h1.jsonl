@@ -1,0 +1,130 @@
+{"query": "Streaming", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the Streaming wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "Streaming, Spotify and Apple Music", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "spotify money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "apple music royalties", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-02", "kind": "positive", "tags": ["slang"]}
+{"query": "opne spotfy earnings", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how are my spotify numbers looking", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-03", "kind": "positive", "tags": ["question"]}
+{"query": "what did spotify and apple pay me this quarter", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-03", "kind": "positive", "tags": ["question", "long"]}
+{"query": "uh so like can u pull up my spotify stuff", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-03", "kind": "positive", "tags": ["voice"]}
+{"query": "pull up streaming", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-04", "kind": "positive", "tags": ["command", "short"]}
+{"query": "shwo me streamng income", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-04", "kind": "positive", "tags": ["command", "typo"]}
+{"query": "okay so, I was wondering, could you bring up the streaming royalties details, the Spotify and Apple Music part", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-streaming-04", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "how much came in from streaming this month", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-01", "kind": "positive", "tags": ["confuse", "streaming"]}
+{"query": "streaming income", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-02", "kind": "positive", "tags": ["confuse", "streaming", "short"]}
+{"query": "open the streaming section", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-03", "kind": "positive", "tags": ["confuse", "streaming"]}
+{"query": "what did streaming pay me last quarter", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-04", "kind": "positive", "tags": ["confuse", "streaming"]}
+{"query": "uh so can you show me my streaming stuff", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-05", "kind": "positive", "tags": ["confuse", "streaming", "voice"]}
+{"query": "streaming earnings please", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-06", "kind": "positive", "tags": ["confuse", "streaming"]}
+{"query": "pull up the streaming wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-07", "kind": "positive", "tags": ["confuse", "streaming"]}
+{"query": "how much came from streaming", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-08", "kind": "positive", "tags": ["confuse", "streaming"]}
+{"query": "my streaming royalties, show them", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-09", "kind": "positive", "tags": ["confuse", "streaming"]}
+{"query": "streaming", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h1-confuse-10", "kind": "positive", "tags": ["confuse", "streaming", "short"]}
+{"query": "YouTube Revenue", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the YouTube Revenue wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "YouTube Revenue screen please", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "adsense money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "yt earnings", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "adsnse cut", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how's youtube doing this month", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-03", "kind": "positive", "tags": ["question"]}
+{"query": "how much is my adsense income", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-03", "kind": "positive", "tags": ["question"]}
+{"query": "uh so, um, how's my youtube ad money been lately", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-03", "kind": "positive", "tags": ["voice"]}
+{"query": "uh yeah, open youtube", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-04", "kind": "positive", "tags": ["voice", "command"]}
+{"query": "opne yuotube page", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-04", "kind": "positive", "tags": ["command", "typo"]}
+{"query": "so over the last few months how has my youtube ad revenue been trending, can you show me that", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h1-youtube-04", "kind": "positive", "tags": ["command", "long"]}
+{"query": "Bandcamp / Direct Sales", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "open Direct Sales", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "Bandcamp / Direct Sales screen", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "bandcamp money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "digital sales from bandcamp", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-02", "kind": "positive", "tags": ["slang"]}
+{"query": "bandcmp monye", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how are my album downloads selling", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-03", "kind": "positive", "tags": ["question"]}
+{"query": "did anybody buy my music on bandcamp lately", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-03", "kind": "positive", "tags": ["question"]}
+{"query": "uh so how are the bandcamp sales doing like this month", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-03", "kind": "positive", "tags": ["voice"]}
+{"query": "open bandcamp", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-04", "kind": "positive", "tags": ["command", "short"]}
+{"query": "dirct sales pls", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-04", "kind": "positive", "tags": ["command", "typo"]}
+{"query": "okay um, can you bring up the bandcamp and direct sales numbers, the downloads and the stuff people buy from my store page", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h1-direct_sales-04", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "Live Performances", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the Live Performances wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "Live Performances please", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "gigs", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "gig income", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-02", "kind": "positive", "tags": ["slang"]}
+{"query": "conserts money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how are my shows doing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-03", "kind": "positive", "tags": ["question"]}
+{"query": "how much did I make playing live this year", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-03", "kind": "positive", "tags": ["question", "long"]}
+{"query": "uh so how are my gigs doing lately", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-03", "kind": "positive", "tags": ["voice"]}
+{"query": "pull up my gigs", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-04", "kind": "positive", "tags": ["command"]}
+{"query": "uh pull up the live perfomances thing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-04", "kind": "positive", "tags": ["voice", "typo"]}
+{"query": "could you open the performance earnings for concerts and live shows", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h1-live-04", "kind": "positive", "tags": ["command", "long"]}
+{"query": "Commissioned Music", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the Commissioned Music wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "Commissioned Music screen", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "commissions", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "custom songs money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-02", "kind": "positive", "tags": ["slang"]}
+{"query": "custm songs money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how much have commissions brought in", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-03", "kind": "positive", "tags": ["question"]}
+{"query": "how are my jingle orders doing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-03", "kind": "positive", "tags": ["question"]}
+{"query": "um so, how are my custom song jobs paying off this year", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-03", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "open commissions", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-04", "kind": "positive", "tags": ["command", "short"]}
+{"query": "comissions payments", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-04", "kind": "positive", "tags": ["command", "typo"]}
+{"query": "uh show me the commissioned music stuff", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h1-commissions-04", "kind": "positive", "tags": ["voice"]}
+{"query": "Collaborations", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the Collaborations wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "Collaborations screen", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "collabs", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "feature fees", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-02", "kind": "positive", "tags": ["slang"]}
+{"query": "featurs fees", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how are my collabs paying", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-03", "kind": "positive", "tags": ["question"]}
+{"query": "what did my features bring in lately", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-03", "kind": "positive", "tags": ["question"]}
+{"query": "uh yeah so how are the collaborations doing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-03", "kind": "positive", "tags": ["voice"]}
+{"query": "open collabs", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-04", "kind": "positive", "tags": ["command", "short"]}
+{"query": "shwo my colaborations", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-04", "kind": "positive", "tags": ["command", "typo"]}
+{"query": "okay um, can you open up the collab income, the features and guest verses stuff", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h1-collaborations-04", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "Licensing / Sync", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the Licensing / Sync wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "Licensing / Sync screen", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "sync deals", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "placement money from tv and ads", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-02", "kind": "positive", "tags": ["slang"]}
+{"query": "sync licensin cash", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how much have my sync placements paid", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-03", "kind": "positive", "tags": ["question"]}
+{"query": "did any of my songs get licensed this quarter", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-03", "kind": "positive", "tags": ["question"]}
+{"query": "uh so how are my sync deals going, like lately", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-03", "kind": "positive", "tags": ["voice"]}
+{"query": "uh yeah open licensing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-04", "kind": "positive", "tags": ["voice", "command"]}
+{"query": "lisencing / sync page", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-04", "kind": "positive", "tags": ["command", "typo"]}
+{"query": "could you open the licensing and sync section, the one that shows money from my songs placed in films and shows", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h1-licensing-04", "kind": "positive", "tags": ["command", "long"]}
+{"query": "Merchandise", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the Merchandise wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "Merchandise screen", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "merch", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "t-shirt sales", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-02", "kind": "positive", "tags": ["slang"]}
+{"query": "merhc money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how are my t-shirts selling", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-03", "kind": "positive", "tags": ["question"]}
+{"query": "are my vinyl records moving", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-03", "kind": "positive", "tags": ["question"]}
+{"query": "uh so how's the merch doing this month", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-03", "kind": "positive", "tags": ["voice"]}
+{"query": "open merch", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-04", "kind": "positive", "tags": ["command", "short"]}
+{"query": "opne merch", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-04", "kind": "positive", "tags": ["command", "typo"]}
+{"query": "um show me my tshirt and vinyl numbers, the merch page, all of it", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h1-merch-04", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "Fan Support", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the Fan Support wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "Fan Support screen", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "patreon", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "tips money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-02", "kind": "positive", "tags": ["slang"]}
+{"query": "patreno money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how are my patreon supporters doing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-03", "kind": "positive", "tags": ["question"]}
+{"query": "how much are fans tipping me lately", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-03", "kind": "positive", "tags": ["question"]}
+{"query": "uh so how's my patreon going, is it growing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-03", "kind": "positive", "tags": ["voice"]}
+{"query": "open patreon", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-04", "kind": "positive", "tags": ["command", "short"]}
+{"query": "fan suport page", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-04", "kind": "positive", "tags": ["command", "typo"]}
+{"query": "okay um, can you bring up the fan support page, the tips and donations thing", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h1-fan_support-04", "kind": "positive", "tags": ["voice", "long"]}
+{"query": "Brand Partnerships", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-01", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "open the Brand Partnerships wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "Brand Partnerships screen", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-01", "kind": "positive", "tags": ["label_wording"]}
+{"query": "sponsorships", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-02", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "brand deals", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-02", "kind": "positive", "tags": ["slang"]}
+{"query": "sponsrship cash", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-02", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "how are my brand deals paying", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-03", "kind": "positive", "tags": ["question"]}
+{"query": "what have sponsors paid me this year", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-03", "kind": "positive", "tags": ["question"]}
+{"query": "uh so, how are the brand partnership things going", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-03", "kind": "positive", "tags": ["voice"]}
+{"query": "open brands", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-04", "kind": "positive", "tags": ["command", "short"]}
+{"query": "um can u open the brnad deals page", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-04", "kind": "positive", "tags": ["voice", "typo"]}
+{"query": "pull up sponsorships and sponsor payments for the whole year, the full list", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h1-brands-04", "kind": "positive", "tags": ["command", "long"]}

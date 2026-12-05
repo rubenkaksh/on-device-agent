@@ -1,0 +1,112 @@
+{
+  "creator_id": "rubrooh",
+  "currency": "USD",
+  "period": {
+    "start": "2026-01-01",
+    "end": "2026-12-31"
+  },
+  "categories": [
+    {
+      "id": "stream",
+      "label": "Stream",
+      "color_token": "category.stream"
+    },
+    {
+      "id": "network",
+      "label": "Network",
+      "color_token": "category.network"
+    },
+    {
+      "id": "products",
+      "label": "Products",
+      "color_token": "category.products"
+    },
+    {
+      "id": "others",
+      "label": "Others",
+      "color_token": "category.others"
+    }
+  ],
+  "streams": [
+    {
+      "id": "streaming",
+      "label": "Streaming",
+      "sublabel": "Spotify/Apple Music/etc.",
+      "category_id": "stream",
+      "icon": "streaming",
+      "gross_minor": 842000
+    },
+    {
+      "id": "youtube",
+      "label": "YouTube Revenue",
+      "sublabel": null,
+      "category_id": "stream",
+      "icon": "youtube",
+      "gross_minor": 421000
+    },
+    {
+      "id": "direct_sales",
+      "label": "Bandcamp / Direct Sales",
+      "sublabel": null,
+      "category_id": "products",
+      "icon": "direct_sales",
+      "gross_minor": 298000
+    },
+    {
+      "id": "live",
+      "label": "Live Performances",
+      "sublabel": null,
+      "category_id": "network",
+      "icon": "live",
+      "gross_minor": 234000
+    },
+    {
+      "id": "commissions",
+      "label": "Commissioned Music",
+      "sublabel": null,
+      "category_id": "others",
+      "icon": "commissions",
+      "gross_minor": 186000
+    },
+    {
+      "id": "collaborations",
+      "label": "Collaborations",
+      "sublabel": null,
+      "category_id": "network",
+      "icon": "collabs",
+      "gross_minor": 152000
+    },
+    {
+      "id": "licensing",
+      "label": "Licensing / Sync",
+      "sublabel": null,
+      "category_id": "network",
+      "icon": "licensing",
+      "gross_minor": 120000
+    },
+    {
+      "id": "merch",
+      "label": "Merchandise",
+      "sublabel": null,
+      "category_id": "products",
+      "icon": "merch",
+      "gross_minor": 98000
+    },
+    {
+      "id": "fan_support",
+      "label": "Fan Support",
+      "sublabel": null,
+      "category_id": "network",
+      "icon": "fan_support",
+      "gross_minor": 76000
+    },
+    {
+      "id": "brands",
+      "label": "Brand Partnerships",
+      "sublabel": null,
+      "category_id": "others",
+      "icon": "brands",
+      "gross_minor": 54000
+    }
+  ]
+}

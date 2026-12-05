@@ -1,0 +1,160 @@
+{"query": "approve T347", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T347"}}], "group": "t4-approve-01", "kind": "positive", "tags": ["short"]}
+{"query": "ok approve T352", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T352"}}], "group": "t4-approve-01", "kind": "positive", "tags": ["slang"]}
+{"query": "approve t389", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T389"}}], "group": "t4-approve-01", "kind": "positive", "tags": ["id_form"]}
+{"query": "can you approve T402", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T402"}}], "group": "t4-approve-01", "kind": "positive", "tags": ["voice"]}
+{"query": "aprove T427", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T427"}}], "group": "t4-approve-01", "kind": "positive", "tags": ["typo"]}
+{"query": "ok go T12", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T12"}}], "group": "t4-approve-02", "kind": "positive", "tags": ["short", "slang"]}
+{"query": "greenlight 471", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T471"}}], "group": "t4-approve-02", "kind": "positive", "tags": ["id_form"]}
+{"query": "go on and approve T88 pls", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T88"}}], "group": "t4-approve-02", "kind": "positive", "tags": ["slang"]}
+{"query": "yes approve card 205", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T205"}}], "group": "t4-approve-02", "kind": "positive", "tags": ["id_form"]}
+{"query": "approve card 233 pls", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T233"}}], "group": "t4-approve-02", "kind": "positive", "tags": ["id_form", "short"]}
+{"query": "please approve T511", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T511"}}], "group": "t4-approve-03", "kind": "positive", "tags": ["short"]}
+{"query": "approve T512 now", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T512"}}], "group": "t4-approve-03", "kind": "positive", "tags": ["short"]}
+{"query": "green light T513", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T513"}}], "group": "t4-approve-03", "kind": "positive", "tags": ["slang"]}
+{"query": "approve the card T514 for me", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T514"}}], "group": "t4-approve-03", "kind": "positive", "tags": ["voice"]}
+{"query": "approve t516 thanks", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T516"}}], "group": "t4-approve-03", "kind": "positive", "tags": ["id_form"]}
+{"query": "this looks good to me, approve T600", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T600"}}], "group": "t4-approve-04", "kind": "positive", "tags": ["long"]}
+{"query": "I checked the brief on T601 and it is fine, go ahead and approve it", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T601"}}], "group": "t4-approve-04", "kind": "positive", "tags": ["long", "voice"]}
+{"query": "approve T602 since the spec is final", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T602"}}], "group": "t4-approve-04", "kind": "positive", "tags": ["long"]}
+{"query": "looks fine, approve T603", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T603"}}], "group": "t4-approve-04", "kind": "positive", "tags": ["short"]}
+{"query": "approve T604 pls, spec is done", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T604"}}], "group": "t4-approve-04", "kind": "positive", "tags": ["long", "typo"]}
+{"query": "greenlight T777", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T777"}}], "group": "t4-approve-05", "kind": "positive", "tags": ["short"]}
+{"query": "gl T778", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T778"}}], "group": "t4-approve-05", "kind": "positive", "tags": ["slang"]}
+{"query": "approve T779!", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T779"}}], "group": "t4-approve-05", "kind": "positive", "tags": ["short"]}
+{"query": "okay approve T780", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T780"}}], "group": "t4-approve-05", "kind": "positive", "tags": ["voice"]}
+{"query": "approve T781", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "approve", "id": "T781"}}], "group": "t4-approve-05", "kind": "positive", "tags": ["short", "id_form"]}
+{"query": "mark T502 done", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T502", "value": "DONE"}}], "group": "t4-status-01", "kind": "positive", "tags": ["short"]}
+{"query": "T503 is done", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T503", "value": "DONE"}}], "group": "t4-status-01", "kind": "positive", "tags": ["short"]}
+{"query": "close out T504 as done", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T504", "value": "DONE"}}], "group": "t4-status-01", "kind": "positive", "tags": ["voice"]}
+{"query": "mark t505 as done", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T505", "value": "DONE"}}], "group": "t4-status-01", "kind": "positive", "tags": ["id_form"]}
+{"query": "T506 done", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T506", "value": "DONE"}}], "group": "t4-status-01", "kind": "positive", "tags": ["short"]}
+{"query": "block T467", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T467", "value": "BLOCKED"}}], "group": "t4-status-02", "kind": "positive", "tags": ["short"]}
+{"query": "T468 is blocked", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T468", "value": "BLOCKED"}}], "group": "t4-status-02", "kind": "positive", "tags": ["short"]}
+{"query": "mark T469 blocked", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T469", "value": "BLOCKED"}}], "group": "t4-status-02", "kind": "positive", "tags": ["slang"]}
+{"query": "block T470 for now", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T470", "value": "BLOCKED"}}], "group": "t4-status-02", "kind": "positive", "tags": ["voice"]}
+{"query": "set T475 as blocked", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T475", "value": "BLOCKED"}}], "group": "t4-status-02", "kind": "positive", "tags": ["typo"]}
+{"query": "set T471 to running", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T471", "value": "RUNNING"}}], "group": "t4-status-03", "kind": "positive", "tags": ["short"]}
+{"query": "mark T473 running", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T473", "value": "RUNNING"}}], "group": "t4-status-03", "kind": "positive", "tags": ["short"]}
+{"query": "T474 is in progress now", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T474", "value": "RUNNING"}}], "group": "t4-status-03", "kind": "positive", "tags": ["long"]}
+{"query": "put t475 on running", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T475", "value": "RUNNING"}}], "group": "t4-status-03", "kind": "positive", "tags": ["id_form"]}
+{"query": "T476 running", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T476", "value": "RUNNING"}}], "group": "t4-status-03", "kind": "positive", "tags": ["short"]}
+{"query": "move T480 back to draft", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T480", "value": "DRAFT"}}], "group": "t4-status-04", "kind": "positive", "tags": ["short"]}
+{"query": "unapprove T481", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T481", "value": "DRAFT"}}], "group": "t4-status-04", "kind": "positive", "tags": ["slang"]}
+{"query": "put T482 back to draft", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T482", "value": "DRAFT"}}], "group": "t4-status-04", "kind": "positive", "tags": ["voice"]}
+{"query": "reset T483 to draft", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T483", "value": "DRAFT"}}], "group": "t4-status-04", "kind": "positive", "tags": ["short"]}
+{"query": "T484 draft", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T484", "value": "DRAFT"}}], "group": "t4-status-04", "kind": "positive", "tags": ["short"]}
+{"query": "mark T490 approved", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T490", "value": "APPROVED"}}], "group": "t4-status-05", "kind": "positive", "tags": ["short"]}
+{"query": "set T491 to approved", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T491", "value": "APPROVED"}}], "group": "t4-status-05", "kind": "positive", "tags": ["short"]}
+{"query": "T492 status to approved", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T492", "value": "APPROVED"}}], "group": "t4-status-05", "kind": "positive", "tags": ["short"]}
+{"query": "change T494 to approved pls", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T494", "value": "APPROVED"}}], "group": "t4-status-05", "kind": "positive", "tags": ["typo"]}
+{"query": "status T493 approved", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "status", "id": "T493", "value": "APPROVED"}}], "group": "t4-status-05", "kind": "positive", "tags": ["short"]}
+{"query": "set priority of T471 to P1", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T471", "value": "priority=P1"}}], "group": "t4-set-01", "kind": "positive", "tags": ["short"]}
+{"query": "T471 priority p1", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T471", "value": "priority=P1"}}], "group": "t4-set-01", "kind": "positive", "tags": ["slang"]}
+{"query": "bump T472 to P1", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T472", "value": "priority=P1"}}], "group": "t4-set-01", "kind": "positive", "tags": ["short"]}
+{"query": "make T473 priority one", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T473", "value": "priority=P1"}}], "group": "t4-set-01", "kind": "positive", "tags": ["voice"]}
+{"query": "raise T474 to P1 priority", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T474", "value": "priority=P1"}}], "group": "t4-set-01", "kind": "positive", "tags": ["long"]}
+{"query": "set priority of T480 to P0", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T480", "value": "priority=P0"}}], "group": "t4-set-02", "kind": "positive", "tags": ["short"]}
+{"query": "T481 to p0", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T481", "value": "priority=P0"}}], "group": "t4-set-02", "kind": "positive", "tags": ["slang"]}
+{"query": "T482 priority P0", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T482", "value": "priority=P0"}}], "group": "t4-set-02", "kind": "positive", "tags": ["short"]}
+{"query": "priority of T483 is P0 now", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T483", "value": "priority=P0"}}], "group": "t4-set-02", "kind": "positive", "tags": ["voice"]}
+{"query": "bump t484 up to P0", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T484", "value": "priority=P0"}}], "group": "t4-set-02", "kind": "positive", "tags": ["id_form"]}
+{"query": "set T490 priority to P2", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T490", "value": "priority=P2"}}], "group": "t4-set-03", "kind": "positive", "tags": ["short"]}
+{"query": "T491 priority p2", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T491", "value": "priority=P2"}}], "group": "t4-set-03", "kind": "positive", "tags": ["slang"]}
+{"query": "make T492 P2", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T492", "value": "priority=P2"}}], "group": "t4-set-03", "kind": "positive", "tags": ["short"]}
+{"query": "lower T493 to P2", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T493", "value": "priority=P2"}}], "group": "t4-set-03", "kind": "positive", "tags": ["voice"]}
+{"query": "priority of T494 to P2", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T494", "value": "priority=P2"}}], "group": "t4-set-03", "kind": "positive", "tags": ["short"]}
+{"query": "set priority of T500 to P3", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T500", "value": "priority=P3"}}], "group": "t4-set-04", "kind": "positive", "tags": ["short"]}
+{"query": "T501 priority p3", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T501", "value": "priority=P3"}}], "group": "t4-set-04", "kind": "positive", "tags": ["slang"]}
+{"query": "lower T502 to P3", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T502", "value": "priority=P3"}}], "group": "t4-set-04", "kind": "positive", "tags": ["short"]}
+{"query": "put T503 on P3 priority", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T503", "value": "priority=P3"}}], "group": "t4-set-04", "kind": "positive", "tags": ["voice"]}
+{"query": "priority P3 for T504", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T504", "value": "priority=P3"}}], "group": "t4-set-04", "kind": "positive", "tags": ["short", "typo"]}
+{"query": "set T610 priority P1", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T610", "value": "priority=P1"}}], "group": "t4-set-05", "kind": "positive", "tags": ["short"]}
+{"query": "T611 p1", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T611", "value": "priority=P1"}}], "group": "t4-set-05", "kind": "positive", "tags": ["slang"]}
+{"query": "bump T612 to P1 please", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T612", "value": "priority=P1"}}], "group": "t4-set-05", "kind": "positive", "tags": ["voice"]}
+{"query": "priority of T613 should be P1", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T613", "value": "priority=P1"}}], "group": "t4-set-05", "kind": "positive", "tags": ["long"]}
+{"query": "make T614 P1", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "set", "id": "T614", "value": "priority=P1"}}], "group": "t4-set-05", "kind": "positive", "tags": ["short"]}
+{"query": "add a card for the art room", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "the art room"}}], "group": "t4-add-01", "kind": "positive", "tags": ["short"]}
+{"query": "new card: the art room", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "the art room"}}], "group": "t4-add-01", "kind": "positive", "tags": ["short"]}
+{"query": "make a card called the art room", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "the art room"}}], "group": "t4-add-01", "kind": "positive", "tags": ["voice"]}
+{"query": "queue a card for the art room", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "the art room"}}], "group": "t4-add-01", "kind": "positive", "tags": ["slang"]}
+{"query": "add the art room card", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "the art room"}}], "group": "t4-add-01", "kind": "positive", "tags": ["short"]}
+{"query": "add a card for the portfolio site", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "portfolio site"}}], "group": "t4-add-02", "kind": "positive", "tags": ["short"]}
+{"query": "new card portfolio site", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "portfolio site"}}], "group": "t4-add-02", "kind": "positive", "tags": ["short"]}
+{"query": "make a card called portfolio site", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "portfolio site"}}], "group": "t4-add-02", "kind": "positive", "tags": ["voice"]}
+{"query": "add portfolio site to the queue", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "portfolio site"}}], "group": "t4-add-02", "kind": "positive", "tags": ["short"]}
+{"query": "add a card: portfolio site", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "portfolio site"}}], "group": "t4-add-02", "kind": "positive", "tags": ["typo"]}
+{"query": "add a card for press kit", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "press kit"}}], "group": "t4-add-03", "kind": "positive", "tags": ["short"]}
+{"query": "new card, press kit", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "press kit"}}], "group": "t4-add-03", "kind": "positive", "tags": ["short"]}
+{"query": "queue a press kit card", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "press kit"}}], "group": "t4-add-03", "kind": "positive", "tags": ["slang"]}
+{"query": "add press kit as a card", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "press kit"}}], "group": "t4-add-03", "kind": "positive", "tags": ["voice"]}
+{"query": "put press kit in the queue", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "press kit"}}], "group": "t4-add-03", "kind": "positive", "tags": ["short"]}
+{"query": "add a card for ios build fix", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "ios build fix"}}], "group": "t4-add-04", "kind": "positive", "tags": ["short"]}
+{"query": "new card: ios build fix", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "ios build fix"}}], "group": "t4-add-04", "kind": "positive", "tags": ["short"]}
+{"query": "make a card called ios build fix", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "ios build fix"}}], "group": "t4-add-04", "kind": "positive", "tags": ["voice"]}
+{"query": "queue ios build fix", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "ios build fix"}}], "group": "t4-add-04", "kind": "positive", "tags": ["slang"]}
+{"query": "add ios build fix to queue", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "ios build fix"}}], "group": "t4-add-04", "kind": "positive", "tags": ["typo"]}
+{"query": "add a card to call the printer", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "call the printer"}}], "group": "t4-add-05", "kind": "positive", "tags": ["short"]}
+{"query": "new card: call the printer", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "call the printer"}}], "group": "t4-add-05", "kind": "positive", "tags": ["short"]}
+{"query": "make a card called call the printer", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "call the printer"}}], "group": "t4-add-05", "kind": "positive", "tags": ["voice"]}
+{"query": "queue call the printer", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "call the printer"}}], "group": "t4-add-05", "kind": "positive", "tags": ["slang"]}
+{"query": "add call the printer to the queue", "answers": [{"name": "propose_queue_command", "arguments": {"sub": "add", "value": "call the printer"}}], "group": "t4-add-05", "kind": "positive", "tags": ["short"]}
+{"query": "approve", "answers": [], "group": "t4-missing-01", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "approve it", "answers": [], "group": "t4-missing-01", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "approve that one", "answers": [], "group": "t4-missing-01", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["voice"]}
+{"query": "ok approve", "answers": [], "group": "t4-missing-01", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["slang"]}
+{"query": "greenlight it", "answers": [], "group": "t4-missing-01", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["slang"]}
+{"query": "mark done", "answers": [], "group": "t4-missing-02", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "mark it done", "answers": [], "group": "t4-missing-02", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "mark that done", "answers": [], "group": "t4-missing-02", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["voice"]}
+{"query": "set it to done", "answers": [], "group": "t4-missing-02", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "close it as done", "answers": [], "group": "t4-missing-02", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["voice"]}
+{"query": "block it", "answers": [], "group": "t4-missing-03", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "block", "answers": [], "group": "t4-missing-03", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "block that one", "answers": [], "group": "t4-missing-03", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["voice"]}
+{"query": "put it on blocked", "answers": [], "group": "t4-missing-03", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["long"]}
+{"query": "mark it blocked", "answers": [], "group": "t4-missing-03", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "set T471", "answers": [], "group": "t4-missing-04", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short", "id_form"]}
+{"query": "set T482 priority", "answers": [], "group": "t4-missing-04", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "set T490", "answers": [], "group": "t4-missing-04", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "set priority for T500", "answers": [], "group": "t4-missing-04", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["voice"]}
+{"query": "change T503", "answers": [], "group": "t4-missing-04", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "add a card", "answers": [], "group": "t4-missing-05", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "add card", "answers": [], "group": "t4-missing-05", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "new card", "answers": [], "group": "t4-missing-05", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "make a new card", "answers": [], "group": "t4-missing-05", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["voice"]}
+{"query": "queue a card", "answers": [], "group": "t4-missing-05", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["slang"]}
+{"query": "status T471", "answers": [], "group": "t4-missing-06", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short", "id_form"]}
+{"query": "T472 status", "answers": [], "group": "t4-missing-06", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "set status of T473", "answers": [], "group": "t4-missing-06", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["voice"]}
+{"query": "change T474 status", "answers": [], "group": "t4-missing-06", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "mark T475", "answers": [], "group": "t4-missing-06", "kind": "missing_arg", "target_tool": "propose_queue_command", "tags": ["short"]}
+{"query": "delete T433", "answers": [], "group": "t4-nearmiss-01", "kind": "nearmiss", "tags": ["short"]}
+{"query": "get rid of T434 for good", "answers": [], "group": "t4-nearmiss-01", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "remove T435 from the queue", "answers": [], "group": "t4-nearmiss-01", "kind": "nearmiss", "tags": ["short"]}
+{"query": "kill T436 off the queue", "answers": [], "group": "t4-nearmiss-01", "kind": "nearmiss", "tags": ["slang"]}
+{"query": "trash the card T437", "answers": [], "group": "t4-nearmiss-01", "kind": "nearmiss", "tags": ["slang"]}
+{"query": "archive T440", "answers": [], "group": "t4-nearmiss-02", "kind": "nearmiss", "tags": ["short"]}
+{"query": "archive all done cards", "answers": [], "group": "t4-nearmiss-02", "kind": "nearmiss", "tags": ["short"]}
+{"query": "archive the old kids-play cards", "answers": [], "group": "t4-nearmiss-02", "kind": "nearmiss", "tags": ["long"]}
+{"query": "put T441 in the archive", "answers": [], "group": "t4-nearmiss-02", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "archive everything that is DONE", "answers": [], "group": "t4-nearmiss-02", "kind": "nearmiss", "tags": ["short"]}
+{"query": "rename T450 to billing page", "answers": [], "group": "t4-nearmiss-03", "kind": "nearmiss", "tags": ["short"]}
+{"query": "merge T460 into T461", "answers": [], "group": "t4-nearmiss-03", "kind": "nearmiss", "tags": ["short"]}
+{"query": "merge the two librosa cards", "answers": [], "group": "t4-nearmiss-03", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "rename project vakund to vakund-v2", "answers": [], "group": "t4-nearmiss-03", "kind": "nearmiss", "tags": ["long"]}
+{"query": "combine T462 and T463 into one card", "answers": [], "group": "t4-nearmiss-03", "kind": "nearmiss", "tags": ["long"]}
+{"query": "run the queue", "answers": [], "group": "t4-nearmiss-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "run all approved cards now", "answers": [], "group": "t4-nearmiss-04", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "start the build", "answers": [], "group": "t4-nearmiss-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "build the app now", "answers": [], "group": "t4-nearmiss-04", "kind": "nearmiss", "tags": ["short"]}
+{"query": "run the tests for creators house", "answers": [], "group": "t4-nearmiss-04", "kind": "nearmiss", "tags": ["long"]}
+{"query": "approve T12 and T13", "answers": [], "group": "t4-nearmiss-05", "kind": "nearmiss", "tags": ["short"]}
+{"query": "approve both T20 and T21", "answers": [], "group": "t4-nearmiss-05", "kind": "nearmiss", "tags": ["voice"]}
+{"query": "approve T30, T31 and T32", "answers": [], "group": "t4-nearmiss-05", "kind": "nearmiss", "tags": ["long"]}
+{"query": "mark T50 and T51 done", "answers": [], "group": "t4-nearmiss-05", "kind": "nearmiss", "tags": ["short"]}
+{"query": "greenlight T60 T61", "answers": [], "group": "t4-nearmiss-05", "kind": "nearmiss", "tags": ["slang"]}
+{"query": "push it", "answers": [], "group": "t4-nearmiss-06", "kind": "nearmiss", "tags": ["short"]}
+{"query": "push it live", "answers": [], "group": "t4-nearmiss-06", "kind": "nearmiss", "tags": ["short"]}
+{"query": "commit these changes", "answers": [], "group": "t4-nearmiss-06", "kind": "nearmiss", "tags": ["short"]}
+{"query": "commit and push everything", "answers": [], "group": "t4-nearmiss-06", "kind": "nearmiss", "tags": ["short"]}
+{"query": "deploy the vidanta site", "answers": [], "group": "t4-nearmiss-06", "kind": "nearmiss", "tags": ["long"]}

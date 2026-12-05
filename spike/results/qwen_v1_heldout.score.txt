@@ -1,0 +1,20 @@
+== actions: qwen_v1_heldout ==
+  metric                         k/n   prop  95% CI
+  exact_call_acc             31/33   0.939  [0.804, 0.983]
+  tool_name_acc              32/33   0.970  [0.847, 0.995]
+  arg_exact_given_name       31/32   0.969  [0.843, 0.994]
+  offtopic_rejection         48/72   0.667  [0.552, 0.765]
+  false_rejection             1/33   0.030  [0.005, 0.153]
+  parse_failure               0/105  0.000  [0.000, 0.035]
+  by_kind (rejection):
+  missing_arg                 5/28   0.179  [0.079, 0.356]
+  nearmiss                   27/28   0.964  [0.823, 0.994]
+  offtopic                   16/16   1.000  [0.806, 1.000]
+  by_tag (exact_call_acc):
+  label_wording               9/9    1.000  [0.701, 1.000]
+  long                        3/3    1.000  [0.438, 1.000]
+  short                       6/6    1.000  [0.610, 1.000]
+  slang                       8/9    0.889  [0.565, 0.980]
+  typo                        2/2    1.000  [0.342, 1.000]
+  voice                       6/7    0.857  [0.487, 0.974]
+  latency_ms: n=105 median=895.6 p95=1103.0 (nearest-rank)

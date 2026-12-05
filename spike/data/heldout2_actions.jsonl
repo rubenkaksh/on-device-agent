@@ -1,0 +1,240 @@
+{"query": "open the second one", "answers": [], "group": "h2o-ma-01", "kind": "missing_arg", "tags": ["ordinal", "short"]}
+{"query": "that one from before, pull it up again", "answers": [], "group": "h2o-ma-02", "kind": "missing_arg", "tags": ["reference"]}
+{"query": "my best earner, open it", "answers": [], "group": "h2o-ma-03", "kind": "missing_arg", "tags": ["superlative", "short"]}
+{"query": "go into whichever one paid the most last month", "answers": [], "group": "h2o-ma-04", "kind": "missing_arg", "tags": ["superlative"]}
+{"query": "uh open the one i clicked yesterday", "answers": [], "group": "h2o-ma-05", "kind": "missing_arg", "tags": ["voice", "reference"]}
+{"query": "highlight the boring ones", "answers": [], "group": "h2o-ma-06", "kind": "missing_arg", "tags": ["plural", "short"]}
+{"query": "show me the ones that are doing badly and highlight them", "answers": [], "group": "h2o-ma-07", "kind": "missing_arg", "tags": ["plural", "mixed_verbs"]}
+{"query": "the top one, open that", "answers": [], "group": "h2o-ma-08", "kind": "missing_arg", "tags": ["superlative", "short"]}
+{"query": "open my worst performing one", "answers": [], "group": "h2o-ma-09", "kind": "missing_arg", "tags": ["superlative"]}
+{"query": "highlight the group most like the last thing we looked at", "answers": [], "group": "h2o-ma-10", "kind": "missing_arg", "tags": ["reference", "long"]}
+{"query": "do the same thing as before but for the other one", "answers": [], "group": "h2o-ma-11", "kind": "missing_arg", "tags": ["reference", "long"]}
+{"query": "open whichever one is biggest", "answers": [], "group": "h2o-ma-12", "kind": "missing_arg", "tags": ["superlative"]}
+{"query": "pull up the one with the typo in its name", "answers": [], "group": "h2o-ma-13", "kind": "missing_arg", "tags": ["description", "typo"]}
+{"query": "open it", "answers": [], "group": "h2o-ma-14", "kind": "missing_arg", "tags": ["pronoun", "short"]}
+{"query": "highlight those", "answers": [], "group": "h2o-ma-15", "kind": "missing_arg", "tags": ["pronoun", "short"]}
+{"query": "can u highlight the thing i was just looking at", "answers": [], "group": "h2o-ma-16", "kind": "missing_arg", "tags": ["reference", "slang"]}
+{"query": "open the one at the bottom of the wheel", "answers": [], "group": "h2o-ma-17", "kind": "missing_arg", "tags": ["description"]}
+{"query": "the one on the far left, open that please", "answers": [], "group": "h2o-ma-18", "kind": "missing_arg", "tags": ["description"]}
+{"query": "the newest one you added to my chart, open that", "answers": [], "group": "h2o-ma-19", "kind": "missing_arg", "tags": ["reference"]}
+{"query": "go to the second to last one", "answers": [], "group": "h2o-ma-20", "kind": "missing_arg", "tags": ["ordinal", "short"]}
+{"query": "highlight the ones i told you about earlier", "answers": [], "group": "h2o-ma-21", "kind": "missing_arg", "tags": ["plural", "reference"]}
+{"query": "open the one i didn't look at yet", "answers": [], "group": "h2o-ma-22", "kind": "missing_arg", "tags": ["description"]}
+{"query": "highlight everything that isn't the big one", "answers": [], "group": "h2o-ma-23", "kind": "missing_arg", "tags": ["plural", "negation"]}
+{"query": "show the smallest slice", "answers": [], "group": "h2o-ma-24", "kind": "missing_arg", "tags": ["superlative", "short"]}
+{"query": "open the slice right after the big one", "answers": [], "group": "h2o-ma-25", "kind": "missing_arg", "tags": ["ordinal"]}
+{"query": "the one i always check first, open it", "answers": [], "group": "h2o-ma-26", "kind": "missing_arg", "tags": ["description"]}
+{"query": "highlight the thing from last week", "answers": [], "group": "h2o-ma-27", "kind": "missing_arg", "tags": ["reference"]}
+{"query": "open whichever one had the spike in november", "answers": [], "group": "h2o-ma-28", "kind": "missing_arg", "tags": ["description"]}
+{"query": "highlight a bunch of them, the usual ones", "answers": [], "group": "h2o-ma-29", "kind": "missing_arg", "tags": ["plural", "reference"]}
+{"query": "open the one you showed me before lunch", "answers": [], "group": "h2o-ma-30", "kind": "missing_arg", "tags": ["reference", "long"]}
+{"query": "pull up number four", "answers": [], "group": "h2o-ma-31", "kind": "missing_arg", "tags": ["ordinal", "short"]}
+{"query": "open number seven", "answers": [], "group": "h2o-ma-32", "kind": "missing_arg", "tags": ["ordinal", "short"]}
+{"query": "highlight the two that are tied", "answers": [], "group": "h2o-ma-33", "kind": "missing_arg", "tags": ["plural"]}
+{"query": "open one, any one, i'm bored", "answers": [], "group": "h2o-ma-34", "kind": "missing_arg", "tags": ["voice", "casual"]}
+{"query": "the middle one, open it up", "answers": [], "group": "h2o-ma-35", "kind": "missing_arg", "tags": ["ordinal"]}
+{"query": "open the one that matches my mood right now", "answers": [], "group": "h2o-ma-36", "kind": "missing_arg", "tags": ["description", "long"]}
+{"query": "highlight the high earners", "answers": [], "group": "h2o-ma-37", "kind": "missing_arg", "tags": ["plural", "short"]}
+{"query": "open the one with the blue wedge", "answers": [], "group": "h2o-ma-38", "kind": "missing_arg", "tags": ["description"]}
+{"query": "highlight the ones my accountant asked about", "answers": [], "group": "h2o-ma-39", "kind": "missing_arg", "tags": ["plural", "reference"]}
+{"query": "open the one the last person asked about", "answers": [], "group": "h2o-ma-40", "kind": "missing_arg", "tags": ["reference"]}
+{"query": "highlight the lot we flagged in the morning", "answers": [], "group": "h2o-ma-41", "kind": "missing_arg", "tags": ["reference", "plural"]}
+{"query": "open the one again", "answers": [], "group": "h2o-ma-42", "kind": "missing_arg", "tags": ["pronoun", "short"]}
+{"query": "highlight whatever you think is most interesting", "answers": [], "group": "h2o-ma-43", "kind": "missing_arg", "tags": ["superlative", "long"]}
+{"query": "go to the wedge that's shaped weird", "answers": [], "group": "h2o-ma-44", "kind": "missing_arg", "tags": ["description", "informal"]}
+{"query": "the one in the top right, open", "answers": [], "group": "h2o-ma-45", "kind": "missing_arg", "tags": ["description", "short"]}
+{"query": "open the thing i was looking at before the refresh", "answers": [], "group": "h2o-ma-46", "kind": "missing_arg", "tags": ["reference", "long"]}
+{"query": "highlight the cluster of small ones", "answers": [], "group": "h2o-ma-47", "kind": "missing_arg", "tags": ["plural", "description"]}
+{"query": "open the biggest slice of the pie", "answers": [], "group": "h2o-ma-48", "kind": "missing_arg", "tags": ["superlative"]}
+{"query": "open my second best one", "answers": [], "group": "h2o-ma-49", "kind": "missing_arg", "tags": ["ordinal", "superlative"]}
+{"query": "highlight the one group that pays on time", "answers": [], "group": "h2o-ma-50", "kind": "missing_arg", "tags": ["description"]}
+{"query": "highlight the ones with no growth", "answers": [], "group": "h2o-ma-51", "kind": "missing_arg", "tags": ["plural", "description"]}
+{"query": "open the one from my list of three", "answers": [], "group": "h2o-ma-52", "kind": "missing_arg", "tags": ["reference"]}
+{"query": "highlight both of the ones from earlier", "answers": [], "group": "h2o-ma-53", "kind": "missing_arg", "tags": ["plural", "reference"]}
+{"query": "open the one i pinned", "answers": [], "group": "h2o-ma-54", "kind": "missing_arg", "tags": ["reference", "short"]}
+{"query": "go to the one that was red yesterday", "answers": [], "group": "h2o-ma-55", "kind": "missing_arg", "tags": ["description", "reference"]}
+{"query": "open them all one by one", "answers": [], "group": "h2o-ma-56", "kind": "missing_arg", "tags": ["plural"]}
+{"query": "open the one that paid out late", "answers": [], "group": "h2o-ma-57", "kind": "missing_arg", "tags": ["description"]}
+{"query": "highlight the stuff we discussed, the group we talked about", "answers": [], "group": "h2o-ma-58", "kind": "missing_arg", "tags": ["reference", "long"]}
+{"query": "yo open the one i was complaining about", "answers": [], "group": "h2o-ma-59", "kind": "missing_arg", "tags": ["slang", "reference"]}
+{"query": "please highlight the plural group i asked about before", "answers": [], "group": "h2o-ma-60", "kind": "missing_arg", "tags": ["plural", "reference"]}
+{"query": "open the lowest one", "answers": [], "group": "h2o-ma-61", "kind": "missing_arg", "tags": ["superlative", "short"]}
+{"query": "highlight the earners that have more than one source", "answers": [], "group": "h2o-ma-62", "kind": "missing_arg", "tags": ["plural", "description"]}
+{"query": "open the one thing in the middle of the top row", "answers": [], "group": "h2o-ma-63", "kind": "missing_arg", "tags": ["description"]}
+{"query": "open the one we compared last time", "answers": [], "group": "h2o-ma-64", "kind": "missing_arg", "tags": ["reference"]}
+{"query": "highlight my favorite group", "answers": [], "group": "h2o-ma-65", "kind": "missing_arg", "tags": ["superlative", "short"]}
+{"query": "open my favorite one", "answers": [], "group": "h2o-ma-66", "kind": "missing_arg", "tags": ["superlative", "short"]}
+{"query": "highlight the one that changed the most", "answers": [], "group": "h2o-ma-67", "kind": "missing_arg", "tags": ["superlative"]}
+{"query": "open the most recent one with money in it", "answers": [], "group": "h2o-ma-68", "kind": "missing_arg", "tags": ["superlative", "long"]}
+{"query": "highlight the category i opened earlier", "answers": [], "group": "h2o-ma-69", "kind": "missing_arg", "tags": ["reference"]}
+{"query": "open the stream i was on before the last one", "answers": [], "group": "h2o-ma-70", "kind": "missing_arg", "tags": ["reference", "ordinal"]}
+{"query": "highlight the one we talked about in standup", "answers": [], "group": "h2o-ma-71", "kind": "missing_arg", "tags": ["reference"]}
+{"query": "ugh the one i wanted, open it", "answers": [], "group": "h2o-ma-72", "kind": "missing_arg", "tags": ["pronoun", "slang"]}
+{"query": "open whichever one makes me the most money", "answers": [], "group": "h2o-ma-73", "kind": "missing_arg", "tags": ["superlative"]}
+{"query": "highlight the ones that are basically tied with the best", "answers": [], "group": "h2o-ma-74", "kind": "missing_arg", "tags": ["plural", "long"]}
+{"query": "open the one from the first screen", "answers": [], "group": "h2o-ma-75", "kind": "missing_arg", "tags": ["reference", "ordinal"]}
+{"query": "open it or highlight it, whichever works", "answers": [], "group": "h2o-ma-76", "kind": "missing_arg", "tags": ["mixed_verbs", "pronoun"]}
+{"query": "show me that one, highlight or open, you decide", "answers": [], "group": "h2o-ma-77", "kind": "missing_arg", "tags": ["mixed_verbs", "pronoun"]}
+{"query": "highlight the one you think i'd want, or just open it", "answers": [], "group": "h2o-ma-78", "kind": "missing_arg", "tags": ["mixed_verbs", "long"]}
+{"query": "yeah that one that was on top earlier, open or highlight", "answers": [], "group": "h2o-ma-79", "kind": "missing_arg", "tags": ["mixed_verbs", "reference", "voice"]}
+{"query": "the thing you pulled up at the start of our chat, do that", "answers": [], "group": "h2o-ma-80", "kind": "missing_arg", "tags": ["reference", "long"]}
+{"query": "rename the fan support bucket to tips", "answers": [], "group": "h2o-nm-01", "kind": "nearmiss", "tags": ["edit"]}
+{"query": "can you add a new income source for my teaching gigs", "answers": [], "group": "h2o-nm-02", "kind": "nearmiss", "tags": ["add", "long"]}
+{"query": "export my earnings to a spreadsheet", "answers": [], "group": "h2o-nm-03", "kind": "nearmiss", "tags": ["export"]}
+{"query": "email my monthly numbers to my manager", "answers": [], "group": "h2o-nm-04", "kind": "nearmiss", "tags": ["share"]}
+{"query": "share this chart with my bandmate", "answers": [], "group": "h2o-nm-05", "kind": "nearmiss", "tags": ["share", "short"]}
+{"query": "schedule a payout reminder for the first of the month", "answers": [], "group": "h2o-nm-06", "kind": "nearmiss", "tags": ["schedule"]}
+{"query": "forecast what i'll make next quarter", "answers": [], "group": "h2o-nm-07", "kind": "nearmiss", "tags": ["forecast"]}
+{"query": "how much did i make on merch this year", "answers": [], "group": "h2o-nm-08", "kind": "nearmiss", "tags": ["data_question"]}
+{"query": "whats my average monthly spotify take", "answers": [], "group": "h2o-nm-09", "kind": "nearmiss", "tags": ["data_question", "slang"]}
+{"query": "compare my youtube and spotify income in a paragraph", "answers": [], "group": "h2o-nm-10", "kind": "nearmiss", "tags": ["compare_prose", "long"]}
+{"query": "switch my currency to euros", "answers": [], "group": "h2o-nm-11", "kind": "nearmiss", "tags": ["settings"]}
+{"query": "turn on dark mode", "answers": [], "group": "h2o-nm-12", "kind": "nearmiss", "tags": ["settings", "short"]}
+{"query": "undo the last refresh", "answers": [], "group": "h2o-nm-13", "kind": "nearmiss", "tags": ["undo", "short"]}
+{"query": "connect my bandcamp account", "answers": [], "group": "h2o-nm-14", "kind": "nearmiss", "tags": ["connect_account"]}
+{"query": "whats my estimated tax bill", "answers": [], "group": "h2o-nm-15", "kind": "nearmiss", "tags": ["tax", "slang"]}
+{"query": "make an invoice for the sync placement", "answers": [], "group": "h2o-nm-16", "kind": "nearmiss", "tags": ["invoice"]}
+{"query": "set a budget of 500 for gear", "answers": [], "group": "h2o-nm-17", "kind": "nearmiss", "tags": ["budget"]}
+{"query": "turn off notifications for payouts", "answers": [], "group": "h2o-nm-18", "kind": "nearmiss", "tags": ["notifications"]}
+{"query": "remove the brands category from my chart", "answers": [], "group": "h2o-nm-19", "kind": "nearmiss", "tags": ["delete"]}
+{"query": "delete the yearly total", "answers": [], "group": "h2o-nm-20", "kind": "nearmiss", "tags": ["delete", "short"]}
+{"query": "add a goal of 10k for the year", "answers": [], "group": "h2o-nm-21", "kind": "nearmiss", "tags": ["add", "goal"]}
+{"query": "i want to see my income as a pdf", "answers": [], "group": "h2o-nm-22", "kind": "nearmiss", "tags": ["export", "voice"]}
+{"query": "text me whenever a payment lands", "answers": [], "group": "h2o-nm-23", "kind": "nearmiss", "tags": ["notifications"]}
+{"query": "change my password", "answers": [], "group": "h2o-nm-24", "kind": "nearmiss", "tags": ["account", "short"]}
+{"query": "log me out of everything", "answers": [], "group": "h2o-nm-25", "kind": "nearmiss", "tags": ["account", "short"]}
+{"query": "create a new wedge for podcast ads", "answers": [], "group": "h2o-nm-26", "kind": "nearmiss", "tags": ["add"]}
+{"query": "merge commissions into direct sales", "answers": [], "group": "h2o-nm-27", "kind": "nearmiss", "tags": ["edit"]}
+{"query": "what is a rose chart anyway", "answers": [], "group": "h2o-nm-28", "kind": "nearmiss", "tags": ["explain", "casual"]}
+{"query": "how do i hide the chart legend", "answers": [], "group": "h2o-nm-29", "kind": "nearmiss", "tags": ["settings"]}
+{"query": "back up my data to dropbox", "answers": [], "group": "h2o-nm-30", "kind": "nearmiss", "tags": ["export"]}
+{"query": "sort the wedges alphabetically", "answers": [], "group": "h2o-nm-31", "kind": "nearmiss", "tags": ["settings", "terse"]}
+{"query": "round the numbers to whole dollars", "answers": [], "group": "h2o-nm-32", "kind": "nearmiss", "tags": ["settings"]}
+{"query": "flip the chart upside down", "answers": [], "group": "h2o-nm-33", "kind": "nearmiss", "tags": ["view"]}
+{"query": "make the chart bigger", "answers": [], "group": "h2o-nm-34", "kind": "nearmiss", "tags": ["view", "short"]}
+{"query": "zoom in on the pie", "answers": [], "group": "h2o-nm-35", "kind": "nearmiss", "tags": ["view", "short"]}
+{"query": "which stream grew the most since last year", "answers": [], "group": "h2o-nm-36", "kind": "nearmiss", "tags": ["data_question"]}
+{"query": "what was my biggest expense in october", "answers": [], "group": "h2o-nm-37", "kind": "nearmiss", "tags": ["data_question"]}
+{"query": "edit the amount for last tuesdays gig", "answers": [], "group": "h2o-nm-38", "kind": "nearmiss", "tags": ["edit"]}
+{"query": "dispute the youtube payout, spotify underpaid me", "answers": [], "group": "h2o-nm-39", "kind": "nearmiss", "tags": ["dispute", "long"]}
+{"query": "pay my band members from this", "answers": [], "group": "h2o-nm-40", "kind": "nearmiss", "tags": ["payment"]}
+{"query": "withdraw my balance to my bank", "answers": [], "group": "h2o-nm-41", "kind": "nearmiss", "tags": ["payment"]}
+{"query": "transfer 200 to savings", "answers": [], "group": "h2o-nm-42", "kind": "nearmiss", "tags": ["payment", "short"]}
+{"query": "add my ticketing platform as a source", "answers": [], "group": "h2o-nm-43", "kind": "nearmiss", "tags": ["add"]}
+{"query": "make a new dashboard for my label", "answers": [], "group": "h2o-nm-44", "kind": "nearmiss", "tags": ["add"]}
+{"query": "show my tour dates on a calendar", "answers": [], "group": "h2o-nm-45", "kind": "nearmiss", "tags": ["calendar"]}
+{"query": "set up a weekly summary email", "answers": [], "group": "h2o-nm-46", "kind": "nearmiss", "tags": ["schedule", "notifications"]}
+{"query": "print the chart", "answers": [], "group": "h2o-nm-47", "kind": "nearmiss", "tags": ["export", "short"]}
+{"query": "copy my numbers to the clipboard", "answers": [], "group": "h2o-nm-48", "kind": "nearmiss", "tags": ["export"]}
+{"query": "update my profile picture", "answers": [], "group": "h2o-nm-49", "kind": "nearmiss", "tags": ["account"]}
+{"query": "hide my earnings while someone is looking over my shoulder", "answers": [], "group": "h2o-nm-50", "kind": "nearmiss", "tags": ["settings", "long"]}
+{"query": "lock the app with a pin", "answers": [], "group": "h2o-nm-51", "kind": "nearmiss", "tags": ["settings"]}
+{"query": "how do i turn on two factor", "answers": [], "group": "h2o-nm-52", "kind": "nearmiss", "tags": ["account"]}
+{"query": "is my data encrypted", "answers": [], "group": "h2o-nm-53", "kind": "nearmiss", "tags": ["account", "question"]}
+{"query": "will merch sales drop in december", "answers": [], "group": "h2o-nm-54", "kind": "nearmiss", "tags": ["forecast"]}
+{"query": "what would my income look like if i doubled my gigs", "answers": [], "group": "h2o-nm-55", "kind": "nearmiss", "tags": ["forecast", "long"]}
+{"query": "create a goal tracker for sync deals", "answers": [], "group": "h2o-nm-56", "kind": "nearmiss", "tags": ["add", "goal"]}
+{"query": "mark the commissions invoice as paid", "answers": [], "group": "h2o-nm-57", "kind": "nearmiss", "tags": ["invoice"]}
+{"query": "ping me when spotify updates the numbers", "answers": [], "group": "h2o-nm-58", "kind": "nearmiss", "tags": ["notifications", "slang"]}
+{"query": "tag this month as a slow month", "answers": [], "group": "h2o-nm-59", "kind": "nearmiss", "tags": ["edit"]}
+{"query": "add a note to my youtube numbers", "answers": [], "group": "h2o-nm-60", "kind": "nearmiss", "tags": ["edit"]}
+{"query": "star my favorite stream", "answers": [], "group": "h2o-nm-61", "kind": "nearmiss", "tags": ["edit", "short"]}
+{"query": "what's the difference between a royalty and a sync fee", "answers": [], "group": "h2o-nm-62", "kind": "nearmiss", "tags": ["explain"]}
+{"query": "how do i set up stripe for tips", "answers": [], "group": "h2o-nm-63", "kind": "nearmiss", "tags": ["connect_account"]}
+{"query": "cancel my subscription", "answers": [], "group": "h2o-nm-64", "kind": "nearmiss", "tags": ["account", "short"]}
+{"query": "upgrade to pro", "answers": [], "group": "h2o-nm-65", "kind": "nearmiss", "tags": ["account", "short"]}
+{"query": "invite my manager to see the dashboard", "answers": [], "group": "h2o-nm-66", "kind": "nearmiss", "tags": ["share"]}
+{"query": "give my accountant view only access", "answers": [], "group": "h2o-nm-67", "kind": "nearmiss", "tags": ["share", "account"]}
+{"query": "sync my calendar with my gigs", "answers": [], "group": "h2o-nm-68", "kind": "nearmiss", "tags": ["calendar"]}
+{"query": "switch to a bar chart", "answers": [], "group": "h2o-nm-69", "kind": "nearmiss", "tags": ["view", "short"]}
+{"query": "make the text larger", "answers": [], "group": "h2o-nm-70", "kind": "nearmiss", "tags": ["settings", "short"]}
+{"query": "change the wedge colors", "answers": [], "group": "h2o-nm-71", "kind": "nearmiss", "tags": ["settings"]}
+{"query": "rotate the chart ninety degrees", "answers": [], "group": "h2o-nm-72", "kind": "nearmiss", "tags": ["view"]}
+{"query": "save a png snapshot of the chart", "answers": [], "group": "h2o-nm-73", "kind": "nearmiss", "tags": ["export"]}
+{"query": "tell me my revenue trend over the last six months", "answers": [], "group": "h2o-nm-74", "kind": "nearmiss", "tags": ["data_question", "long"]}
+{"query": "did my merch outsell my vinyl", "answers": [], "group": "h2o-nm-75", "kind": "nearmiss", "tags": ["data_question"]}
+{"query": "how much money is in my account right now", "answers": [], "group": "h2o-nm-76", "kind": "nearmiss", "tags": ["data_question"]}
+{"query": "reset my earnings to zero", "answers": [], "group": "h2o-nm-77", "kind": "nearmiss", "tags": ["delete", "destructive"]}
+{"query": "backdate the november payouts", "answers": [], "group": "h2o-nm-78", "kind": "nearmiss", "tags": ["edit"]}
+{"query": "split my youtube money between two bank accounts", "answers": [], "group": "h2o-nm-79", "kind": "nearmiss", "tags": ["payment", "long"]}
+{"query": "what happens to my numbers if i leave the app", "answers": [], "group": "h2o-nm-80", "kind": "nearmiss", "tags": ["account", "question"]}
+{"query": "best way to sear scallops without sticking", "answers": [], "group": "h2o-ot-01", "kind": "offtopic", "tags": ["cooking"]}
+{"query": "who won the 1998 world cup", "answers": [], "group": "h2o-ot-02", "kind": "offtopic", "tags": ["sports", "short"]}
+{"query": "draft a verse about missing a train", "answers": [], "group": "h2o-ot-03", "kind": "offtopic", "tags": ["creative_writing"]}
+{"query": "whats the weather going to be in lisbon tomorrow", "answers": [], "group": "h2o-ot-04", "kind": "offtopic", "tags": ["weather"]}
+{"query": "fix this python indentation error in my script", "answers": [], "group": "h2o-ot-05", "kind": "offtopic", "tags": ["coding"]}
+{"query": "how many calories in a banana", "answers": [], "group": "h2o-ot-06", "kind": "offtopic", "tags": ["health", "short"]}
+{"query": "cheapest month to fly berlin to osaka", "answers": [], "group": "h2o-ot-07", "kind": "offtopic", "tags": ["travel"]}
+{"query": "whats the capital of burkina faso", "answers": [], "group": "h2o-ot-08", "kind": "offtopic", "tags": ["trivia", "short"]}
+{"query": "recommend a good sci fi novel", "answers": [], "group": "h2o-ot-09", "kind": "offtopic", "tags": ["books"]}
+{"query": "why does a dominant seventh want to resolve", "answers": [], "group": "h2o-ot-10", "kind": "offtopic", "tags": ["music_theory"]}
+{"query": "my knee hurts going downhill, any stretches", "answers": [], "group": "h2o-ot-11", "kind": "offtopic", "tags": ["health", "voice"]}
+{"query": "how do i tune a guitar to open g", "answers": [], "group": "h2o-ot-12", "kind": "offtopic", "tags": ["music"]}
+{"query": "whats the offside rule again", "answers": [], "group": "h2o-ot-13", "kind": "offtopic", "tags": ["sports", "short"]}
+{"query": "tips for a first sourdough loaf", "answers": [], "group": "h2o-ot-14", "kind": "offtopic", "tags": ["cooking"]}
+{"query": "translate good morning into swahili", "answers": [], "group": "h2o-ot-15", "kind": "offtopic", "tags": ["language"]}
+{"query": "write a sql query to dedupe rows", "answers": [], "group": "h2o-ot-16", "kind": "offtopic", "tags": ["coding"]}
+{"query": "good name for a golden retriever puppy", "answers": [], "group": "h2o-ot-17", "kind": "offtopic", "tags": ["pets"]}
+{"query": "how to change a bike tire fast", "answers": [], "group": "h2o-ot-18", "kind": "offtopic", "tags": ["repair"]}
+{"query": "when does ojala take the subjunctive", "answers": [], "group": "h2o-ot-19", "kind": "offtopic", "tags": ["language"]}
+{"query": "hey how's your day going", "answers": [], "group": "h2o-ot-20", "kind": "offtopic", "tags": ["small_talk", "casual"]}
+{"query": "top five hikes near denver", "answers": [], "group": "h2o-ot-21", "kind": "offtopic", "tags": ["travel"]}
+{"query": "difference between a sonata and a rondo", "answers": [], "group": "h2o-ot-22", "kind": "offtopic", "tags": ["music_theory"]}
+{"query": "how many players on a cricket team", "answers": [], "group": "h2o-ot-23", "kind": "offtopic", "tags": ["sports", "short"]}
+{"query": "best hotel in kyoto under 150", "answers": [], "group": "h2o-ot-24", "kind": "offtopic", "tags": ["travel"]}
+{"query": "does ibuprofen with food help my stomach", "answers": [], "group": "h2o-ot-25", "kind": "offtopic", "tags": ["health"]}
+{"query": "what year did the berlin wall come down", "answers": [], "group": "h2o-ot-26", "kind": "offtopic", "tags": ["trivia"]}
+{"query": "write a regex for an email address", "answers": [], "group": "h2o-ot-27", "kind": "offtopic", "tags": ["coding"]}
+{"query": "how long to boil an egg for a runny yolk", "answers": [], "group": "h2o-ot-28", "kind": "offtopic", "tags": ["cooking"]}
+{"query": "favourite pizza topping?", "answers": [], "group": "h2o-ot-29", "kind": "offtopic", "tags": ["small_talk", "short"]}
+{"query": "set a timer for twelve minutes", "answers": [], "group": "h2o-ot-30", "kind": "offtopic", "tags": ["other_app", "short"]}
+{"query": "open the calculator app", "answers": [], "group": "h2o-ot-31", "kind": "offtopic", "tags": ["other_app", "short"]}
+{"query": "fix my bash alias that ate my history", "answers": [], "group": "h2o-ot-32", "kind": "offtopic", "tags": ["coding"]}
+{"query": "what key is autumn leaves in", "answers": [], "group": "h2o-ot-33", "kind": "offtopic", "tags": ["music_theory"]}
+{"query": "how many moons does saturn have", "answers": [], "group": "h2o-ot-34", "kind": "offtopic", "tags": ["trivia"]}
+{"query": "who painted the night watch", "answers": [], "group": "h2o-ot-35", "kind": "offtopic", "tags": ["art"]}
+{"query": "how to center a div with css", "answers": [], "group": "h2o-ot-36", "kind": "offtopic", "tags": ["coding"]}
+{"query": "mock interview questions for a barista job", "answers": [], "group": "h2o-ot-37", "kind": "offtopic", "tags": ["career"]}
+{"query": "when to plant tomatoes in zone six", "answers": [], "group": "h2o-ot-38", "kind": "offtopic", "tags": ["gardening"]}
+{"query": "give me a funk bassline in e", "answers": [], "group": "h2o-ot-39", "kind": "offtopic", "tags": ["music"]}
+{"query": "whats a good stretch routine for lower back", "answers": [], "group": "h2o-ot-40", "kind": "offtopic", "tags": ["health"]}
+{"query": "pull up my apple music royalties", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h2o-pos-01", "kind": "positive", "tags": ["label_wording", "voice"]}
+{"query": "spotfy earnings pls", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h2o-pos-02", "kind": "positive", "tags": ["typo", "short"]}
+{"query": "my streaming royalties, the spotify side, show me", "answers": [{"name": "open_stream", "arguments": {"stream_id": "streaming"}}], "group": "h2o-pos-03", "kind": "positive", "tags": ["label_wording", "long"]}
+{"query": "yt adsense numbers please", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h2o-pos-04", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "let me see the youtube wedge", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h2o-pos-05", "kind": "positive", "tags": ["label_wording"]}
+{"query": "adsense money from my channel", "answers": [{"name": "open_stream", "arguments": {"stream_id": "youtube"}}], "group": "h2o-pos-06", "kind": "positive", "tags": ["label_wording"]}
+{"query": "bandcamp / direct sales, open that", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h2o-pos-07", "kind": "positive", "tags": ["label_wording"]}
+{"query": "i wanna see what my bandcamp downloads made", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h2o-pos-08", "kind": "positive", "tags": ["voice", "label_wording"]}
+{"query": "how much did my digital downloads bring in", "answers": [{"name": "open_stream", "arguments": {"stream_id": "direct_sales"}}], "group": "h2o-pos-09", "kind": "positive", "tags": ["slang"]}
+{"query": "gig money, open that one", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h2o-pos-10", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "show me my concerts income", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h2o-pos-11", "kind": "positive", "tags": ["label_wording"]}
+{"query": "upcoming shows money, pull it up", "answers": [{"name": "open_stream", "arguments": {"stream_id": "live"}}], "group": "h2o-pos-12", "kind": "positive", "tags": ["typo"]}
+{"query": "my custom songs earnings", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h2o-pos-13", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "jingle jobs, open them up", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h2o-pos-14", "kind": "positive", "tags": ["slang"]}
+{"query": "commission work, open it", "answers": [{"name": "open_stream", "arguments": {"stream_id": "commissions"}}], "group": "h2o-pos-15", "kind": "positive", "tags": ["label_wording"]}
+{"query": "open collaborations, the features money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h2o-pos-16", "kind": "positive", "tags": ["label_wording"]}
+{"query": "collabs wedge please", "answers": [{"name": "open_stream", "arguments": {"stream_id": "collaborations"}}], "group": "h2o-pos-17", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "sync / licensing, open it", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h2o-pos-18", "kind": "positive", "tags": ["label_wording"]}
+{"query": "placements money, show me", "answers": [{"name": "open_stream", "arguments": {"stream_id": "licensing"}}], "group": "h2o-pos-19", "kind": "positive", "tags": ["slang"]}
+{"query": "merch sales, open it", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h2o-pos-20", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "t shirt and vinyl numbers pls", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h2o-pos-21", "kind": "positive", "tags": ["slang"]}
+{"query": "open my vinyl", "answers": [{"name": "open_stream", "arguments": {"stream_id": "merch"}}], "group": "h2o-pos-22", "kind": "positive", "tags": ["short"]}
+{"query": "fan support, the patreon and tips", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h2o-pos-23", "kind": "positive", "tags": ["label_wording"]}
+{"query": "open my tips and donations stream", "answers": [{"name": "open_stream", "arguments": {"stream_id": "fan_support"}}], "group": "h2o-pos-24", "kind": "positive", "tags": ["label_wording"]}
+{"query": "take me to the sponsorship money", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h2o-pos-25", "kind": "positive", "tags": ["label_wording"]}
+{"query": "brand deal earnings, go", "answers": [{"name": "open_stream", "arguments": {"stream_id": "brands"}}], "group": "h2o-pos-26", "kind": "positive", "tags": ["slang", "short"]}
+{"query": "highlight the stream category", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2o-pos-27", "kind": "positive", "tags": ["label_wording", "short"]}
+{"query": "light up the streaming and youtube group", "answers": [{"name": "highlight_category", "arguments": {"category": "stream"}}], "group": "h2o-pos-28", "kind": "positive", "tags": ["label_wording"]}
+{"query": "highlight network income", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2o-pos-29", "kind": "positive", "tags": ["short"]}
+{"query": "light up the network group pls", "answers": [{"name": "highlight_category", "arguments": {"category": "network"}}], "group": "h2o-pos-30", "kind": "positive", "tags": ["slang", "typo"]}
+{"query": "show product sales only, highlight them", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2o-pos-31", "kind": "positive", "tags": ["label_wording"]}
+{"query": "highlight the merch and bandcamp side", "answers": [{"name": "highlight_category", "arguments": {"category": "products"}}], "group": "h2o-pos-32", "kind": "positive", "tags": ["label_wording"]}
+{"query": "highlight commissions and brand deals", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2o-pos-33", "kind": "positive", "tags": ["label_wording"]}
+{"query": "light up the others group pls", "answers": [{"name": "highlight_category", "arguments": {"category": "others"}}], "group": "h2o-pos-34", "kind": "positive", "tags": ["slang"]}
+{"query": "reload my earnings numbers", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2o-pos-35", "kind": "positive", "tags": ["voice"]}
+{"query": "sync the revenue data again please", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2o-pos-36", "kind": "positive", "tags": ["long"]}
+{"query": "numbers look stale, update them", "answers": [{"name": "refresh_dashboard", "arguments": {}}], "group": "h2o-pos-37", "kind": "positive", "tags": ["short", "casual"]}
+{"query": "take me back home to the full rose chart", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2o-pos-38", "kind": "positive", "tags": ["long"]}
+{"query": "back to the overview", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2o-pos-39", "kind": "positive", "tags": ["short"]}
+{"query": "show me all my income again on the main screen", "answers": [{"name": "open_dashboard", "arguments": {}}], "group": "h2o-pos-40", "kind": "positive", "tags": ["long"]}

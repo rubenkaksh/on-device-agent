@@ -1,0 +1,140 @@
+{"query": "open a room", "answers": [], "group": "t6-open_room-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "open room pls", "answers": [], "group": "t6-open_room-01", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "open_room"}
+{"query": "Open a Room", "answers": [], "group": "t6-open_room-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "can u open a room", "answers": [], "group": "t6-open_room-01", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "take me to one of the rooms", "answers": [], "group": "t6-open_room-02", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "take me somewhere", "answers": [], "group": "t6-open_room-02", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "bring me to a room", "answers": [], "group": "t6-open_room-02", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "take me to a room pls", "answers": [], "group": "t6-open_room-02", "kind": "missing_arg", "tags": ["polite"], "target_tool": "open_room"}
+{"query": "launch the app", "answers": [], "group": "t6-open_room-03", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "launch it", "answers": [], "group": "t6-open_room-03", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "start the app", "answers": [], "group": "t6-open_room-03", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "fire up the app", "answers": [], "group": "t6-open_room-03", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "open the room", "answers": [], "group": "t6-open_room-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "go into a room", "answers": [], "group": "t6-open_room-04", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "enter a room", "answers": [], "group": "t6-open_room-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "open up a room please", "answers": [], "group": "t6-open_room-04", "kind": "missing_arg", "tags": ["polite"], "target_tool": "open_room"}
+{"query": "pick a room and open it", "answers": [], "group": "t6-open_room-05", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "open any room", "answers": [], "group": "t6-open_room-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "opn a room", "answers": [], "group": "t6-open_room-05", "kind": "missing_arg", "tags": ["short", "typo"], "target_tool": "open_room"}
+{"query": "launch a manager", "answers": [], "group": "t6-open_room-06", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "start a manager app", "answers": [], "group": "t6-open_room-06", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "open a manager", "answers": [], "group": "t6-open_room-06", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "show me a room", "answers": [], "group": "t6-open_room-07", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "open my room", "answers": [], "group": "t6-open_room-07", "kind": "missing_arg", "tags": ["short"], "target_tool": "open_room"}
+{"query": "go to my room", "answers": [], "group": "t6-open_room-07", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "open_room"}
+{"query": "show that card", "answers": [], "group": "t6-show_card-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "show that card pls", "answers": [], "group": "t6-show_card-01", "kind": "missing_arg", "tags": ["polite"], "target_tool": "show_card"}
+{"query": "Show that card.", "answers": [], "group": "t6-show_card-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "ok show that card", "answers": [], "group": "t6-show_card-01", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "details please", "answers": [], "group": "t6-show_card-02", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "show_card"}
+{"query": "details pls", "answers": [], "group": "t6-show_card-02", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "show_card"}
+{"query": "need the details", "answers": [], "group": "t6-show_card-02", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "give me the details", "answers": [], "group": "t6-show_card-02", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "open the card", "answers": [], "group": "t6-show_card-03", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "open the card pls", "answers": [], "group": "t6-show_card-03", "kind": "missing_arg", "tags": ["polite"], "target_tool": "show_card"}
+{"query": "opn the card", "answers": [], "group": "t6-show_card-03", "kind": "missing_arg", "tags": ["short", "typo"], "target_tool": "show_card"}
+{"query": "open that card up", "answers": [], "group": "t6-show_card-03", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "what is that task", "answers": [], "group": "t6-show_card-04", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "whats that task", "answers": [], "group": "t6-show_card-04", "kind": "missing_arg", "tags": ["short", "typo"], "target_tool": "show_card"}
+{"query": "what task is that", "answers": [], "group": "t6-show_card-04", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "wat is that task", "answers": [], "group": "t6-show_card-04", "kind": "missing_arg", "tags": ["typo"], "target_tool": "show_card"}
+{"query": "show card", "answers": [], "group": "t6-show_card-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "show the card", "answers": [], "group": "t6-show_card-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "card details", "answers": [], "group": "t6-show_card-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "that card's details", "answers": [], "group": "t6-show_card-06", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "details on that card", "answers": [], "group": "t6-show_card-06", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "info on the card", "answers": [], "group": "t6-show_card-06", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "card info pls", "answers": [], "group": "t6-show_card-06", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "show_card"}
+{"query": "pull up the task", "answers": [], "group": "t6-show_card-07", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "pull up that task", "answers": [], "group": "t6-show_card-07", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "show me the task details", "answers": [], "group": "t6-show_card-07", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "task details?", "answers": [], "group": "t6-show_card-07", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_card"}
+{"query": "full details of it", "answers": [], "group": "t6-show_card-08", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "details for this one", "answers": [], "group": "t6-show_card-08", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "show this card in full", "answers": [], "group": "t6-show_card-08", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_card"}
+{"query": "show the mission", "answers": [], "group": "t6-show_purpose-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "show mission", "answers": [], "group": "t6-show_purpose-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "Show the mission pls", "answers": [], "group": "t6-show_purpose-01", "kind": "missing_arg", "tags": ["polite"], "target_tool": "show_purpose"}
+{"query": "mission?", "answers": [], "group": "t6-show_purpose-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "read the purpose", "answers": [], "group": "t6-show_purpose-02", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "read purpose", "answers": [], "group": "t6-show_purpose-02", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "the purpose pls", "answers": [], "group": "t6-show_purpose-02", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "show_purpose"}
+{"query": "read the purpose doc", "answers": [], "group": "t6-show_purpose-02", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_purpose"}
+{"query": "what is it for", "answers": [], "group": "t6-show_purpose-03", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_purpose"}
+{"query": "what's it for", "answers": [], "group": "t6-show_purpose-03", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "wat is it for", "answers": [], "group": "t6-show_purpose-03", "kind": "missing_arg", "tags": ["typo"], "target_tool": "show_purpose"}
+{"query": "what is this for", "answers": [], "group": "t6-show_purpose-03", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_purpose"}
+{"query": "show the non-goals", "answers": [], "group": "t6-show_purpose-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "non goals", "answers": [], "group": "t6-show_purpose-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "whats out of scope", "answers": [], "group": "t6-show_purpose-04", "kind": "missing_arg", "tags": ["typo"], "target_tool": "show_purpose"}
+{"query": "show the principles", "answers": [], "group": "t6-show_purpose-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "pull up the PRODUCT.md", "answers": [], "group": "t6-show_purpose-05", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "show_purpose"}
+{"query": "PRODUCT.md pls", "answers": [], "group": "t6-show_purpose-05", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "show_purpose"}
+{"query": "show PRODUCT.md", "answers": [], "group": "t6-show_purpose-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "read the PRODUCT.md", "answers": [], "group": "t6-show_purpose-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "show_purpose"}
+{"query": "approve", "answers": [], "group": "t6-propose_queue_command-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "approve pls", "answers": [], "group": "t6-propose_queue_command-01", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "propose_queue_command"}
+{"query": "Approve.", "answers": [], "group": "t6-propose_queue_command-01", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "aprove", "answers": [], "group": "t6-propose_queue_command-01", "kind": "missing_arg", "tags": ["short", "typo"], "target_tool": "propose_queue_command"}
+{"query": "approve that one", "answers": [], "group": "t6-propose_queue_command-02", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "approve it", "answers": [], "group": "t6-propose_queue_command-02", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "approve this card", "answers": [], "group": "t6-propose_queue_command-02", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "ok approve that", "answers": [], "group": "t6-propose_queue_command-02", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "approve the card", "answers": [], "group": "t6-propose_queue_command-03", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "approve the next one", "answers": [], "group": "t6-propose_queue_command-03", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "propose_queue_command"}
+{"query": "approve next", "answers": [], "group": "t6-propose_queue_command-03", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "approve that card pls", "answers": [], "group": "t6-propose_queue_command-03", "kind": "missing_arg", "tags": ["polite"], "target_tool": "propose_queue_command"}
+{"query": "mark done", "answers": [], "group": "t6-propose_queue_command-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "mark it done", "answers": [], "group": "t6-propose_queue_command-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "mark as done", "answers": [], "group": "t6-propose_queue_command-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "mark that done", "answers": [], "group": "t6-propose_queue_command-04", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "set it to blocked", "answers": [], "group": "t6-propose_queue_command-05", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "propose_queue_command"}
+{"query": "block it", "answers": [], "group": "t6-propose_queue_command-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "mark blocked", "answers": [], "group": "t6-propose_queue_command-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "blocked it", "answers": [], "group": "t6-propose_queue_command-05", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "set it to running", "answers": [], "group": "t6-propose_queue_command-06", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "propose_queue_command"}
+{"query": "start it", "answers": [], "group": "t6-propose_queue_command-06", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "mark running", "answers": [], "group": "t6-propose_queue_command-06", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "set to running", "answers": [], "group": "t6-propose_queue_command-06", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "set T402", "answers": [], "group": "t6-propose_queue_command-07", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "set T402 please", "answers": [], "group": "t6-propose_queue_command-07", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "propose_queue_command"}
+{"query": "change T402", "answers": [], "group": "t6-propose_queue_command-07", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "T402 change pls", "answers": [], "group": "t6-propose_queue_command-07", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "propose_queue_command"}
+{"query": "status T230", "answers": [], "group": "t6-propose_queue_command-08", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "T230 status", "answers": [], "group": "t6-propose_queue_command-08", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "set status T230", "answers": [], "group": "t6-propose_queue_command-08", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "status T230 pls", "answers": [], "group": "t6-propose_queue_command-08", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "propose_queue_command"}
+{"query": "set T77 priority", "answers": [], "group": "t6-propose_queue_command-09", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "priority T77", "answers": [], "group": "t6-propose_queue_command-09", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "T77 priority pls", "answers": [], "group": "t6-propose_queue_command-09", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "propose_queue_command"}
+{"query": "bump T77 priority", "answers": [], "group": "t6-propose_queue_command-09", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "move T305", "answers": [], "group": "t6-propose_queue_command-10", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "move T305 along", "answers": [], "group": "t6-propose_queue_command-10", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "change T305", "answers": [], "group": "t6-propose_queue_command-10", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "update T305", "answers": [], "group": "t6-propose_queue_command-10", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "change the priority", "answers": [], "group": "t6-propose_queue_command-11", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "change priority", "answers": [], "group": "t6-propose_queue_command-11", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "set the priority", "answers": [], "group": "t6-propose_queue_command-11", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "priority change pls", "answers": [], "group": "t6-propose_queue_command-11", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": "propose_queue_command"}
+{"query": "add a card", "answers": [], "group": "t6-propose_queue_command-12", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "add card", "answers": [], "group": "t6-propose_queue_command-12", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "new card", "answers": [], "group": "t6-propose_queue_command-12", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "add a card to the queue", "answers": [], "group": "t6-propose_queue_command-13", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "propose_queue_command"}
+{"query": "create a new task card", "answers": [], "group": "t6-propose_queue_command-13", "kind": "missing_arg", "tags": ["fragment"], "target_tool": "propose_queue_command"}
+{"query": "add one card", "answers": [], "group": "t6-propose_queue_command-13", "kind": "missing_arg", "tags": ["short"], "target_tool": "propose_queue_command"}
+{"query": "show me", "answers": [], "group": "t6-null-01", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "show me pls", "answers": [], "group": "t6-null-01", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": null}
+{"query": "Show me.", "answers": [], "group": "t6-null-01", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "show me!", "answers": [], "group": "t6-null-01", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "do it", "answers": [], "group": "t6-null-02", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "do it pls", "answers": [], "group": "t6-null-02", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": null}
+{"query": "just do it", "answers": [], "group": "t6-null-02", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "do it now", "answers": [], "group": "t6-null-02", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "that one", "answers": [], "group": "t6-null-03", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "that one pls", "answers": [], "group": "t6-null-03", "kind": "missing_arg", "tags": ["short", "polite"], "target_tool": null}
+{"query": "this one", "answers": [], "group": "t6-null-03", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "that one.", "answers": [], "group": "t6-null-03", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "go", "answers": [], "group": "t6-null-04", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "go!", "answers": [], "group": "t6-null-04", "kind": "missing_arg", "tags": ["short"], "target_tool": null}
+{"query": "go ahead", "answers": [], "group": "t6-null-04", "kind": "missing_arg", "tags": ["short"], "target_tool": null}

@@ -1,0 +1,21 @@
+== actions: qwen_tuned_test ==
+  metric                         k/n   prop  95% CI
+  exact_call_acc            123/160  0.769  [0.698, 0.827]
+  tool_name_acc             134/160  0.838  [0.773, 0.887]
+  arg_exact_given_name      123/134  0.918  [0.859, 0.954]
+  offtopic_rejection         52/60   0.867  [0.758, 0.931]
+  false_rejection            16/160  0.100  [0.062, 0.156]
+  parse_failure               0/220  0.000  [0.000, 0.017]
+  by_kind (rejection):
+  missing_arg                 3/10   0.300  [0.108, 0.603]
+  nearmiss                   19/20   0.950  [0.764, 0.991]
+  offtopic                   30/30   1.000  [0.886, 1.000]
+  by_tag (exact_call_acc):
+  indirect                   16/36   0.444  [0.295, 0.604]
+  label_wording              17/19   0.895  [0.686, 0.971]
+  short                      35/36   0.972  [0.858, 0.995]
+  slang                      26/37   0.703  [0.542, 0.825]
+  trap                        6/9    0.667  [0.354, 0.879]
+  typo                       29/31   0.935  [0.793, 0.982]
+  voice                      17/20   0.850  [0.640, 0.948]
+  latency_ms: n=220 median=883.7 p95=939.4 (nearest-rank)

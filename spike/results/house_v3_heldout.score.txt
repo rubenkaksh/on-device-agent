@@ -1,0 +1,23 @@
+== actions: house_v3_heldout ==
+  metric                         k/n   prop  95% CI
+  exact_call_acc             36/44   0.818  [0.680, 0.905]
+  tool_name_acc              39/44   0.886  [0.760, 0.950]
+  arg_exact_given_name       36/39   0.923  [0.797, 0.973]
+  offtopic_rejection        159/162  0.981  [0.947, 0.994]
+  false_rejection             5/44   0.114  [0.050, 0.240]
+  parse_failure               0/206  0.000  [0.000, 0.018]
+  by_kind (rejection):
+  missing_arg                51/54   0.944  [0.849, 0.981]
+  nearmiss                   69/69   1.000  [0.947, 1.000]
+  offtopic                   39/39   1.000  [0.910, 1.000]
+  by_tag (exact_call_acc):
+  conversational              7/9    0.778  [0.453, 0.937]
+  id_form                     7/10   0.700  [0.397, 0.892]
+  indirect                    7/9    0.778  [0.453, 0.937]
+  long                       14/17   0.824  [0.590, 0.938]
+  mixed_case                  2/3    0.667  [0.208, 0.939]
+  short                      11/14   0.786  [0.524, 0.924]
+  slang                       9/9    1.000  [0.701, 1.000]
+  typo                        3/6    0.500  [0.188, 0.812]
+  voice                       1/1    1.000  [0.207, 1.000]
+  latency_ms: n=206 median=1467.5 p95=1597.8 (nearest-rank)

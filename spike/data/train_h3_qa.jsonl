@@ -1,0 +1,200 @@
+{"query": "what percent of my income is streaming", "answer_spec": {"type": "stream_share", "stream_id": "streaming"}, "group": "h3-stream_share-01", "kind": "qa"}
+{"query": "uh so what portion of my money is from spotify and stuff, like a share", "answer_spec": {"type": "stream_share", "stream_id": "streaming"}, "group": "h3-stream_share-01", "kind": "qa"}
+{"query": "whats the share of my earnings coming from the Streaming slice", "answer_spec": {"type": "stream_share", "stream_id": "streaming"}, "group": "h3-stream_share-01", "kind": "qa"}
+{"query": "hey how big is streaming as a percent of everything", "answer_spec": {"type": "stream_share", "stream_id": "streaming"}, "group": "h3-stream_share-01", "kind": "qa"}
+{"query": "what share of my total is Bandcamp / Direct Sales", "answer_spec": {"type": "stream_share", "stream_id": "direct_sales"}, "group": "h3-stream_share-02", "kind": "qa"}
+{"query": "percent of my income from bandcamp sales?", "answer_spec": {"type": "stream_share", "stream_id": "direct_sales"}, "group": "h3-stream_share-02", "kind": "qa"}
+{"query": "how big is the direct sales piece as a percentage", "answer_spec": {"type": "stream_share", "stream_id": "direct_sales"}, "group": "h3-stream_share-02", "kind": "qa"}
+{"query": "waht % is bandcamp direct sales out of the total", "answer_spec": {"type": "stream_share", "stream_id": "direct_sales"}, "group": "h3-stream_share-02", "kind": "qa"}
+{"query": "what percentage of my income is collaborations", "answer_spec": {"type": "stream_share", "stream_id": "collaborations"}, "group": "h3-stream_share-03", "kind": "qa"}
+{"query": "collabs share of my total pls", "answer_spec": {"type": "stream_share", "stream_id": "collaborations"}, "group": "h3-stream_share-03", "kind": "qa"}
+{"query": "is collaborations a big chunk, what percent is it", "answer_spec": {"type": "stream_share", "stream_id": "collaborations"}, "group": "h3-stream_share-03", "kind": "qa"}
+{"query": "uh what share do the collaborations make up", "answer_spec": {"type": "stream_share", "stream_id": "collaborations"}, "group": "h3-stream_share-03", "kind": "qa"}
+{"query": "what share of my money is Brand Partnerships", "answer_spec": {"type": "stream_share", "stream_id": "brands"}, "group": "h3-stream_share-04", "kind": "qa"}
+{"query": "brand deals, what percent of total is that", "answer_spec": {"type": "stream_share", "stream_id": "brands"}, "group": "h3-stream_share-04", "kind": "qa"}
+{"query": "percentage from brand partnerships lol", "answer_spec": {"type": "stream_share", "stream_id": "brands"}, "group": "h3-stream_share-04", "kind": "qa"}
+{"query": "how much of my overall is the brands slice in percent", "answer_spec": {"type": "stream_share", "stream_id": "brands"}, "group": "h3-stream_share-04", "kind": "qa"}
+{"query": "what share is my patreon money", "answer_spec": {"type": "stream_share", "stream_id": "fan_support"}, "group": "h3-stream_share-05", "kind": "qa"}
+{"query": "fan support as a percentage of everything", "answer_spec": {"type": "stream_share", "stream_id": "fan_support"}, "group": "h3-stream_share-05", "kind": "qa"}
+{"query": "what percent does fan support make up of my income", "answer_spec": {"type": "stream_share", "stream_id": "fan_support"}, "group": "h3-stream_share-05", "kind": "qa"}
+{"query": "pateron share of my total, percent", "answer_spec": {"type": "stream_share", "stream_id": "fan_support"}, "group": "h3-stream_share-05", "kind": "qa"}
+{"query": "how much did youtube revenue bring in", "answer_spec": {"type": "stream_amount", "stream_id": "youtube"}, "group": "h3-stream_amount-01", "kind": "qa"}
+{"query": "yt money total pls", "answer_spec": {"type": "stream_amount", "stream_id": "youtube"}, "group": "h3-stream_amount-01", "kind": "qa"}
+{"query": "what did youtube pay me", "answer_spec": {"type": "stream_amount", "stream_id": "youtube"}, "group": "h3-stream_amount-01", "kind": "qa"}
+{"query": "hey so how much is the YouTube Revenue number", "answer_spec": {"type": "stream_amount", "stream_id": "youtube"}, "group": "h3-stream_amount-01", "kind": "qa"}
+{"query": "how much did my gigs make", "answer_spec": {"type": "stream_amount", "stream_id": "live"}, "group": "h3-stream_amount-02", "kind": "qa"}
+{"query": "live performances, how much money", "answer_spec": {"type": "stream_amount", "stream_id": "live"}, "group": "h3-stream_amount-02", "kind": "qa"}
+{"query": "uh what did the live shows bring in total", "answer_spec": {"type": "stream_amount", "stream_id": "live"}, "group": "h3-stream_amount-02", "kind": "qa"}
+{"query": "how much came from live perfomances", "answer_spec": {"type": "stream_amount", "stream_id": "live"}, "group": "h3-stream_amount-02", "kind": "qa"}
+{"query": "how much from licensing sync", "answer_spec": {"type": "stream_amount", "stream_id": "licensing"}, "group": "h3-stream_amount-03", "kind": "qa"}
+{"query": "Licensing / Sync total", "answer_spec": {"type": "stream_amount", "stream_id": "licensing"}, "group": "h3-stream_amount-03", "kind": "qa"}
+{"query": "whats my sync money", "answer_spec": {"type": "stream_amount", "stream_id": "licensing"}, "group": "h3-stream_amount-03", "kind": "qa"}
+{"query": "how much did sync placements pay out", "answer_spec": {"type": "stream_amount", "stream_id": "licensing"}, "group": "h3-stream_amount-03", "kind": "qa"}
+{"query": "how much from commissioned music", "answer_spec": {"type": "stream_amount", "stream_id": "commissions"}, "group": "h3-stream_amount-04", "kind": "qa"}
+{"query": "what did the commissions earn me", "answer_spec": {"type": "stream_amount", "stream_id": "commissions"}, "group": "h3-stream_amount-04", "kind": "qa"}
+{"query": "commission money, how much", "answer_spec": {"type": "stream_amount", "stream_id": "commissions"}, "group": "h3-stream_amount-04", "kind": "qa"}
+{"query": "uh how much did commissioned music pay", "answer_spec": {"type": "stream_amount", "stream_id": "commissions"}, "group": "h3-stream_amount-04", "kind": "qa"}
+{"query": "how much did merch sell for", "answer_spec": {"type": "stream_amount", "stream_id": "merch"}, "group": "h3-stream_amount-05", "kind": "qa"}
+{"query": "merchandise total money pls", "answer_spec": {"type": "stream_amount", "stream_id": "merch"}, "group": "h3-stream_amount-05", "kind": "qa"}
+{"query": "what did my merch make", "answer_spec": {"type": "stream_amount", "stream_id": "merch"}, "group": "h3-stream_amount-05", "kind": "qa"}
+{"query": "how much came in from merchandise", "answer_spec": {"type": "stream_amount", "stream_id": "merch"}, "group": "h3-stream_amount-05", "kind": "qa"}
+{"query": "how much is the stream category worth", "answer_spec": {"type": "category_total", "category": "stream"}, "group": "h3-category_total-01", "kind": "qa"}
+{"query": "total for the Stream category", "answer_spec": {"type": "category_total", "category": "stream"}, "group": "h3-category_total-01", "kind": "qa"}
+{"query": "what's all my stream-category money together", "answer_spec": {"type": "category_total", "category": "stream"}, "group": "h3-category_total-01", "kind": "qa"}
+{"query": "uh how much is everything in the stream category", "answer_spec": {"type": "category_total", "category": "stream"}, "group": "h3-category_total-01", "kind": "qa"}
+{"query": "how much is the network category", "answer_spec": {"type": "category_total", "category": "network"}, "group": "h3-category_total-02", "kind": "qa"}
+{"query": "total from Network", "answer_spec": {"type": "category_total", "category": "network"}, "group": "h3-category_total-02", "kind": "qa"}
+{"query": "whats my network money all together", "answer_spec": {"type": "category_total", "category": "network"}, "group": "h3-category_total-02", "kind": "qa"}
+{"query": "network category total, how much", "answer_spec": {"type": "category_total", "category": "network"}, "group": "h3-category_total-02", "kind": "qa"}
+{"query": "how much money from products", "answer_spec": {"type": "category_total", "category": "products"}, "group": "h3-category_total-03", "kind": "qa"}
+{"query": "products category total pls", "answer_spec": {"type": "category_total", "category": "products"}, "group": "h3-category_total-03", "kind": "qa"}
+{"query": "all my product sales together, how much", "answer_spec": {"type": "category_total", "category": "products"}, "group": "h3-category_total-03", "kind": "qa"}
+{"query": "how much is the products catagory", "answer_spec": {"type": "category_total", "category": "products"}, "group": "h3-category_total-03", "kind": "qa"}
+{"query": "how much is the Others category", "answer_spec": {"type": "category_total", "category": "others"}, "group": "h3-category_total-04", "kind": "qa"}
+{"query": "total money in others", "answer_spec": {"type": "category_total", "category": "others"}, "group": "h3-category_total-04", "kind": "qa"}
+{"query": "what does the others bucket add up to", "answer_spec": {"type": "category_total", "category": "others"}, "group": "h3-category_total-04", "kind": "qa"}
+{"query": "hey how much from the others category", "answer_spec": {"type": "category_total", "category": "others"}, "group": "h3-category_total-04", "kind": "qa"}
+{"query": "what's the total for network stuff, all of it", "answer_spec": {"type": "category_total", "category": "network"}, "group": "h3-category_total-05", "kind": "qa"}
+{"query": "network total money pls", "answer_spec": {"type": "category_total", "category": "network"}, "group": "h3-category_total-05", "kind": "qa"}
+{"query": "sum of the network category", "answer_spec": {"type": "category_total", "category": "network"}, "group": "h3-category_total-05", "kind": "qa"}
+{"query": "how much did the network bucket bring", "answer_spec": {"type": "category_total", "category": "network"}, "group": "h3-category_total-05", "kind": "qa"}
+{"query": "what percent of my money is the stream category", "answer_spec": {"type": "category_share", "category": "stream"}, "group": "h3-category_share-01", "kind": "qa"}
+{"query": "stream category share of total", "answer_spec": {"type": "category_share", "category": "stream"}, "group": "h3-category_share-01", "kind": "qa"}
+{"query": "how much of everything is the stream category, as a percent", "answer_spec": {"type": "category_share", "category": "stream"}, "group": "h3-category_share-01", "kind": "qa"}
+{"query": "what portion of income is the Stream category", "answer_spec": {"type": "category_share", "category": "stream"}, "group": "h3-category_share-01", "kind": "qa"}
+{"query": "what percent is network", "answer_spec": {"type": "category_share", "category": "network"}, "group": "h3-category_share-02", "kind": "qa"}
+{"query": "network share of my income?", "answer_spec": {"type": "category_share", "category": "network"}, "group": "h3-category_share-02", "kind": "qa"}
+{"query": "percentage of my total thats network", "answer_spec": {"type": "category_share", "category": "network"}, "group": "h3-category_share-02", "kind": "qa"}
+{"query": "uh what share is the network category lol", "answer_spec": {"type": "category_share", "category": "network"}, "group": "h3-category_share-02", "kind": "qa"}
+{"query": "what percent of my money is products", "answer_spec": {"type": "category_share", "category": "products"}, "group": "h3-category_share-03", "kind": "qa"}
+{"query": "products share pls", "answer_spec": {"type": "category_share", "category": "products"}, "group": "h3-category_share-03", "kind": "qa"}
+{"query": "is products a big share, what percent", "answer_spec": {"type": "category_share", "category": "products"}, "group": "h3-category_share-03", "kind": "qa"}
+{"query": "percent of total from the products category", "answer_spec": {"type": "category_share", "category": "products"}, "group": "h3-category_share-03", "kind": "qa"}
+{"query": "what percent is others", "answer_spec": {"type": "category_share", "category": "others"}, "group": "h3-category_share-04", "kind": "qa"}
+{"query": "others category as a percentage", "answer_spec": {"type": "category_share", "category": "others"}, "group": "h3-category_share-04", "kind": "qa"}
+{"query": "share of the Others bucket of my total", "answer_spec": {"type": "category_share", "category": "others"}, "group": "h3-category_share-04", "kind": "qa"}
+{"query": "how much of my income is others, percent", "answer_spec": {"type": "category_share", "category": "others"}, "group": "h3-category_share-04", "kind": "qa"}
+{"query": "what percent do merch and bandcamp make up together", "answer_spec": {"type": "category_share", "category": "products"}, "group": "h3-category_share-05", "kind": "qa"}
+{"query": "products slice, what percentage", "answer_spec": {"type": "category_share", "category": "products"}, "group": "h3-category_share-05", "kind": "qa"}
+{"query": "percent of income from product stuff", "answer_spec": {"type": "category_share", "category": "products"}, "group": "h3-category_share-05", "kind": "qa"}
+{"query": "whats the products percentage of everything", "answer_spec": {"type": "category_share", "category": "products"}, "group": "h3-category_share-05", "kind": "qa"}
+{"query": "what's my total", "answer_spec": {"type": "total"}, "group": "h3-total-01", "kind": "qa"}
+{"query": "total money pls", "answer_spec": {"type": "total"}, "group": "h3-total-01", "kind": "qa"}
+{"query": "how much did i make all together", "answer_spec": {"type": "total"}, "group": "h3-total-01", "kind": "qa"}
+{"query": "grand total of my earnings", "answer_spec": {"type": "total"}, "group": "h3-total-01", "kind": "qa"}
+{"query": "all my revenue added up", "answer_spec": {"type": "total"}, "group": "h3-total-02", "kind": "qa"}
+{"query": "what's the whole income number", "answer_spec": {"type": "total"}, "group": "h3-total-02", "kind": "qa"}
+{"query": "total earnings for the year, all streams", "answer_spec": {"type": "total"}, "group": "h3-total-02", "kind": "qa"}
+{"query": "sum of everything on the rose chart", "answer_spec": {"type": "total"}, "group": "h3-total-02", "kind": "qa"}
+{"query": "uh so overall how much is it", "answer_spec": {"type": "total"}, "group": "h3-total-03", "kind": "qa"}
+{"query": "what's the total across all streams", "answer_spec": {"type": "total"}, "group": "h3-total-03", "kind": "qa"}
+{"query": "whats the bottom line total", "answer_spec": {"type": "total"}, "group": "h3-total-03", "kind": "qa"}
+{"query": "total income, the big number", "answer_spec": {"type": "total"}, "group": "h3-total-03", "kind": "qa"}
+{"query": "how much money in total did I bring in", "answer_spec": {"type": "total"}, "group": "h3-total-04", "kind": "qa"}
+{"query": "all streams total", "answer_spec": {"type": "total"}, "group": "h3-total-04", "kind": "qa"}
+{"query": "tot revenue pls", "answer_spec": {"type": "total"}, "group": "h3-total-04", "kind": "qa"}
+{"query": "what does the whole chart add up to", "answer_spec": {"type": "total"}, "group": "h3-total-04", "kind": "qa"}
+{"query": "my overall earnings", "answer_spec": {"type": "total"}, "group": "h3-total-05", "kind": "qa"}
+{"query": "total of all the wedges", "answer_spec": {"type": "total"}, "group": "h3-total-05", "kind": "qa"}
+{"query": "whole income total for this year", "answer_spec": {"type": "total"}, "group": "h3-total-05", "kind": "qa"}
+{"query": "ttl earnings pls", "answer_spec": {"type": "total"}, "group": "h3-total-05", "kind": "qa"}
+{"query": "which stream makes me the most money", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-01", "kind": "qa"}
+{"query": "what's my biggest earner", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-01", "kind": "qa"}
+{"query": "top earning stream", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-01", "kind": "qa"}
+{"query": "uh whats my best stream", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-01", "kind": "qa"}
+{"query": "what pays me the most", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-02", "kind": "qa"}
+{"query": "biggest wedge on the chart", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-02", "kind": "qa"}
+{"query": "highest earning source", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-02", "kind": "qa"}
+{"query": "what's the number one income source", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-02", "kind": "qa"}
+{"query": "which one brings in the most cash", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-03", "kind": "qa"}
+{"query": "my top stream, which is it", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-03", "kind": "qa"}
+{"query": "which revenue source is biggest", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-03", "kind": "qa"}
+{"query": "what earns me the most overall", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-03", "kind": "qa"}
+{"query": "where is most of my money coming from", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-04", "kind": "qa"}
+{"query": "best performing revenue stream", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-04", "kind": "qa"}
+{"query": "what's making the most, the top one", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-04", "kind": "qa"}
+{"query": "which stream is the top earner rn", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-04", "kind": "qa"}
+{"query": "biggest earner out of everything", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-05", "kind": "qa"}
+{"query": "whichever stream is number 1", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-05", "kind": "qa"}
+{"query": "which income line beats the rest", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-05", "kind": "qa"}
+{"query": "what's my most profitable stream", "answer_spec": {"type": "top_stream"}, "group": "h3-top_stream-05", "kind": "qa"}
+{"query": "which stream earns the least", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-01", "kind": "qa"}
+{"query": "my lowest earning stream", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-01", "kind": "qa"}
+{"query": "what makes me the least money", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-01", "kind": "qa"}
+{"query": "uh whats my worst stream", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-01", "kind": "qa"}
+{"query": "smallest wedge on the chart", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-02", "kind": "qa"}
+{"query": "which income source is the smallest", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-02", "kind": "qa"}
+{"query": "what pays the least", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-02", "kind": "qa"}
+{"query": "bottom earner, which one", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-02", "kind": "qa"}
+{"query": "which one brings in the least cash", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-03", "kind": "qa"}
+{"query": "my weakest revenue stream", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-03", "kind": "qa"}
+{"query": "lowest paying source", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-03", "kind": "qa"}
+{"query": "which stream is the lowest one", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-03", "kind": "qa"}
+{"query": "what's my least profitable stream", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-04", "kind": "qa"}
+{"query": "which revenue line is at the bottom", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-04", "kind": "qa"}
+{"query": "tiniest stream money-wise", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-04", "kind": "qa"}
+{"query": "least earning one, which is it", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-04", "kind": "qa"}
+{"query": "which of my streams is the smallest earner", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-05", "kind": "qa"}
+{"query": "what's bringing in the least", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-05", "kind": "qa"}
+{"query": "last place stream", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-05", "kind": "qa"}
+{"query": "whats the bottom of my income list", "answer_spec": {"type": "bottom_stream"}, "group": "h3-bottom_stream-05", "kind": "qa"}
+{"query": "what rank is live performances", "answer_spec": {"type": "rank_of_stream", "stream_id": "live"}, "group": "h3-rank_of_stream-01", "kind": "qa"}
+{"query": "where do my gigs rank", "answer_spec": {"type": "rank_of_stream", "stream_id": "live"}, "group": "h3-rank_of_stream-01", "kind": "qa"}
+{"query": "how does live rank in my streams", "answer_spec": {"type": "rank_of_stream", "stream_id": "live"}, "group": "h3-rank_of_stream-01", "kind": "qa"}
+{"query": "rank of the live perf stream pls", "answer_spec": {"type": "rank_of_stream", "stream_id": "live"}, "group": "h3-rank_of_stream-01", "kind": "qa"}
+{"query": "what place is spotify in", "answer_spec": {"type": "rank_of_stream", "stream_id": "streaming"}, "group": "h3-rank_of_stream-02", "kind": "qa"}
+{"query": "where does streaming rank", "answer_spec": {"type": "rank_of_stream", "stream_id": "streaming"}, "group": "h3-rank_of_stream-02", "kind": "qa"}
+{"query": "rank of streaming in my income", "answer_spec": {"type": "rank_of_stream", "stream_id": "streaming"}, "group": "h3-rank_of_stream-02", "kind": "qa"}
+{"query": "is streaming number one, what rank is it", "answer_spec": {"type": "rank_of_stream", "stream_id": "streaming"}, "group": "h3-rank_of_stream-02", "kind": "qa"}
+{"query": "what rank is merch", "answer_spec": {"type": "rank_of_stream", "stream_id": "merch"}, "group": "h3-rank_of_stream-03", "kind": "qa"}
+{"query": "where does merchandise place", "answer_spec": {"type": "rank_of_stream", "stream_id": "merch"}, "group": "h3-rank_of_stream-03", "kind": "qa"}
+{"query": "merch ranking, which spot", "answer_spec": {"type": "rank_of_stream", "stream_id": "merch"}, "group": "h3-rank_of_stream-03", "kind": "qa"}
+{"query": "what position is merch in the list", "answer_spec": {"type": "rank_of_stream", "stream_id": "merch"}, "group": "h3-rank_of_stream-03", "kind": "qa"}
+{"query": "where does brand partnerships rank", "answer_spec": {"type": "rank_of_stream", "stream_id": "brands"}, "group": "h3-rank_of_stream-04", "kind": "qa"}
+{"query": "what spot is brands at", "answer_spec": {"type": "rank_of_stream", "stream_id": "brands"}, "group": "h3-rank_of_stream-04", "kind": "qa"}
+{"query": "rank for brand deals", "answer_spec": {"type": "rank_of_stream", "stream_id": "brands"}, "group": "h3-rank_of_stream-04", "kind": "qa"}
+{"query": "brands ranking among my streams", "answer_spec": {"type": "rank_of_stream", "stream_id": "brands"}, "group": "h3-rank_of_stream-04", "kind": "qa"}
+{"query": "what rank is patreon", "answer_spec": {"type": "rank_of_stream", "stream_id": "fan_support"}, "group": "h3-rank_of_stream-05", "kind": "qa"}
+{"query": "where do fan support rank", "answer_spec": {"type": "rank_of_stream", "stream_id": "fan_support"}, "group": "h3-rank_of_stream-05", "kind": "qa"}
+{"query": "rankin of fan support", "answer_spec": {"type": "rank_of_stream", "stream_id": "fan_support"}, "group": "h3-rank_of_stream-05", "kind": "qa"}
+{"query": "what spot is my patreon in", "answer_spec": {"type": "rank_of_stream", "stream_id": "fan_support"}, "group": "h3-rank_of_stream-05", "kind": "qa"}
+{"query": "which earns more, streaming or youtube", "answer_spec": {"type": "compare", "a": "streaming", "b": "youtube"}, "group": "h3-compare-01", "kind": "qa"}
+{"query": "spotify vs youtube, which pays more and by how much", "answer_spec": {"type": "compare", "a": "streaming", "b": "youtube"}, "group": "h3-compare-01", "kind": "qa"}
+{"query": "compare streaming and youtube", "answer_spec": {"type": "compare", "a": "streaming", "b": "youtube"}, "group": "h3-compare-01", "kind": "qa"}
+{"query": "is youtube bigger than streaming, by how much", "answer_spec": {"type": "compare", "a": "youtube", "b": "streaming"}, "group": "h3-compare-01", "kind": "qa"}
+{"query": "bandcamp or merch, which made more", "answer_spec": {"type": "compare", "a": "direct_sales", "b": "merch"}, "group": "h3-compare-02", "kind": "qa"}
+{"query": "compare direct sales with merch", "answer_spec": {"type": "compare", "a": "direct_sales", "b": "merch"}, "group": "h3-compare-02", "kind": "qa"}
+{"query": "merch vs bandcamp, who earns more", "answer_spec": {"type": "compare", "a": "merch", "b": "direct_sales"}, "group": "h3-compare-02", "kind": "qa"}
+{"query": "is merch ahead of bandcamp sales", "answer_spec": {"type": "compare", "a": "merch", "b": "direct_sales"}, "group": "h3-compare-02", "kind": "qa"}
+{"query": "gigs or collabs, which is more", "answer_spec": {"type": "compare", "a": "live", "b": "collaborations"}, "group": "h3-compare-03", "kind": "qa"}
+{"query": "live performances vs collaborations, which one paid more", "answer_spec": {"type": "compare", "a": "live", "b": "collaborations"}, "group": "h3-compare-03", "kind": "qa"}
+{"query": "compare my live shows to collabs", "answer_spec": {"type": "compare", "a": "live", "b": "collaborations"}, "group": "h3-compare-03", "kind": "qa"}
+{"query": "who earns more, the live stuff or collaborations", "answer_spec": {"type": "compare", "a": "live", "b": "collaborations"}, "group": "h3-compare-03", "kind": "qa"}
+{"query": "sync or brand deals, which pays more", "answer_spec": {"type": "compare", "a": "licensing", "b": "brands"}, "group": "h3-compare-04", "kind": "qa"}
+{"query": "licensing vs brand partnerships compare", "answer_spec": {"type": "compare", "a": "licensing", "b": "brands"}, "group": "h3-compare-04", "kind": "qa"}
+{"query": "which is more, licensing sync or brands", "answer_spec": {"type": "compare", "a": "licensing", "b": "brands"}, "group": "h3-compare-04", "kind": "qa"}
+{"query": "brand deals or sync, which made me more", "answer_spec": {"type": "compare", "a": "brands", "b": "licensing"}, "group": "h3-compare-04", "kind": "qa"}
+{"query": "commissioned music or patreon, which is bigger", "answer_spec": {"type": "compare", "a": "commissions", "b": "fan_support"}, "group": "h3-compare-05", "kind": "qa"}
+{"query": "compare commissions with fan support", "answer_spec": {"type": "compare", "a": "commissions", "b": "fan_support"}, "group": "h3-compare-05", "kind": "qa"}
+{"query": "fan support vs commissioned music, who wins", "answer_spec": {"type": "compare", "a": "fan_support", "b": "commissions"}, "group": "h3-compare-05", "kind": "qa"}
+{"query": "is commissions more than patreon", "answer_spec": {"type": "compare", "a": "commissions", "b": "fan_support"}, "group": "h3-compare-05", "kind": "qa"}
+{"query": "how many streams do i have", "answer_spec": {"type": "count_streams"}, "group": "h3-count_streams-01", "kind": "qa"}
+{"query": "number of income streams", "answer_spec": {"type": "count_streams"}, "group": "h3-count_streams-01", "kind": "qa"}
+{"query": "how many wedges are on my chart", "answer_spec": {"type": "count_streams"}, "group": "h3-count_streams-01", "kind": "qa"}
+{"query": "count of streams total", "answer_spec": {"type": "count_streams"}, "group": "h3-count_streams-01", "kind": "qa"}
+{"query": "how many streams are in the Stream category", "answer_spec": {"type": "count_streams", "category": "stream"}, "group": "h3-count_streams-02", "kind": "qa"}
+{"query": "count the streams in the stream category", "answer_spec": {"type": "count_streams", "category": "stream"}, "group": "h3-count_streams-02", "kind": "qa"}
+{"query": "uh how many streams are in the stream category", "answer_spec": {"type": "count_streams", "category": "stream"}, "group": "h3-count_streams-02", "kind": "qa"}
+{"query": "how many streams are in stream, the category one", "answer_spec": {"type": "count_streams", "category": "stream"}, "group": "h3-count_streams-02", "kind": "qa"}
+{"query": "how many network streams", "answer_spec": {"type": "count_streams", "category": "network"}, "group": "h3-count_streams-03", "kind": "qa"}
+{"query": "how many streams are under network", "answer_spec": {"type": "count_streams", "category": "network"}, "group": "h3-count_streams-03", "kind": "qa"}
+{"query": "number of streams in the Network category", "answer_spec": {"type": "count_streams", "category": "network"}, "group": "h3-count_streams-03", "kind": "qa"}
+{"query": "count network streams pls", "answer_spec": {"type": "count_streams", "category": "network"}, "group": "h3-count_streams-03", "kind": "qa"}
+{"query": "how many product streams", "answer_spec": {"type": "count_streams", "category": "products"}, "group": "h3-count_streams-04", "kind": "qa"}
+{"query": "how many streams fall under products", "answer_spec": {"type": "count_streams", "category": "products"}, "group": "h3-count_streams-04", "kind": "qa"}
+{"query": "streams in the products category, how many", "answer_spec": {"type": "count_streams", "category": "products"}, "group": "h3-count_streams-04", "kind": "qa"}
+{"query": "how many income sources are products", "answer_spec": {"type": "count_streams", "category": "products"}, "group": "h3-count_streams-04", "kind": "qa"}
+{"query": "how many streams are in others", "answer_spec": {"type": "count_streams", "category": "others"}, "group": "h3-count_streams-05", "kind": "qa"}
+{"query": "number of others streams", "answer_spec": {"type": "count_streams", "category": "others"}, "group": "h3-count_streams-05", "kind": "qa"}
+{"query": "how many are in the Others category", "answer_spec": {"type": "count_streams", "category": "others"}, "group": "h3-count_streams-05", "kind": "qa"}
+{"query": "count of streams under others, how many", "answer_spec": {"type": "count_streams", "category": "others"}, "group": "h3-count_streams-05", "kind": "qa"}
